@@ -1,3 +1,4 @@
 {
-    "cmake.sourceDirectory": "D:/lwx_project/baji/AC707_WATCH_LV8_EBAGE/707-watch-standard-lv8-e_badge/SDK/lv_port_pc_vscode"
+    "cmake.sourceDirectory": "D:/lwx_project/baji/AC707_WATCH_LV8_EBAGE/707-watch-standard-lv8-e_badge/SDK/lv_port_pc_vscode",
+    "C_Cpp.dimInactiveRegions": true
 }

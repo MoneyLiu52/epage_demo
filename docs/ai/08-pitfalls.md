@@ -42,3 +42,11 @@
 - 修复：待确认同步方式后补全。
 - 影响面：所有 UI 改动。
 - 关键词：UI 不生效 generated custom lvgl_ui_app exchange_GuiBuilder JieLiGuiBuilder 同步
+
+### 从工程根目录打开时宏分支不灰显
+- 日期：2026-12-09
+- 现象：`SDK/cpu/br35/tools/download.c` 里的 `#ifdef __SHELL__`、`#if TCFG_TONE_EN_ENABLE` 等分支全部是黑色，看不出哪支生效；直接打开 `SDK` 目录则灰显正常。
+- 根因：C/C++ 扩展只读**工作区根目录**的 `.vscode/c_cpp_properties.json`，SDK 子目录里的配置会被忽略；且那份配置里的 `${workspaceFolder}/...` 假定工作区根就是 `SDK`。
+- 修复：在根 `.vscode/c_cpp_properties.json` 生成一份，把所有 `${workspaceFolder}/` 替换为 `${workspaceFolder}/SDK/`；根 `.vscode/settings.json` 加 `"C_Cpp.dimInactiveRegions": true`。
+- 影响面：仅编辑器 IntelliSense 与灰显，不影响编译结果。
+- 关键词：灰显 宏 高亮 IntelliSense c_cpp_properties workspaceFolder download.c dimInactiveRegions
