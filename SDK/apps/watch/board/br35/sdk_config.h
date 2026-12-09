@@ -209,12 +209,12 @@
 #if TCFG_UI_ENABLE
 #define CONFIG_JL_UI_ENABLE                       1                // 杰理UI
 #define CONFIG_LVGL_UI_ENABLE                     0                // LVGL
-#define TCFG_LCD_PIN_RESET                        IO_PORTC_03      // IO_PORTA_04 // LCD RESET
+#define TCFG_LCD_PIN_RESET                        IO_MT_PG      // IO_PORTA_04 // LCD RESET
 #define TCFG_LCD_PIN_CS                           IO_PORTA_07      // LCD CS
 #define TCFG_LCD_PIN_BL                           IO_LCD_PG        // LCD BLCKLIGHT
-#define TCFG_LCD_PIN_DC                           IO_PORTA_02      // LCD DC
-#define TCFG_LCD_PIN_EN                           IO_PORTC_01      // NO_CONFIG_PORT   // LCD EN
-#define TCFG_LCD_PIN_TE                           IO_PORTC_00      // IO_PORTA_02 // LCD TE
+#define TCFG_LCD_PIN_DC                           NO_CONFIG_PORT   // LCD DC
+#define TCFG_LCD_PIN_EN                           NO_CONFIG_PORT   // NO_CONFIG_PORT   // LCD EN
+#define TCFG_LCD_PIN_TE                           IO_PORTC_06      // IO_PORTA_02 // LCD TE
 #endif // TCFG_UI_ENABLE
 // ------------LCD_UI配置.json------------
 
