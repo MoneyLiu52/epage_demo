@@ -3,15 +3,18 @@
     "tasks": [
         {
             "label": "build SDK",
+            "detail": "在 SDK 目录下编译（winmk.bat 自带 make/PATH 配置）",
             "type": "shell",
-            "options": {
-                "cwd": "${workspaceFolder}/SDK"
-            },
             "windows": {
                 "command": ".vscode/winmk.bat all"
             },
             "command": "make all -j`nproc`",
-            "problemMatcher": [],
+            "options": {
+                "cwd": "${workspaceFolder}/SDK"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
             "group": {
                 "kind": "build",
                 "isDefault": true
@@ -21,6 +24,33 @@
                 "panel": "shared",
                 "clear": true
             }
+        },
+        {
+            "label": "clean SDK",
+            "detail": "清理 SDK 编译产物",
+            "type": "shell",
+            "windows": {
+                "command": ".vscode/winmk.bat clean"
+            },
+            "command": "make clean",
+            "options": {
+                "cwd": "${workspaceFolder}/SDK"
+            },
+            "problemMatcher": [],
+            "group": "build"
+        },
+        {
+            "label": "env check",
+            "detail": "检查编译环境关键文件与 make.exe",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}\\tools\\check_env.ps1"
+            ],
+            "problemMatcher": []
         }
     ]
 }
