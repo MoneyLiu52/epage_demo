@@ -1,0 +1,49 @@
+{
+  "image": {
+    "c_data": [],
+    "color_format": "true-color-alpha"
+  },
+  "image_c_array": {
+    "c_data": []
+  },
+  "font": {
+    "c_data": [
+      {
+        "id": "$OO1gO7W4IslJZ692",
+        "name": "",
+        "font": 14,
+        "font_family": "simhei",
+        "content": "",
+        "range": "0x20-0x7E,0x2010-0x2027,0x3000-0x303F,0x3130-0x318F",
+        "fs_type": "default",
+        "oldId": "$OO1gO7W4IslJZ692",
+        "oldFont": 14,
+        "font_format": "default"
+      },
+      {
+        "id": "$elcDy2lsMpo35qyk",
+        "name": "",
+        "font": 22,
+        "font_family": "simsun",
+        "content": "",
+        "range": "0x20-0x7E",
+        "fs_type": "default",
+        "oldId": "$elcDy2lsMpo35qyk",
+        "font_format": "default"
+      }
+    ]
+  },
+  "event": {
+    "events": [],
+    "system_events": []
+  },
+  "gif": {
+    "c_data": []
+  },
+  "video": {
+    "c_data": []
+  },
+  "lottie": {
+    "c_data": []
+  }
+}

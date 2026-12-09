@@ -1,0 +1,16 @@
+{
+  "name": "707_jl_lvgl",
+  "version": "1.0.0",
+  "description": "公版jl lvgl ui demo",
+  "creator": {
+    "name": "JieLiGuiBuilder",
+    "version": "0.1.10"
+  },
+  "dependencies": {
+    "core": {
+      "title": "GENERIC(with tools)",
+      "version": "3.0.3"
+    },
+    "board": "0.0.0"
+  }
+}

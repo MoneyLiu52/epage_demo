@@ -1,0 +1,204 @@
+{
+  "id": "8Ig81kvbumxep9Bj",
+  "name": "ebadge",
+  "preview": "wallpaper",
+  "author": {
+    "company": "",
+    "username": "",
+    "email": "",
+    "url": ""
+  },
+  "size": {
+    "width": 320,
+    "height": 385
+  },
+  "entry": "wallpaper",
+  "config": {},
+  "createTime": 1772693138280,
+  "updateTime": 1792585535208,
+  "version": "1.0.0",
+  "description": "公版jl lvgl ui demo",
+  "core": {
+    "id": "1988949012328284162",
+    "title": "GENERIC(with tools)",
+    "version": "3.0.3",
+    "content": "<p>1、适配0.1.7工具，增加多个资源分区地址设置；<br />2、内核新增相册控件、arcwheel菜单样式控件；</p>\n<p>2026-1-8 更新：</p>\n<p>1、完善arcwheel菜单样式控件函数；</p>\n<article class=\"4ever-article\">2、修复背景透明度为0时，页面显示花屏的问题。</article>\n<article class=\"4ever-article\">2026-1-16 更新：</article>\n<article class=\"4ever-article\">1、同步内核中网格菜单控件、键盘控件、万花筒控件的修改</article>\n<article class=\"4ever-article\">2026-2-2 更新：</article>\n<article class=\"4ever-article\">\n<article class=\"4ever-article\"><span data-type=\"text\">更新内核中的uit，修复之前的uit某些情况生成的代码会导致编译失败，和生成的设置图片样式代码异常</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-2 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">更新内核中的uit，增加修改资源分区前缀。</span></article>\n<article class=\"4ever-article\">\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-3 更新：</span></article>\n<article class=\"4ever-article\">gui_scr_switch增加设置释放页面回调接口，修改枚举变量定义。</article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-11 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">1、列表菜单增加标签相对位置（水平/垂直）设置；2、曲线菜单增加标签设置。</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-16 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">更新内核中的uit，工具生成的定时器回调中增加指针判断。</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-19 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">更新内核中的uit，修复图片主题配置中，错误使用了lvgl9的接口导致的编译报错。</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-4-21 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">修复gridmenu菜单控件部分参数设置失效的问题</span></article>\n</article>\n</article>",
+    "projid": "1795271006784372738",
+    "origin_projid": "1795271006784372738",
+    "versionType": "Release",
+    "createTime": "2025-11-13 20:36:12",
+    "updateTime": "2026-07-30 11:27:02"
+  },
+  "template": {
+    "id": "1986696910789009409",
+    "title": "wl83_empty",
+    "version": "1.3.0",
+    "content": "<p>上传 WL83产品线 空白模版</p>",
+    "createTime": "2025-11-07 15:27:09",
+    "updateTime": "2025-11-27 10:17:47"
+  },
+  "lvConf": {
+    "LV_HOR_RES_MAX": 0,
+    "LV_VER_RES_MAX": 0,
+    "LV_USE_MEM_MONITOR": true,
+    "LV_COLOR_DEPTH": 16,
+    "LV_COLOR_16_SWAP": false,
+    "LV_MEM_CUSTOM": false,
+    "LV_MEM_SIZE": "2048",
+    "LV_MEM_ADR": false,
+    "LV_MEM_AUTO_DEFRAG": true,
+    "LV_MEM_CUSTOM_INCLUDE": "<stdlib.h>",
+    "LV_MEM_CUSTOM_ALLOC": "malloc",
+    "LV_MEM_CUSTOM_FREE": "free",
+    "LV_USE_GPU": true,
+    "LV_USE_GPU_NXP_PXP": "~~",
+    "LV_USE_GPU_NXP_PXP_AUTO_INIT": "~~",
+    "LV_USE_GPU_NXP_VG_LITE": "~~",
+    "LV_ATTRIBUTE_MEM_ALIGN_SIZE": "~~",
+    "LV_ATTRIBUTE_MEM_ALIGN": "~~",
+    "LV_DISP_DEF_REFR_PERIOD": "30",
+    "LV_USE_PERF_MONITOR": false,
+    "LV_USE_MODEL_DEBUG": false,
+    "LV_USE_HARDWARE_SIMULATOR": false,
+    "LV_BORDER_TYPE": "rounded",
+    "LV_BORDER_RADIUS": 0,
+    "LV_BORDER_COLOR": "#eeeeee",
+    "LV_BORDER_SIMULATOR": false,
+    "LV_FS_SD_PATH": "S:/",
+    "LV_FS_FLASH_PATH": "storage/virfat_flash/C/lv_res/",
+    "LV_FS_PARTITIONS": [
+      {
+        "id": "flash",
+        "name": "Flash",
+        "path": "storage/virfat_flash/C/lv_res/"
+      },
+      {
+        "id": "sd",
+        "name": "SD",
+        "path": "S:/"
+      },
+      {
+        "id": "flash_only_read",
+        "name": "res_nor_mode",
+        "path": "storage/res_nor_mode/C/lv_res/"
+      }
+    ],
+    "LV_COMMON_CODE": "",
+    "LV_SIMULATOR_CODE": "",
+    "LV_BOARD_CODE": "",
+    "LV_FONT_SOURCE": "flash",
+    "LV_IMAGE_SOURCE": "flash",
+    "LV_GIF_SOURCE": "flash",
+    "LV_LOTTIE_SOURCE": "flash",
+    "LV_VIDEO_SOURCE": "flash",
+    "LV_FONT_FORMAT": "bin",
+    "LV_IMAGE_FORMAT": "rle",
+    "LV_GIF_FORMAT": "file",
+    "LV_VIDEO_FORMAT": "file",
+    "LV_LOTTIE_FORMAT": "file",
+    "LV_IMAGE_RLE_BLOCK": 0,
+    "LV_IMAGE_RLE_CLUT": 0,
+    "LV_IMAGE_RLE_YUV": 0,
+    "LV_IMAGE_COLOR_FORMAT": 0,
+    "LV_IMAGE_COLOR_SWAP": false,
+    "LV_IMAGE_STORAGE_MEDIUM": "none",
+    "LV_IMAGE_QUALITY": 80,
+    "LV_IMAGE_ALPHA_QUALITY": 90,
+    "LV_IMAGE_TABLE": true,
+    "LV_FONT_BPP": 4,
+    "LV_FONT_BIN_COMPRESSE_TYPE": "",
+    "LV_FONT_CARRAY_COMPRESSE_TYPE": "",
+    "LV_FONT_CUT": false,
+    "LV_FONT_USE_CUT": false,
+    "LV_FONT_SCALE_BASE": false,
+    "LV_FONT_SCALE_BASE_FONT_FAMILY": "",
+    "LV_FONT_SCALE_BASE_FONT_SIZE": 12,
+    "LV_FONT_CHAR_ROW_ALIGN": false,
+    "LV_FONT_INCLUDE_ASCII_RANGE": true,
+    "LV_FONT_INCLUDE_SYMBOL_RANGE": true
+  },
+  "projectSettings": {
+    "color_depth": 16,
+    "Optimizations": "Standard",
+    "theme": "Default",
+    "defaultFont": "montserratMedium",
+    "use_i18n": true,
+    "defaultLang": "zh_CN",
+    "res_mode": "normal"
+  },
+  "board": {
+    "id": "#RnhpWcNNVICjTZhI",
+    "name": "qiguo",
+    "sdk": "qiguo",
+    "version": "2.5.0",
+    "sdk_root": "..\\..\\..\\SDK",
+    "res_path": ".\\cpu\\br35\\tools\\JieliGuiBuilder_resource",
+    "lvgl_ui_path": ".\\lv_port_pc_vscode\\lvgl\\demos",
+    "dynamic_res_path": ".\\cpu\\br35\\tools\\ui_resource\\JieliGuiBuilder_resource\\dynamic",
+    "build_script": ".\\cpu\\br35\\tools\\JieliGuiBuilder_pack.bat",
+    "download_script": ".\\cpu\\br35\\tools\\download.bat",
+    "clear_script": ".\\cpu\\br35\\tools\\JieliGuiBuilder_clean.bat",
+    "chip_type": "BR35",
+    "content": ""
+  },
+  "sdk": {
+    "id": "1927611949545193473",
+    "name": "wifi_carmera_800x480_board_V3",
+    "sdk": "WL83",
+    "version": "3.0.0",
+    "patch": {
+      "id": "1927611949545193473",
+      "name": "初始版本",
+      "version": "0.0.0",
+      "updateTime": "2025-11-14 10:56:59"
+    },
+    "updateTime": "2025-11-14 10:56:59"
+  },
+  "screenList": [
+    {
+      "name": "wallpaper",
+      "type": "Standard"
+    },
+    {
+      "name": "charge",
+      "type": "Standard"
+    },
+    {
+      "name": "sys_set",
+      "type": "Standard"
+    },
+    {
+      "name": "upgrade",
+      "type": "Standard"
+    }
+  ],
+  "lvglVersion": "8.4.1",
+  "screenAllList": [],
+  "screenGroupList": [
+    {
+      "name": "锁屏壁纸",
+      "expand": true,
+      "children": [
+        "wallpaper",
+        "wallpaper_lock",
+        "qrcode",
+        "sys_set"
+      ]
+    },
+    {
+      "name": "充电",
+      "expand": true,
+      "children": [
+        "charge"
+      ]
+    },
+    {
+      "name": "升级",
+      "expand": true,
+      "children": [
+        "upgrade"
+      ]
+    }
+  ],
+  "lvConfMd5": "de3fa35f72ff76ca30b2691eb91e9832"
+}

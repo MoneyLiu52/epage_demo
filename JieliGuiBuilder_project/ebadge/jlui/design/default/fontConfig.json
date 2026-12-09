@@ -1,0 +1,24 @@
+{
+  "curInx": 0,
+  "data": [
+    {
+      "name": "myFont",
+      "fonts": [
+        {
+          "name": "simsun",
+          "range": "",
+          "content": "抖音控制电话游戏"
+        }
+      ],
+      "size": 12,
+      "bpp": 4,
+      "format": "lvgl",
+      "version": "",
+      "dir": "",
+      "switch": {
+        "disable_glyph_bitmap": false,
+        "char_row_align": true
+      }
+    }
+  ]
+}

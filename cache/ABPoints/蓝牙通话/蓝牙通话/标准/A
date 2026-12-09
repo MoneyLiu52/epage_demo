@@ -1,0 +1,519 @@
+[
+ {
+  "node": "b1a227e1-6952-47ca-898f-b29587a36e8a",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1693539807876_1",
+       "list": [
+        {
+         "id": "id_1693469084872_1",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "config4235813"
+  }
+ },
+ {
+  "node": "d874e15c-4a7b-4a7a-b1a9-2cd6523e3124",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "enable": true,
+     "range": 20,
+     "gain": 0,
+     "sampleRate": 48000,
+     "bypass": false,
+     "data": [
+      {
+       "name": "1",
+       "CenterFrequency": 25,
+       "Gain": 0,
+       "QValue": 0.7,
+       "type": 2,
+       "fEnable": true
+      },
+      {
+       "name": "2",
+       "CenterFrequency": 735,
+       "Gain": 0,
+       "QValue": 0.7,
+       "type": 2,
+       "fEnable": true
+      },
+      {
+       "name": "3",
+       "CenterFrequency": 21599,
+       "Gain": 0,
+       "QValue": 0.7,
+       "type": 2,
+       "fEnable": true
+      }
+     ]
+    }
+   ],
+   "name": "SWEQ144052"
+  }
+ },
+ {
+  "node": "413bc9e9-ca60-4ea0-89cd-c4b156d02f55",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1676447331464_3",
+       "list": [
+        {
+         "id": "id_1681280938229_0",
+         "value": 0
+        },
+        {
+         "id": "id_1676447481291_4",
+         "value": 15
+        },
+        {
+         "id": "id_1676447941026_6",
+         "value": -45
+        },
+        {
+         "id": "id_1678088452701_0",
+         "value": 1
+        },
+        {
+         "id": "id_1677290960342_0",
+         "value": 0
+        },
+        {
+         "id": "id_1690535811640_0",
+         "value": 10
+        },
+        {
+         "id": "id_1676801188975_0",
+         "value": 10
+        }
+       ]
+      },
+      {
+       "id": "id_1677751149521_1",
+       "list": []
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "Vol_BtcCall"
+  }
+ },
+ {
+  "node": "7df353b4-8f16-429e-9e38-914c3ca856f8",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1678246329785_2",
+       "list": [
+        {
+         "id": "id_1677642341249_0",
+         "value": 50
+        },
+        {
+         "id": "id_1677642343355_1",
+         "value": 8
+        },
+        {
+         "id": "id_1677642344547_2",
+         "value": 0
+        }
+       ]
+      },
+      {
+       "id": "id_1702378606977_0",
+       "list": [
+        {
+         "id": "id_1693469084872_1",
+         "value": 0
+        },
+        {
+         "id": "id_1700793916475_9",
+         "value": 1
+        },
+        {
+         "id": "id_1702007204493_0",
+         "value": 0
+        },
+        {
+         "id": "id_1700793979466_10",
+         "value": 0
+        }
+       ],
+       "expand": 2
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "ClassDDriver231"
+  }
+ },
+ {
+  "node": "5cd05e2f-e157-44f3-af32-79460c3471fb",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1671070268689_0",
+       "list": [
+        {
+         "id": "id_1671070296872_1",
+         "value": [
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "id": "id_1675824280474_161",
+       "list": [
+        {
+         "id": "id_1671073072823_3",
+         "value": 0
+        },
+        {
+         "id": "id_1727164994754_0",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false,
+     "sampleRate": 48000
+    }
+   ],
+   "name": "esco_adc"
+  }
+ },
+ {
+  "node": "0f20251e-5070-439d-b27e-4698c65287d3",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1691745707267_4",
+       "list": [
+        {
+         "id": "id_1691745735576_5",
+         "value": 0
+        },
+        {
+         "id": "id_1719404851819_0",
+         "value": [
+          2
+         ]
+        }
+       ]
+      },
+      {
+       "id": "id_1676960064886_0",
+       "list": [
+        {
+         "id": "id_1676960064886_1",
+         "value": 0
+        },
+        {
+         "id": "id_1676960064886_2",
+         "value": 0
+        }
+       ]
+      },
+      {
+       "id": "id_1675824280474_165",
+       "list": [
+        {
+         "id": "id_1675824280479_239",
+         "value": 0
+        },
+        {
+         "id": "id_1675824280474_159",
+         "value": 1
+        },
+        {
+         "id": "id_1675824280479_241",
+         "value": -70
+        }
+       ]
+      },
+      {
+       "id": "id_1675824280480_249",
+       "list": [
+        {
+         "id": "id_1675824280479_243",
+         "value": 1
+        },
+        {
+         "id": "id_1675824280480_245",
+         "value": -3
+        },
+        {
+         "id": "id_1675824280480_247",
+         "value": 4
+        }
+       ]
+      },
+      {
+       "id": "id_1675241880004_4",
+       "list": [
+        {
+         "id": "id_1675241880004_5",
+         "value": 1
+        },
+        {
+         "id": "id_1675241880004_6",
+         "value": 1.25
+        },
+        {
+         "id": "id_1675241880004_7",
+         "value": 0.09
+        },
+        {
+         "id": "id_1713859708953_0",
+         "value": -75
+        }
+       ]
+      },
+      {
+       "id": "id_1675824280481_275",
+       "list": [
+        {
+         "id": "id_1675824280480_251",
+         "value": 1
+        },
+        {
+         "id": "id_1675824280480_253",
+         "value": 1.3
+        },
+        {
+         "id": "id_1675824280480_255",
+         "value": 1.3
+        },
+        {
+         "id": "id_1675824280480_257",
+         "value": 1.3
+        },
+        {
+         "id": "id_1675824280480_259",
+         "value": 1.3
+        },
+        {
+         "id": "id_1675824280480_261",
+         "value": 8
+        },
+        {
+         "id": "id_1675824280480_263",
+         "value": 0
+        },
+        {
+         "id": "id_1675824280480_265",
+         "value": -50
+        },
+        {
+         "id": "id_1675824280480_267",
+         "value": 12
+        },
+        {
+         "id": "id_1675824280481_269",
+         "value": 0
+        },
+        {
+         "id": "id_1675824280481_271",
+         "value": -40
+        },
+        {
+         "id": "id_1675824280481_273",
+         "value": -70
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "MIC534362"
+  }
+ },
+ {
+  "node": "03307760-3d3b-4056-b705-6c5d48f838e1",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1678246329785_3",
+       "list": [
+        {
+         "id": "id_1677140583268_0",
+         "value": 50
+        },
+        {
+         "id": "id_1677144866465_6",
+         "value": 100
+        },
+        {
+         "id": "id_1677144833176_4",
+         "value": 0
+        },
+        {
+         "id": "id_1700459647267_0",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "config397391"
+  }
+ },
+ {
+  "node": "5e1e63b1-b690-4f91-99b8-3439bad48d28",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "enable": true,
+     "range": 20,
+     "gain": 0,
+     "sampleRate": 48000,
+     "bypass": false,
+     "data": [
+      {
+       "name": "1",
+       "CenterFrequency": 25,
+       "Gain": 0,
+       "QValue": 0.7,
+       "type": 2,
+       "fEnable": true
+      },
+      {
+       "name": "2",
+       "CenterFrequency": 735,
+       "Gain": 0,
+       "QValue": 0.7,
+       "type": 2,
+       "fEnable": true
+      },
+      {
+       "name": "3",
+       "CenterFrequency": 21599,
+       "Gain": 0,
+       "QValue": 0.7,
+       "type": 2,
+       "fEnable": true
+      }
+     ]
+    }
+   ],
+   "name": "SWEQ144053"
+  }
+ },
+ {
+  "node": "1ff5b4fb-b212-47c7-901c-f4b01f114605",
+  "parentTab": "id_1675673742042_2",
+  "group": "id_1691397088126_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1682580902370_0",
+       "list": [
+        {
+         "id": "id_1682666755532_2",
+         "value": 1
+        },
+        {
+         "id": "id_1713834265905_0",
+         "value": 0
+        },
+        {
+         "id": "id_1682666801718_3",
+         "value": 0
+        },
+        {
+         "id": "id_1682667012781_7",
+         "value": 16000
+        },
+        {
+         "id": "id_1682580918689_1",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "config26042"
+  }
+ }
+]

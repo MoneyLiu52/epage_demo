@@ -1,0 +1,53 @@
+    TFT_Write_Cmd16(0x0001);    TFT_Write_Data16(0x011C);
+    TFT_Write_Cmd16(0x0002);    TFT_Write_Data16(0x0100);
+    TFT_Write_Cmd16(0x0003);    TFT_Write_Data16(0x1030);
+    TFT_Write_Cmd16(0x0008);    TFT_Write_Data16(0x0E0E);
+    TFT_Write_Cmd16(0x000C);    TFT_Write_Data16(0x0000);
+    TFT_Write_Cmd16(0x000F);    TFT_Write_Data16(0x0001);
+
+    TFT_Write_Cmd16(0x0020);    TFT_Write_Data16(0x0000);
+    TFT_Write_Cmd16(0x0021);    TFT_Write_Data16(0x0000);
+
+    delay_ms(10);
+
+    TFT_Write_Cmd16(0x0010);    TFT_Write_Data16(0x0000);
+    TFT_Write_Cmd16(0x0011);    TFT_Write_Data16(0x1000);
+
+    delay_ms(100);
+
+    TFT_Write_Cmd16(0x0030);    TFT_Write_Data16(0x0000);
+    TFT_Write_Cmd16(0x0031);    TFT_Write_Data16(0x00DB);
+    TFT_Write_Cmd16(0x0032);    TFT_Write_Data16(0x0000);
+    TFT_Write_Cmd16(0x0033);    TFT_Write_Data16(0x0000);
+    TFT_Write_Cmd16(0x0034);    TFT_Write_Data16(0x00DB);
+    TFT_Write_Cmd16(0x0035);    TFT_Write_Data16(0x0000);
+    TFT_Write_Cmd16(0x0036);    TFT_Write_Data16(0x00AF);
+    TFT_Write_Cmd16(0x0037);    TFT_Write_Data16(0x0000);
+    TFT_Write_Cmd16(0x0038);    TFT_Write_Data16(0x00DB);
+    TFT_Write_Cmd16(0x0039);    TFT_Write_Data16(0x0000);
+
+    delay_ms(10);
+
+    TFT_Write_Cmd16(0x00FF);    TFT_Write_Data16(0x0003);
+    TFT_Write_Cmd16(0x0050);    TFT_Write_Data16(0x0207);
+    TFT_Write_Cmd16(0x0051);    TFT_Write_Data16(0x0406);
+    TFT_Write_Cmd16(0x0052);    TFT_Write_Data16(0x0104);
+    TFT_Write_Cmd16(0x0053);    TFT_Write_Data16(0x2222);
+    TFT_Write_Cmd16(0x0054);    TFT_Write_Data16(0x0A04);
+    TFT_Write_Cmd16(0x0055);    TFT_Write_Data16(0x0306);
+    TFT_Write_Cmd16(0x0056);    TFT_Write_Data16(0x0404);
+    TFT_Write_Cmd16(0x0057);    TFT_Write_Data16(0x0105);
+    TFT_Write_Cmd16(0x0058);    TFT_Write_Data16(0x2122);
+    TFT_Write_Cmd16(0x0059);    TFT_Write_Data16(0x0704);
+
+    TFT_Write_Cmd16(0x00B0);    TFT_Write_Data16(0x1D11);
+    TFT_Write_Cmd16(0x00B1);    TFT_Write_Data16(0x0A0A);
+
+    TFT_Write_Cmd16(0x00FF);    TFT_Write_Data16(0x0000);
+
+    TFT_Write_Cmd16(0x0007);    TFT_Write_Data16(0x1017);
+
+    TFT_Write_Cmd16(0x0022);
+
+
+    delay_ms(200);

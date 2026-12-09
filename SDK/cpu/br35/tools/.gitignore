@@ -1,0 +1,13 @@
+UI工程/**/*
+
+
+download/watch/respack/all/**/*
+download/watch/respack/output/**/*
+download/watch/respack/tools/images/*
+
+download/watch/md5.bin
+download/watch/watch.bin
+data.bin
+text.bin
+download/watch/respack/tools/res_ver.h
+download/watch/respack/tools/result.xml

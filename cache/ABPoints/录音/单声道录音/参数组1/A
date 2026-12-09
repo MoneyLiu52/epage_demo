@@ -1,0 +1,117 @@
+[
+ {
+  "node": "4f39be3f-e8c8-4c3c-b53c-ec827c787669",
+  "parentTab": "id_1731490858522_0",
+  "group": 1731488205332,
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1671070268689_0",
+       "list": [
+        {
+         "id": "id_1671070296872_1",
+         "value": [
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "id": "id_1675824280474_161",
+       "list": [
+        {
+         "id": "id_1671073072823_3",
+         "value": 0
+        },
+        {
+         "id": "id_1727164994754_0",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "ADC1"
+  }
+ },
+ {
+  "node": "7a3d4b9c-4ede-40af-a56e-9418de0e4c7e",
+  "parentTab": "id_1731490858522_0",
+  "group": 1731488205332,
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1682580902370_0",
+       "list": [
+        {
+         "id": "id_1682666755532_2",
+         "value": 1
+        },
+        {
+         "id": "id_1713834265905_0",
+         "value": 0
+        },
+        {
+         "id": "id_1682666801718_3",
+         "value": 44100
+        },
+        {
+         "id": "id_1682667012781_7",
+         "value": 64000
+        },
+        {
+         "id": "id_1682580918689_1",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "A2C1"
+  }
+ },
+ {
+  "node": "b85523dc-a0cf-4738-9977-e8574194589f",
+  "parentTab": "id_1731490858522_0",
+  "group": 1731488205332,
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1682646307477_1",
+       "list": [
+        {
+         "id": "id_1682646315278_2",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "E2CB2"
+  }
+ }
+]

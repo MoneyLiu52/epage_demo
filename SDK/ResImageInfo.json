@@ -1,0 +1,21 @@
+{
+  "size": 204,
+  "compressSize": 580,
+  "compressRate": "-184.31%",
+  "data": [
+    {
+      "name": "GUI_RES_T_PNG",
+      "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+      "dstPath": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\rle\\image\\4b000015.zip",
+      "size": 204,
+      "compressSize": 580,
+      "compressRate": "-184.31%",
+      "compressType": "压缩等级1",
+      "colorFormat": "ARGB8565",
+      "block": "64x1",
+      "clut": "ARGB8888",
+      "yuv": "YUYU"
+    }
+  ],
+  "error": "打包图片信息失败，处理的图片数量不一致, 总图片数量: NaN, 处理的图片数量: 1"
+}

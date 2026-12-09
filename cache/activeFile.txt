@@ -1,0 +1,11 @@
+{
+ "activeFile": {
+  "type": 1,
+  "fileName": "src\\蓝牙配置.json",
+  "binName": "btcfg.bin",
+  "showName": "蓝牙配置"
+ },
+ "currentVariant": {
+  "name": ""
+ }
+}

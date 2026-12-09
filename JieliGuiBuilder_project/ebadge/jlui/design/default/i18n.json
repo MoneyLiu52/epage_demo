@@ -1,0 +1,2055 @@
+{
+  "keys": [
+    {
+      "content": "reset"
+    },
+    {
+      "content": "restart"
+    },
+    {
+      "content": "shutdown"
+    },
+    {
+      "content": "connect_app"
+    },
+    {
+      "content": "alarm"
+    },
+    {
+      "content": "no_notifications"
+    },
+    {
+      "content": "getup"
+    },
+    {
+      "content": "click_to_close"
+    },
+    {
+      "content": "reminder"
+    },
+    {
+      "content": "click_to_start"
+    },
+    {
+      "content": "listening"
+    },
+    {
+      "content": "in_talk"
+    },
+    {
+      "content": "click_to_finish"
+    },
+    {
+      "content": "tap_to_start"
+    },
+    {
+      "content": "tap_to_start_home"
+    },
+    {
+      "content": "hi_saymi"
+    },
+    {
+      "content": "ai_translate"
+    },
+    {
+      "content": "language_local"
+    }
+  ],
+  "data": [
+    {
+      "content": "zh_CN",
+      "font": "simhei",
+      "fontSize": 16,
+      "data": {
+        "reset": {
+          "content": "重置",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "重启",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "关机",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "连接应用",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "闹钟",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "无通知",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "起床",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "点击关闭",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "提醒",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "点击开始",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "聆听中...",
+          "font": "",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "对话中...",
+          "font": "",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "点击完成",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "轻点开始",
+          "font": "",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "轻点开始",
+          "font": "",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "嗨，saymi",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "AI翻译",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "中文",
+          "font": "",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "en",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Reset",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Restart",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Shutdown",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Connect App",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Alarm",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "No Notifications",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Get Up",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Click to Close",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Reminder",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Click to Start",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Listening",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "In Conversation",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Click to Finish",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Tap to Start",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Tap to Start",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Hi, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "AI Translate",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "English",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "zh_TW",
+      "font": "simsun",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "重設",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "重新啟動",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "關機",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "連線應用",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "鬧鐘",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "無通知",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "起床",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "點擊關閉",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "提醒",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "點擊開始",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "聆聽",
+          "font": "simsun",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "對話中",
+          "font": "simsun",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "點擊完成",
+          "font": "simsun",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "點按開始",
+          "font": "simsun",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "點按開始",
+          "font": "simsun",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "嗨，saymi",
+          "font": "simsun",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "AI翻譯",
+          "font": "simhei",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "繁體中文",
+          "font": "simsun",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "ko",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "재설정",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "다시 시작",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "종료",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "앱 연결",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "알람",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "알림 없음",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "일어나기",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "클릭하여 닫기",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "알림",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "클릭하여 시작",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "듣는 중",
+          "font": "batangche",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "대화 중",
+          "font": "batangche",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "클릭하여 완료",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "탭하여 시작",
+          "font": "batangche",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "탭하여 시작",
+          "font": "batangche",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "안녕, 세이미",
+          "font": "batangche",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "AI",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "한국어",
+          "font": "batangche",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "fr",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Réinitialiser",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Redémarrer",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Arrêter",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Connecter l'application",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Alarme",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Aucune notification",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Se lever",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Cliquez pour fermer",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Rappel",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Cliquez pour démarrer",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Écoute",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "En conversation",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Cliquez pour terminer",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Tapez pour démarrer",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Tapez pour démarrer",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Salut, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "Traduction IA",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Français",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "de",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Zurücksetzen",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Neu starten",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Herunterfahren",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "App verbinden",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Alarm",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Keine Benachrichtigungen",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Aufstehen",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Klicken zum Schließen",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Erinnerung",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Klicken zum Starten",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Zuhören",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "Im Gespräch",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Klicken zum Beenden",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Tippen zum Starten",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Tippen zum Starten",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Hallo, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "KI-Übersetzung",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Deutsch",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "it",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Reimposta",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Riavvia",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Spegni",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Connetti app",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Allarme",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Nessuna notifica",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Alzati",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Clicca per chiudere",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Promemoria",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Clicca per avviare",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "In ascolto",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "In conversazione",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Clicca per terminare",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Tocca per avviare",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Tocca per avviare",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Ciao, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "Traduzione IA",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Italiano",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "pt",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Redefinir",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Reiniciar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Desligar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Conectar app",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Alarme",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Sem notificações",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Levantar-se",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Clique para fechar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Lembrete",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Clique para iniciar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Ouvindo",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "Em conversa",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Clique para concluir",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Toque para iniciar",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Toque para iniciar",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Olá, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "Tradução IA",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Português",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "es",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Restablecer",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Reiniciar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Apagar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Conectar app",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Alarma",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Sin notificaciones",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Levantarse",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Clic para cerrar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Recordatorio",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Clic para iniciar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Escuchando",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "En conversación",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Clic para finalizar",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Toca para iniciar",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Toca para iniciar",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Hola, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "Traducción IA",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Español",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "ru",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Сброс",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Перезапустить",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Выключить",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Подключить приложение",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Будильник",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Нет уведомлений",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Встать",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Нажмите для закрытия",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Напоминание",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Нажмите для запуска",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Прослушивание",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "В разговоре",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Нажмите для завершения",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Коснитесь для запуска",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Коснитесь для запуска",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Привет, Сайми",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "Перевод ИИ",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Русский",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "tr",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Sıfırla",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Yeniden başlat",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Kapat",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Uygulama bağla",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Alarm",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Bildirim yok",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Kalk",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Kapatmak için tıkla",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Hatırlatma",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Başlatmak için tıkla",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Dinliyor",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "Konuşma halinde",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Bitirmek için tıkla",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Başlatmak için dokun",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Başlatmak için dokun",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Merhaba, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "Yapay Zeka Çeviri",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Türkçe",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "th",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "รีเซ็ต",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "รีสตาร์ท",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "ปิดระบบ",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "เชื่อมต่อแอป",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "ปลุก",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "ไม่มีการแจ้งเตือน",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "ตื่น",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "คลิกเพื่อปิด",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "การเตือน",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "คลิกเพื่อเริ่ม",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "กำลังฟัง",
+          "font": "tahoma",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "กำลังสนทนา",
+          "font": "tahoma",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "คลิกเพื่อเสร็จสิ้น",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "แตะเพื่อเริ่ม",
+          "font": "tahoma",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "แตะเพื่อเริ่ม",
+          "font": "tahoma",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "สวัสดี เซย์มิ",
+          "font": "tahoma",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "แปลด้วย AI",
+          "font": "tahoma",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "ภาษาไทย",
+          "font": "tahoma",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "ar_AE",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "إعادة ضبط",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "إعادة تشغيل",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "إيقاف التشغيل",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "توصيل التطبيق",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "المنبه",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "لا إشعارات",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "انهض",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "انقر للإغلاق",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "تذكير",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "انقر للبدء",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "الاستماع",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "في محادثة",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "انقر للإنهاء",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "اضغط للبدء",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "اضغط للبدء",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "مرحباً، سايمي",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "الترجمة بالذكاء الاصطناعي",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "العربية",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "vi",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Đặt lại",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Khởi động lại",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Tắt máy",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Kết nối ứng dụng",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Báo thức",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Không có thông báo",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Thức dậy",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Nhấp để đóng",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Lời nhắc",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Nhấp để bắt đầu",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Đang nghe",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "Đang hội thoại",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Nhấp để hoàn thành",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Chạm để bắt đầu",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Chạm để bắt đầu",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Chào, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "Dịch AI",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Tiếng Việt",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    },
+    {
+      "content": "ms",
+      "font": "arial_unicode_ms",
+      "fontSize": 11,
+      "data": {
+        "reset": {
+          "content": "Set semula",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "restart": {
+          "content": "Mulakan semula",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "shutdown": {
+          "content": "Matikan",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "connect_app": {
+          "content": "Sambungkan aplikasi",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "alarm": {
+          "content": "Penggera",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "no_notifications": {
+          "content": "Tiada pemberitahuan",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "getup": {
+          "content": "Bangun",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_close": {
+          "content": "Klik untuk tutup",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "reminder": {
+          "content": "Peringatan",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_start": {
+          "content": "Klik untuk mula",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "listening": {
+          "content": "Mendengar",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "in_talk": {
+          "content": "Sedang berbual",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "click_to_finish": {
+          "content": "Klik untuk selesai",
+          "font": "arial_unicode_ms",
+          "fontSize": 11,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start": {
+          "content": "Sentuh untuk mula",
+          "font": "arial_unicode_ms",
+          "fontSize": 12,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "tap_to_start_home": {
+          "content": "Sentuh untuk mula",
+          "font": "arial_unicode_ms",
+          "fontSize": 10,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "hi_saymi": {
+          "content": "Hai, Saymi",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "ai_translate": {
+          "content": "Terjemahan AI",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        },
+        "language_local": {
+          "content": "Bahasa Melayu",
+          "font": "calibri",
+          "fontSize": 16,
+          "isTransform": false,
+          "isArgs": false
+        }
+      }
+    }
+  ]
+}

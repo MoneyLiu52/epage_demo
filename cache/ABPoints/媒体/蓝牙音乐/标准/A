@@ -1,0 +1,498 @@
+[
+ {
+  "node": "22f007e7-0c2a-4d0b-8e1c-66d82986cdff",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "",
+   "list": [
+    {
+     "name": "arg0",
+     "enable": true,
+     "data": [
+      {
+       "id": "id_1693539807876_1",
+       "list": [
+        {
+         "id": "id_1693469084872_1",
+         "value": 0
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "name": "A2DP_RX3"
+  }
+ },
+ {
+  "node": "f96a7cdd-e6a0-4b1e-82c6-07cf6cf6eaf0",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "enable": true,
+     "data": [
+      {
+       "id": "id_1693539807876_1",
+       "list": [
+        {
+         "id": "id_1693469084872_1",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "bypass": false
+    }
+   ],
+   "name": "config423583"
+  }
+ },
+ {
+  "node": "30305f3c-f00d-4bc9-ac92-14bea2e84e6b",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "enable": true,
+     "data": [
+      {
+       "id": "id_1676447331464_3",
+       "list": [
+        {
+         "id": "id_1681280938229_0",
+         "value": 0
+        },
+        {
+         "id": "id_1676447481291_4",
+         "value": 100
+        },
+        {
+         "id": "id_1676447941026_6",
+         "value": -45
+        },
+        {
+         "id": "id_1678088452701_0",
+         "value": 1
+        },
+        {
+         "id": "id_1677290960342_0",
+         "value": 0
+        },
+        {
+         "id": "id_1690535811640_0",
+         "value": 50
+        },
+        {
+         "id": "id_1676801188975_0",
+         "value": 50
+        }
+       ]
+      },
+      {
+       "id": "id_1677751149521_1",
+       "list": []
+      }
+     ],
+     "bypass": false
+    }
+   ],
+   "name": "Vol_BtmMusic"
+  }
+ },
+ {
+  "node": "ad4cbc08-7deb-4b83-adcf-c68e128edc4c",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "",
+   "bypass": false,
+   "list": [
+    {
+     "gain": 0,
+     "bypass": false,
+     "data": [
+      {
+       "index": 0,
+       "type": 2,
+       "CenterFrequency": 25,
+       "Gain": 0,
+       "QValue": 0.7,
+       "fEnable": true,
+       "name": "1"
+      },
+      {
+       "index": 1,
+       "type": 2,
+       "CenterFrequency": 136,
+       "Gain": 0,
+       "QValue": 0.7,
+       "fEnable": true,
+       "name": "2"
+      },
+      {
+       "index": 2,
+       "type": 2,
+       "CenterFrequency": 735,
+       "Gain": 0,
+       "QValue": 0.7,
+       "fEnable": true,
+       "name": "3"
+      },
+      {
+       "index": 3,
+       "type": 2,
+       "CenterFrequency": 3984,
+       "Gain": 0,
+       "QValue": 0.7,
+       "fEnable": true,
+       "name": "4"
+      },
+      {
+       "index": 4,
+       "type": 2,
+       "CenterFrequency": 21599,
+       "Gain": 0,
+       "QValue": 0.7,
+       "fEnable": true,
+       "name": "5"
+      }
+     ],
+     "sampleRate": 48000,
+     "range": 20,
+     "name": "arg0",
+     "enable": true
+    }
+   ],
+   "name": "SWEQ144051"
+  }
+ },
+ {
+  "node": "04e3e8d7-b3ea-47d3-8259-e9a270698348",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "bypass": false,
+     "attacktime": 100,
+     "releasetime": 200,
+     "inputgain": 0,
+     "outputgain": 0,
+     "rmstime": 25,
+     "algorithm": 0,
+     "precision": 1,
+     "type": 1,
+     "data": [
+      [
+       -90,
+       -90
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       20,
+       20
+      ]
+     ],
+     "name": "arg0",
+     "enable": true
+    }
+   ],
+   "name": "Drc0Media"
+  }
+ },
+ {
+  "node": "e51adc58-6ee5-4781-a38d-76541f5937bc",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "enable": true,
+     "data": [
+      {
+       "id": "id_1678246329785_2",
+       "list": [
+        {
+         "id": "id_1677642341249_0",
+         "value": 50
+        },
+        {
+         "id": "id_1677642343355_1",
+         "value": 8
+        },
+        {
+         "id": "id_1677642344547_2",
+         "value": 0
+        }
+       ]
+      },
+      {
+       "id": "id_1702378606977_0",
+       "list": [
+        {
+         "id": "id_1693469084872_1",
+         "value": 0
+        },
+        {
+         "id": "id_1700793916475_9",
+         "value": 1
+        },
+        {
+         "id": "id_1702007204493_0",
+         "value": 0
+        },
+        {
+         "id": "id_1700793979466_10",
+         "value": 0
+        }
+       ],
+       "expand": 2
+      }
+     ],
+     "bypass": false
+    }
+   ],
+   "name": "ClassDDriver232"
+  }
+ },
+ {
+  "node": "f217303e-f73e-4804-8107-d96b74b2ed72",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "enable": true,
+     "data": [
+      {
+       "id": "id_1676447331464_3",
+       "list": [
+        {
+         "id": "id_1681280938229_0",
+         "value": 0
+        },
+        {
+         "id": "id_1676447481291_4",
+         "value": 16
+        },
+        {
+         "id": "id_1676447941026_6",
+         "value": -45
+        },
+        {
+         "id": "id_1678088452701_0",
+         "value": 1
+        },
+        {
+         "id": "id_1677290960342_0",
+         "value": 0
+        },
+        {
+         "id": "id_1690535811640_0",
+         "value": 8
+        },
+        {
+         "id": "id_1676801188975_0",
+         "value": 8
+        }
+       ]
+      },
+      {
+       "id": "id_1677751149521_1",
+       "list": []
+      }
+     ],
+     "bypass": false
+    }
+   ],
+   "name": "Vol_FileMusic"
+  }
+ },
+ {
+  "node": "c7295d75-276d-4a54-a325-7f33f07bbddd",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1682580902370_0",
+       "list": [
+        {
+         "id": "id_1682666755532_2",
+         "value": 2
+        },
+        {
+         "id": "id_1713834265905_0",
+         "value": 0
+        },
+        {
+         "id": "id_1682666801718_3",
+         "value": 0
+        },
+        {
+         "id": "id_1682667012781_7",
+         "value": 16000
+        },
+        {
+         "id": "id_1682580918689_1",
+         "value": "0x10"
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "A2C4"
+  }
+ },
+ {
+  "node": "93118bc8-9a8d-4b7f-b649-e0617c036b54",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1682580902370_0",
+       "list": [
+        {
+         "id": "id_1721702321944_0",
+         "value": 0
+        },
+        {
+         "id": "id_1721630551590_4",
+         "value": 0
+        },
+        {
+         "id": "id_1721629977974_0",
+         "value": 0
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "A2DP_TX1"
+  }
+ },
+ {
+  "node": "bd3bda37-fcff-486e-b301-e0aa186d209c",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1675825867879_27",
+       "list": [
+        {
+         "id": "id_1704936301911_1",
+         "value": 1
+        }
+       ]
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "ChannelMerBF8E1"
+  }
+ },
+ {
+  "node": "52cf5326-04c7-456f-ade0-e6536807a315",
+  "parentTab": "id_1729858318979_1",
+  "group": "id_1729858319041_4",
+  "mode": {
+   "current": "arg0",
+   "bypass": false,
+   "list": [
+    {
+     "name": "arg0",
+     "data": [
+      {
+       "id": "id_1678246329785_2",
+       "list": [
+        {
+         "id": "id_1677642341249_0",
+         "value": 50
+        },
+        {
+         "id": "id_1677642343355_1",
+         "value": 8
+        },
+        {
+         "id": "id_1677642344547_2",
+         "value": 0
+        }
+       ]
+      },
+      {
+       "id": "id_1702378606977_0",
+       "list": [
+        {
+         "id": "id_1693469084872_1",
+         "value": 0
+        },
+        {
+         "id": "id_1700793916475_9",
+         "value": 1
+        },
+        {
+         "id": "id_1702007204493_0",
+         "value": 0
+        },
+        {
+         "id": "id_1700793979466_10",
+         "value": 0
+        }
+       ],
+       "expand": 2
+      }
+     ],
+     "enable": true,
+     "bypass": false
+    }
+   ],
+   "name": "ClassDDriv5D986"
+  }
+ }
+]

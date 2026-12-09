@@ -1,0 +1,23 @@
+﻿<?xml version="2.0" encoding="UTF-8"?>
+<Resbuilder>
+    <PageList>
+        <Page id="0">
+            <ColorList/>
+            <PictureList>
+                <Picture format="ARGB8565" id="1" convert_size="19200" compress_size="3748" ratio="19.52%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_1clock.png</Picture>
+                <Picture format="ARGB8565" id="2" convert_size="19200" compress_size="3284" ratio="17.10%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_4music.png</Picture>
+                <Picture format="ARGB8565" id="3" convert_size="19200" compress_size="4000" ratio="20.83%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_6weather.png</Picture>
+                <Picture format="ARGB8565" id="4" convert_size="19200" compress_size="2861" ratio="14.90%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_2telephone.png</Picture>
+                <Picture format="ARGB8565" id="5" convert_size="19200" compress_size="4070" ratio="21.20%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_10heart_rate.png</Picture>
+                <Picture format="ARGB8565" id="6" convert_size="19200" compress_size="2974" ratio="15.49%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_3information.png</Picture>
+                <Picture format="ARGB8565" id="7" convert_size="19200" compress_size="4696" ratio="24.46%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_5alarm_clock.png</Picture>
+                <Picture format="ARGB8565" id="8" convert_size="19200" compress_size="2957" ratio="15.40%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_7bedside_lamp.png</Picture>
+                <Picture format="ARGB8565" id="9" convert_size="19200" compress_size="4325" ratio="22.53%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_11Blood_oxygen.png</Picture>
+                <Picture format="ARGB8565" id="10" convert_size="19200" compress_size="4294" ratio="22.36%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_9indoor_sports.png</Picture>
+                <Picture format="ARGB8565" id="11" convert_size="19200" compress_size="4348" ratio="22.65%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_8outdoor_sports.png</Picture>
+                <Picture format="ARGB8565" id="12" convert_size="19200" compress_size="3638" ratio="18.95%">H:\SoftwareCode\LVGL\LV8\707-watch-standard-lv8\SDK\lv_port_pc_vscode\res-pack-tools\gpu-rle-pack\tools\images\menu_12blood_pressure.png</Picture>
+            </PictureList>
+            <CellList/>
+        </Page>
+    </PageList>
+</Resbuilder>

@@ -1,0 +1,9 @@
+watch/download_jlui.bat -text
+watch/respack/tools/process_image.bat -text
+watch/respack/tools/Clear.bat -text
+watch/respack/batch_process_images.bat -text
+watch/download_jlui_csc.bat -text
+watch/download_lvgl.bat -text
+watch/download_jlui_demo.bat -text
+watch/download.bat -text
+

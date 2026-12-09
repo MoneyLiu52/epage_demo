@@ -1,0 +1,3113 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  bit_clr_ie = ABSOLUTE(0xfc9bc);
+  lp_signature_set = ABSOLUTE(0xffd68);
+  memcpy = ABSOLUTE(0xffd6c);
+  memmove = ABSOLUTE(0xffd70);
+  memcmp = ABSOLUTE(0xffd74);
+  memset = ABSOLUTE(0xffd78);
+  memchr = ABSOLUTE(0xffd7c);
+  strcmp = ABSOLUTE(0xffd80);
+  strcpy = ABSOLUTE(0xffd84);
+  strncpy = ABSOLUTE(0xffd88);
+  strlen = ABSOLUTE(0xffd8c);
+  strncmp = ABSOLUTE(0xffd90);
+  strstr = ABSOLUTE(0xffd94);
+  strchr = ABSOLUTE(0xffd98);
+  strrchr = ABSOLUTE(0xffd9c);
+  strcat = ABSOLUTE(0xffda0);
+  __divdi3 = ABSOLUTE(0xffda4);
+  __umoddi3 = ABSOLUTE(0xffda8);
+  __muldi3 = ABSOLUTE(0xffdac);
+  __udivdi3 = ABSOLUTE(0xffdb0);
+  __udivmoddi4 = ABSOLUTE(0xffdb4);
+  ic_pll_init = ABSOLUTE(0xffdb8);
+  sfc_suspend = ABSOLUTE(0xffdbc);
+  sfc_resume = ABSOLUTE(0xffdc0);
+  sfc_drop_cache = ABSOLUTE(0xffdc4);
+  sfc_boot = ABSOLUTE(0xffdc8);
+  sfc_entry_continue_mode = ABSOLUTE(0xffdcc);
+  ota_jump_mode = ABSOLUTE(0xffdd0);
+  DcuInitial = ABSOLUTE(0xffdd4);
+  DcuFlushinvAll = ABSOLUTE(0xffdd8);
+  DcuWaitIdle = ABSOLUTE(0xffddc);
+  IcuInitial = ABSOLUTE(0xffde0);
+  IcuFlushinvAll = ABSOLUTE(0xffde4);
+  IcuWaitIdle = ABSOLUTE(0xffde8);
+  DcuEnable = ABSOLUTE(0xffdec);
+  DcuFlushRegion = ABSOLUTE(0xffdf0);
+  L1iWaitCmdDone = ABSOLUTE(0xfb096);
+  L1iWaitIdle = ABSOLUTE(0xfb0ce);
+  chip_crc16 = ABSOLUTE(0xffdf4);
+  CrcDecode = ABSOLUTE(0xffdf8);
+  mask_init = ABSOLUTE(0xffdfc);
+  wdt_clear = ABSOLUTE(0xffe00);
+  nvram_set_boot_state = ABSOLUTE(0xffe04);
+  chip_reset = ABSOLUTE(0xffe08);
+  flash_poweron = ABSOLUTE(0xffe0c);
+  flash_poweron_base = ABSOLUTE(0xffe10);
+  flash_poweroff = ABSOLUTE(0xffe14);
+  flash_poweroff_base = ABSOLUTE(0xffe18);
+  spi_io_mount = ABSOLUTE(0xffe1c);
+  spi_io_unmount = ABSOLUTE(0xffe20);
+  get_sfc_read_mode = ABSOLUTE(0xffe24);
+  spi_port_io_init = ABSOLUTE(0xffe28);
+  spi_port_io_uninit = ABSOLUTE(0xffe2c);
+  usb_slave_mode = ABSOLUTE(0xffe30);
+  uart_set_dma_dir = ABSOLUTE(0xffe34);
+  doe = ABSOLUTE(0xffe38);
+  LZ4_setStreamDecode = ABSOLUTE(0xffe3c);
+  LZ4_decompress_safe_continue = ABSOLUTE(0xffe40);
+  LZ4_decompress_generic = ABSOLUTE(0xffe44);
+  LZ4_decompress_safe_usingDict = ABSOLUTE(0xffe48);
+  dec_isd_cfg_ini = ABSOLUTE(0xffe4c);
+  rom_nand_flash_get_features = ABSOLUTE(0xffe50);
+  rom_nand_flash_set_features = ABSOLUTE(0xffe54);
+  pcTaskName = ABSOLUTE(0xffe58);
+  uxTaskStack = ABSOLUTE(0xffe5c);
+  uxTaskStackDepth = ABSOLUTE(0xffe60);
+  OSCtxSw2 = ABSOLUTE(0xffe64);
+  OSCtxSw = ABSOLUTE(0xffe68);
+  os_init = ABSOLUTE(0xffe6c);
+  os_current_task_prio = ABSOLUTE(0xffe70);
+  os_current_task_stask_size = ABSOLUTE(0xffe74);
+  os_time_get = ABSOLUTE(0xffe78);
+  os_task_create_static = ABSOLUTE(0xffe7c);
+  os_task_coreaffinityset = ABSOLUTE(0xffe80);
+  os_task_create_affinity_core = ABSOLUTE(0xffe84);
+  os_task_create = ABSOLUTE(0xffe88);
+  rom_os_time_dly = ABSOLUTE(0xffe8c);
+  os_task_del_req = ABSOLUTE(0xffe90);
+  os_task_del_res = ABSOLUTE(0xffe94);
+  os_task_del = ABSOLUTE(0xffe98);
+  os_taskq_post = ABSOLUTE(0xffe9c);
+  os_taskq_accept = ABSOLUTE(0xffea0);
+  __os_taskq_pend = ABSOLUTE(0xffea4);
+  os_sem_create = ABSOLUTE(0xffea8);
+  os_sem_del = ABSOLUTE(0xffeac);
+  rom_os_sem_pend = ABSOLUTE(0xffeb0);
+  os_sem_post = ABSOLUTE(0xffeb4);
+  os_sem_set = ABSOLUTE(0xffeb8);
+  os_sem_query = ABSOLUTE(0xffebc);
+  os_sem_valid = ABSOLUTE(0xffec0);
+  os_mutex_create = ABSOLUTE(0xffec4);
+  os_mutex_del = ABSOLUTE(0xffec8);
+  rom_os_mutex_pend = ABSOLUTE(0xffecc);
+  os_mutex_post = ABSOLUTE(0xffed0);
+  os_mutex_valid = ABSOLUTE(0xffed4);
+  os_q_create = ABSOLUTE(0xffed8);
+  os_q_del = ABSOLUTE(0xffedc);
+  os_q_flush = ABSOLUTE(0xffee0);
+  os_taskq_flush = ABSOLUTE(0xffee4);
+  os_q_pend = ABSOLUTE(0xffee8);
+  os_q_recv = ABSOLUTE(0xffeec);
+  os_q_peek = ABSOLUTE(0xffef0);
+  os_q_post = ABSOLUTE(0xffef4);
+  os_q_post_to_back = ABSOLUTE(0xffef8);
+  os_q_post_to_front = ABSOLUTE(0xffefc);
+  os_q_query = ABSOLUTE(0xfff00);
+  os_q_valid = ABSOLUTE(0xfff04);
+  os_task_get_handle = ABSOLUTE(0xfff08);
+  OSInit = ABSOLUTE(0xfff0c);
+  OSSchedLock = ABSOLUTE(0xfff10);
+  OSSchedUnlock = ABSOLUTE(0xfff14);
+  OSIdleOtherCore = ABSOLUTE(0xfff18);
+  OSResumOtherCore = ABSOLUTE(0xfff1c);
+  os_time_tick = ABSOLUTE(0xfff20);
+  OS_SchedRoundRobin = ABSOLUTE(0xfff24);
+  OS_EventTaskRdy = ABSOLUTE(0xfff28);
+  OS_EventTaskWait = ABSOLUTE(0xfff2c);
+  OS_EventTO = ABSOLUTE(0xfff30);
+  OS_Sched = ABSOLUTE(0xfff34);
+  OSUpdateIdleTime = ABSOLUTE(0xfff38);
+  prvGetExpectedIdleTime = ABSOLUTE(0xfff3c);
+  os_taskq_post_msg = ABSOLUTE(0xfff40);
+  os_taskq_post_event = ABSOLUTE(0xfff44);
+  os_taskq_post_type = ABSOLUTE(0xfff48);
+  task_queue_post_event = ABSOLUTE(0xfff4c);
+  task_queue_post_msg = ABSOLUTE(0xfff50);
+  task_queue_post = ABSOLUTE(0xfff54);
+  OSTaskQFlush = ABSOLUTE(0xfff58);
+  __OSTaskQFlushMsg = ABSOLUTE(0xfff5c);
+  os_taskq_pend = ABSOLUTE(0xfff60);
+  os_taskq_pend_timeout = ABSOLUTE(0xfff64);
+  os_current_task_rom = ABSOLUTE(0xfff68);
+  OSTimeDly = ABSOLUTE(0xfff6c);
+  OSTimeDlyResume = ABSOLUTE(0xfff70);
+  OSTimeGet = ABSOLUTE(0xfff74);
+  OSTimeSet = ABSOLUTE(0xfff78);
+  OSTCBCur = ABSOLUTE(0x100328);
+  OSRunning = ABSOLUTE(0x100320);
+  OSRdyTbl = ABSOLUTE(0x10031c);
+  OSIdleCtr = ABSOLUTE(0x100318);
+  OSTCBHighRdy = ABSOLUTE(0x100324);
+  OSTCBPrioTbl = ABSOLUTE(0x10032c);
+  idle_tcb = ABSOLUTE(0x100430);
+  OSLockNesting = ABSOLUTE(0x100314);
+  OSNextTaskUnblockTime = ABSOLUTE(0x10042c);
+  cpu1_run_flag = ABSOLUTE(0x10048c);
+  OS_Affinity_Enable = ABSOLUTE(0x1002d2);
+  MASK_CONFIG_CPU_UNMASK_IRQ_ENABLE = ABSOLUTE(0x1002d0);
+  OS_Sw_Sf_Irq_Num = ABSOLUTE(0x1002d1);
+  OSTaskCreate = ABSOLUTE(0xfff7c);
+  os_taskq_del_type = ABSOLUTE(0xfff80);
+  pmalloc_init = ABSOLUTE(0xfff84);
+  pmalloc = ABSOLUTE(0xfff88);
+  pfree = ABSOLUTE(0xfff8c);
+  pmalloc_get_unused_pages = ABSOLUTE(0xfff90);
+  get_physic_address = ABSOLUTE(0xfff94);
+  pmalloc_get_hdl = ABSOLUTE(0xfff98);
+  vmm_init_ = ABSOLUTE(0xfff9c);
+  vmalloc_ = ABSOLUTE(0xfffa0);
+  vfree_ = ABSOLUTE(0xfffa4);
+  vmem_get_phy_adr = ABSOLUTE(0xfffa8);
+  vmem_start = ABSOLUTE(0xfffac);
+  vmem_end = ABSOLUTE(0xfffb0);
+  vmalloc_get_hdl = ABSOLUTE(0xfffb4);
+  vmalloc_v2 = ABSOLUTE(0xfffb8);
+  vfree_v2 = ABSOLUTE(0xfffbc);
+  vcopy_ = ABSOLUTE(0xfffc0);
+  lock_vir_mem = ABSOLUTE(0xfffc4);
+  unlock_vir_mem = ABSOLUTE(0xfffc8);
+  hw_mmu_disable = ABSOLUTE(0xfffcc);
+  get_sbc_frame_info = ABSOLUTE(0xfffd0);
+  get_sbc_dec_ops = ABSOLUTE(0xfffd4);
+  sbc_dec_loop_u = ABSOLUTE(0xfffd8);
+  sbc_unpack_frame_u = ABSOLUTE(0xfffdc);
+  sbc_synthesize_audio_u = ABSOLUTE(0xfffe0);
+  sbc_oput_deal_normal = ABSOLUTE(0xfffe4);
+  sbc_oput_deal_To_ch2 = ABSOLUTE(0xfffe8);
+  sbc_bit_offset4 = ABSOLUTE(0xf88c0);
+  sbc_bit_offset8 = ABSOLUTE(0xf8900);
+  sbc_proto4_m0 = ABSOLUTE(0xf8980);
+  sbc_proto4_m1 = ABSOLUTE(0xf89d0);
+  sbc_proto8_m0 = ABSOLUTE(0xf8a20);
+  sbc_proto8_m1 = ABSOLUTE(0xf8ac0);
+  syn_matrix4 = ABSOLUTE(0xf8b60);
+  syn_matrix8 = ABSOLUTE(0xf8be0);
+  crc8_table = ABSOLUTE(0xf87c0);
+  sbc_div_new_table = ABSOLUTE(0xf8de0);
+  need_fix_iir_filter_buf = ABSOLUTE(0xfffec);
+  fix_iir_filter_init = ABSOLUTE(0xffff0);
+  fix_iir_filter_update = ABSOLUTE(0xffff4);
+  fix_iir_filter_run = ABSOLUTE(0xffff8);
+  fix_iir_filter_clear_mem = ABSOLUTE(0xffffc);
+  _SFC_MEMORY_START_ADDR = ABSOLUTE(0xc000000);
+  _IRQ_MEM_ADDR = ABSOLUTE(0x100000);
+  _RAM_LIMIT_L = ABSOLUTE(0x100000);
+  _RAM_LIMIT_H = ABSOLUTE(0x137000);
+  _MASK_USED_MEM_END = ABSOLUTE(0x101310);
+  _MASK_EXPORT_MEM_BEGIN = ABSOLUTE(0x100200);
+  _MASK_EXPORT_MEM_SIZE = ABSOLUTE(0x34c);
+  _UBOOT_LOADER_RAM_START = ABSOLUTE(0x102600);
+  _UBOOT_LOADER_RAM_END = ABSOLUTE(0x137000);
+  _UBOOT_LOADER_RAM_SIZE = ABSOLUTE(0x34a00);
+  g_boot_soft_flag = ABSOLUTE(0x100204);
+  irq_lock_cnt = ABSOLUTE(0x1002b8);
+  efuse_page0 = ABSOLUTE(0x1002ac);
+  efuse_page1 = ABSOLUTE(0x1002b0);
+  efuse_page2 = ABSOLUTE(0x1002b4);
+  nvram_list = ABSOLUTE(0x100214);
+  exception_irq_handler = ABSOLUTE(0xf8004);
+
+EXTERN(
+_start
+
+
+
+
+source_node_adapter
+classd_node_adapter
+
+
+
+clk_sync_node_adapter
+decoder_node_adapter
+resample_node_adapter
+bt_audio_sync_node_adapter
+
+
+
+adc_file_plug
+
+
+
+tone_file_plug
+ring_file_plug
+key_tone_file_plug
+sbc_decoder_plug
+sine_dec_plug
+pcm_dec_plug
+msbc_encoder_soft_plug
+
+
+
+msbc_decoder_plug
+
+
+
+sbc_encoder_soft_plug
+
+
+
+cvsd_encoder_plug
+cvsd_decoder_plug
+sound_splitter_node_adapter
+wdrc_node_adapter
+g729_dec_plug
+fat_vfs_ops
+
+
+
+fat_sdfile_fat_ops
+
+
+
+fat_sdfile_fat_ops
+sdfile_resfile_ops
+sdfile_vfs_ops
+ex_sdfile_vfs_ops
+channel_merge_node_adapter
+packager_adapter
+
+
+
+write_file_adapter
+switch_node_adapter
+
+
+
+sof_eq_node_adapter
+
+
+
+
+
+
+a2dp_1sbc_codec_private
+);
+
+UPDATA_SIZE = 0x200;
+UPDATA_BEG = _RAM_LIMIT_H - UPDATA_SIZE;
+UPDATA_BREDR_BASE_BEG = 0x4000000;
+
+RAM_LIMIT_L = _MASK_EXPORT_MEM_BEGIN + _MASK_EXPORT_MEM_SIZE;
+RAM_LIMIT_H = UPDATA_BEG;
+PHY_RAM_SIZE = RAM_LIMIT_H - RAM_LIMIT_L;
+
+
+ISR_BASE = _IRQ_MEM_ADDR;
+ROM_RAM_SIZE = _MASK_EXPORT_MEM_SIZE;
+ROM_RAM_BEG = _MASK_EXPORT_MEM_BEGIN;
+
+RAM0_BEG = RAM_LIMIT_L;
+RAM0_END = RAM_LIMIT_H;
+RAM0_SIZE = RAM0_END - RAM0_BEG;
+
+RAM1_BEG = RAM_LIMIT_L;
+RAM1_END = RAM0_BEG;
+RAM1_SIZE = RAM1_END - RAM1_BEG;
+
+CODE_BEG = 0xC000100;
+PSRAM_BEGIN = 0x8000000;
+
+
+FREE_DACHE_WAY = 3;
+FREE_IACHE_WAY = 2;
+DCACHE_RAM_SIZE = FREE_DACHE_WAY*8K;
+ICACHE_RAM_SIZE = FREE_IACHE_WAY*8K;
+PSRAM_SIZE = 0;
+PSRAM_END = PSRAM_BEGIN + PSRAM_SIZE;
+
+
+
+
+MEMORY
+{
+ code0(rx) : ORIGIN = CODE_BEG, LENGTH = 0x800000
+ ram0(rwx) : ORIGIN = RAM0_BEG, LENGTH = RAM0_SIZE
+
+
+
+
+    psram(rwx) : ORIGIN = PSRAM_BEGIN, LENGTH = PSRAM_SIZE
+    dcache_ram(rw) : ORIGIN = 0x370000+((4-FREE_DACHE_WAY)*8K), LENGTH = DCACHE_RAM_SIZE
+    icache_ram(rw) : ORIGIN = 0x3C0000+((4-FREE_IACHE_WAY)*8K), LENGTH = ICACHE_RAM_SIZE
+}
+
+
+ENTRY(_start)
+
+SECTIONS
+{
+    . = ORIGIN(ram0);
+ .boot_info ALIGN(32):
+ {
+        *(.boot_info)
+        . = ALIGN(256);
+
+        *(.debug_record)
+        . = ALIGN(4);
+ } > ram0
+
+ .irq_stack ALIGN(32):
+    {
+        _cpu0_sstack_begin = .;
+        *(.cpu0_stack)
+        _cpu0_sstack_end = .;
+  . = ALIGN(4);
+    } > ram0
+    .mmu_tlb ALIGN(0x1000):
+    {
+        *(.mmu_tlb_segment);
+    } > ram0
+
+ .bss ALIGN(32):SUBALIGN(4)
+    {
+        . = ALIGN(4);
+
+
+        . = ALIGN(4);
+        *(.bss)
+
+        . = ALIGN(4);
+        *(.volatile_ram)
+
+  *(.btstack_pool)
+
+        *(.mem_heap)
+
+        *(.memp_memory_x)
+
+        . = ALIGN(4);
+  lp_data_save_bss_begin = .;
+        *(.power_driver.data.bss.overlay)
+
+  lp_data_save_bss_src_end = .;
+  . = (lp_data_save_bss_begin + 4800);
+
+  lp_data_save_bss_end = .;
+  lp_data_save_bss_size = lp_data_save_bss_end - lp_data_save_bss_begin;
+
+        . = ALIGN(4);
+        *(.usb.data.bss.exchange)
+
+        . = ALIGN(4);
+  *(.non_volatile_ram)
+
+        . = ALIGN(4);
+
+
+
+
+
+        *(.uECC_bss)
+        *(.ECDH_sample_bss)
+        *(.crypto_bss)
+ . = ALIGN(32);
+
+    } > ram0
+
+ .data ALIGN(32):SUBALIGN(4)
+ {
+
+        common_code_run_addr = .;
+
+
+        . = ALIGN(4);
+        *(.data_magic)
+
+         . = ALIGN(4);
+         __a2dp_movable_slot_start = .;
+         *(.movable.slot.1);
+         __a2dp_movable_slot_end = .;
+
+  . = ALIGN(4);
+        app_mode_begin = .;
+  KEEP(*(.app_mode))
+        app_mode_end = .;
+
+  . = ALIGN(4);
+
+
+
+     *(.crypto_ecdh_data)
+     *(.crypto_data)
+     *(.uECC_data)
+     *(.ECDH_sample_data)
+
+        . = ALIGN(4);
+
+
+  . = ALIGN(4);
+ } > ram0
+
+
+ .data_code ALIGN(32):SUBALIGN(4)
+ {
+  data_code_pc_limit_begin = .;
+        *(.must_ram_code)
+        *(.cache)
+  *(.flushinv_icache)
+
+
+
+
+
+
+
+
+
+    . = ALIGN(4);
+ cvp_data_code_begin = . ;
+    . = ALIGN(4);
+    cvp_data_code_end = . ;
+    cvp_data_code_size = cvp_data_code_end - cvp_data_code_begin ;
+
+        media_data_code_start = .;
+        . = ALIGN(4);
+        . = ALIGN(4);
+        media_data_code_end = .;
+
+
+  *(.os_critical_code)
+  *(.os.text*)
+
+  *(.volatile_ram_code)
+  *(.chargebox_code)
+  *(.movable.stub.1)
+
+  *(.*.text.cache.L1)
+
+  *(.memory.text.cache.L1)
+
+  *(.clock.text.cache.L1)
+  *(.sfc.text.cache.L1)
+  *(.movable.text.cache.L1)
+  *(.usb.text.cache.L1)
+  *(.gptimer.text.cache.L1)
+  *(.ipc_spin_lock.text.cache.L1)
+
+        *(.ui_ram)
+        *(.math_fast_funtion_code)
+
+
+  data_code_no_overlay_pc_limit_end = .;
+
+
+         . = ALIGN(4);
+         __fm_movable_slot_start = .;
+         *(.movable.slot.1);
+         __fm_movable_slot_end = .;
+
+         __bt_movable_slot_start = .;
+         *(.movable.slot.2);
+         __bt_movable_slot_end = .;
+
+         . = ALIGN(4);
+         __aac_movable_slot_start = .;
+         *(.movable.slot.3)
+         __aac_movable_slot_end = .;
+
+         . = ALIGN(4);
+         __aec_movable_slot_start = .;
+         *(.movable.slot.4)
+         __aec_movable_slot_end = .;
+
+   . = ALIGN(4);
+         __mic_eff_movable_slot_start = .;
+         *(.movable.slot.5)
+         __mic_eff_movable_slot_end = .;
+
+         . = ALIGN(4);
+        *(.movable.stub.1)
+        *(.movable.stub.2)
+        *(.movable.stub.3)
+        *(.movable.stub.4)
+        *(.movable.stub.5)
+
+  . = ALIGN(4);
+ } > ram0
+
+ __report_overlay_begin = .;
+
+
+
+
+    bank_code_run_addr = .;
+
+    OVERLAY : AT(0x300000) SUBALIGN(4)
+    {
+        .overlay_bank0
+        {
+            *(.bank.code.0*)
+            *(.bank.const.0*)
+            . = ALIGN(4);
+        }
+        .overlay_bank1
+        {
+            *(.bank.code.1*)
+            *(.bank.const.1*)
+            . = ALIGN(4);
+        }
+        .overlay_bank2
+        {
+            *(.bank.code.2*)
+            *(.bank.const.2*)
+            *(.bank.ecdh.*)
+            . = ALIGN(4);
+        }
+        .overlay_bank3
+        {
+            *(.bank.code.3*)
+            *(.bank.const.3*)
+            *(.bank.enc.*)
+            . = ALIGN(4);
+        }
+        .overlay_bank4
+        {
+            *(.bank.code.4*)
+            *(.bank.const.4*)
+            . = ALIGN(4);
+        }
+        .overlay_bank5
+        {
+            *(.bank.code.5*)
+            *(.bank.const.5*)
+            . = ALIGN(4);
+        }
+        .overlay_bank6
+        {
+            *(.bank.code.6*)
+            *(.bank.const.6*)
+            . = ALIGN(4);
+        }
+        .overlay_bank7
+        {
+            *(.bank.code.7*)
+            *(.bank.const.7*)
+            . = ALIGN(4);
+        }
+        .overlay_bank8
+        {
+            *(.bank.code.8*)
+            *(.bank.const.8*)
+            . = ALIGN(4);
+        }
+        .overlay_bank9
+        {
+            *(.bank.code.9*)
+            *(.bank.const.9*)
+            . = ALIGN(4);
+        }
+    } > ram0
+
+
+ data_code_pc_limit_end = .;
+ __report_overlay_end = .;
+
+ _HEAP_BEGIN = . ;
+
+ _HEAP_END = RAM0_END - (466 * 2 * 16 * 2);
+
+
+
+ _LCD_BUF_STATIC_START = _HEAP_END;
+ _LCD_BUF_STATIC_END = RAM0_END;
+
+    . = ORIGIN(psram);
+    .ps_ram_data_code ALIGN(32):
+    {
+        *(.psram_data)
+        *(.psram_code)
+        . = ALIGN(4);
+    } > psram
+
+    .ps_ram_bss ALIGN(32):
+    {
+        *(.psram_bss)
+
+
+
+        . = ALIGN(4);
+    } > psram
+
+    .ps_ram_noinit ALIGN(32):
+    {
+        *(.psram_noinit)
+        . = ALIGN(4);
+    } > psram
+
+    _PSRAM_HEAP_BEGIN = .;
+    _PSRAM_HEAP_END = PSRAM_END;
+
+
+    . = ORIGIN(code0);
+    .text ALIGN(4):SUBALIGN(4)
+    {
+        PROVIDE(text_rodata_begin = .);
+
+        *(.startup.text)
+
+  *(.text)
+  . = ALIGN(4);
+     update_target_begin = .;
+     PROVIDE(update_target_begin = .);
+     KEEP(*(.update_target))
+     update_target_end = .;
+     PROVIDE(update_target_end = .);
+
+  . = ALIGN(4);
+        PROVIDE(text_rodata_end = .);
+
+  . = ALIGN(4);
+        _SPI_CODE_CORE_START = . ;
+        *(.spi_code_core)
+  . = ALIGN(4);
+        _SPI_CODE_CORE_END = . ;
+  . = ALIGN(4);
+        _SPI_CODE_FLASH_START = . ;
+        *(.spi_code_flash)
+  . = ALIGN(4);
+        _SPI_CODE_FLASH_END = . ;
+  . = ALIGN(4);
+        _SPI_CODE_OTP_START = . ;
+        *(.spi_code_otp)
+  . = ALIGN(4);
+        _SPI_CODE_OTP_END = . ;
+
+  . = ALIGN(4);
+        _SFC_DTR_CODE_START = . ;
+        *(.sfc_dtr_code)
+  . = ALIGN(4);
+        _SFC_DTR_CODE_END = . ;
+
+        clock_critical_handler_begin = .;
+        KEEP(*(.clock_critical_txt))
+        clock_critical_handler_end = .;
+
+        hsb_critical_handler_begin = .;
+        KEEP(*(.hsb_critical_txt))
+        hsb_critical_handler_end = .;
+
+        lsb_critical_handler_begin = .;
+        KEEP(*(.lsb_critical_txt))
+        lsb_critical_handler_end = .;
+
+        chargestore_handler_begin = .;
+        KEEP(*(.chargestore_callback_txt))
+        chargestore_handler_end = .;
+
+        . = ALIGN(4);
+        app_msg_handler_begin = .;
+  KEEP(*(.app_msg_handler))
+        app_msg_handler_end = .;
+
+        . = ALIGN(4);
+        app_msg_prob_handler_begin = .;
+  KEEP(*(.app_msg_prob_handler))
+        app_msg_prob_handler_end = .;
+
+        . = ALIGN(4);
+        app_charge_handler_begin = .;
+  KEEP(*(.app_charge_handler.0))
+  KEEP(*(.app_charge_handler.1))
+        app_charge_handler_end = .;
+
+        . = ALIGN(4);
+        scene_ability_begin = .;
+  KEEP(*(.scene_ability))
+        scene_ability_end = .;
+
+
+
+        . = ALIGN(4);
+        stream_node_adapter_begin = .;
+        KEEP(*(.stream_node_adapter))
+        stream_node_adapter_end = .;
+
+        . = ALIGN(4);
+        source_node_plug_begin = .;
+        KEEP(*(.source_node_plug))
+        source_node_plug_end = .;
+
+        . = ALIGN(4);
+        decoder_plug_begin = .;
+        KEEP(*(.decoder_plug))
+        decoder_plug_end = .;
+
+        . = ALIGN(4);
+        encoder_plug_begin = .;
+        KEEP(*(.encoder_plug))
+        encoder_plug_end = .;
+
+        . = ALIGN(4);
+        audio_package_begin = .;
+        KEEP(*(.audio_package_handler))
+        audio_package_end = .;
+
+  . = ALIGN(4);
+  tool_interface_begin = .;
+  KEEP(*(.tool_interface))
+  tool_interface_end = .;
+
+  . = ALIGN(4);
+        effects_online_adjust_begin = .;
+        KEEP(*(.effects_online_adjust))
+        effects_online_adjust_end = .;
+
+        . = ALIGN(4);
+        tws_tone_cb_begin = .;
+        KEEP(*(.tws_tone_callback))
+        tws_tone_cb_end = .;
+
+        . = ALIGN(4);
+        vm_reg_id_begin = .;
+        KEEP(*(.vm_manage_id_text))
+        vm_reg_id_end = .;
+
+  . = ALIGN(4);
+        *(.gpio.text.cache.L2)
+  *(.LED_code)
+  *(.LED_const)
+  . = ALIGN(4);
+
+        __fm_movable_region_start = .;
+        *(.movable.region.1)
+        __fm_movable_region_end = .;
+        __fm_movable_region_size = ABSOLUTE(__fm_movable_region_end - __fm_movable_region_start);
+
+  . = ALIGN(4);
+        __bt_movable_region_start = .;
+        *(.movable.region.2)
+        __bt_movable_region_end = .;
+        __bt_movable_region_size = ABSOLUTE(__bt_movable_region_end - __bt_movable_region_start);
+
+  . = ALIGN(4);
+        __aac_movable_region_start = .;
+        *(.movable.region.3)
+        __aac_movable_region_end = .;
+        __aac_movable_region_size = ABSOLUTE(__aac_movable_region_end - __aac_movable_region_start);
+        . = ALIGN(4);
+        *(.bt_aac_dec_const)
+        *(.bt_aac_dec_sparse_const)
+
+  . = ALIGN(4);
+        __aec_movable_region_start = .;
+        *(.movable.region.4)
+        __aec_movable_region_end = .;
+        __aec_movable_region_size = ABSOLUTE(__aec_movable_region_end - __aec_movable_region_start);
+
+  . = ALIGN(4);
+        __mic_eff_movable_region_start = .;
+        *(.movable.region.5)
+        __mic_eff_movable_region_end = .;
+        __mic_eff_movable_region_size = ABSOLUTE(__mic_eff_movable_region_end - __mic_eff_movable_region_start);
+
+
+        *(.opcore_table_maskrom)
+        *(.bfilt_table_maskroom)
+        *(.bfilt_code)
+        *(.bfilt_const)
+
+
+  . = ALIGN(4);
+  __VERSION_BEGIN = .;
+        KEEP(*(.sys.version))
+        __VERSION_END = .;
+
+        *(.noop_version)
+
+  . = ALIGN(4);
+         __a2dp_text_cache_L2_start = .;
+         *(.movable.region.1);
+         . = ALIGN(4);
+         __a2dp_text_cache_L2_end = .;
+         . = ALIGN(4);
+
+
+
+  *(.crypto_ecdh_code)
+     *(.crypto_ecdh_const)
+
+     *(.crypto_bigint_code)
+     *(.crypto_bigint_const)
+
+     *(.crypto_code)
+     *(.crypto_const)
+
+     *(.ECDH_sample_code)
+     *(.ECDH_sample_const)
+
+     *(.uECC_code)
+     *(.uECC_const)
+
+     *(.hmac_code)
+     *(.hmac_const)
+
+     *(.hash_sample_code)
+     *(.hash_sample_const)
+
+     *(.aes_cmac_sample_code)
+  *(.aes_cmac_sample_const)
+
+  . = ALIGN(4);
+        tws_sync_call_begin = .;
+        KEEP(*(.tws_sync_call))
+        tws_sync_call_end = .;
+
+  . = ALIGN(4);
+        tws_func_stub_begin = .;
+        KEEP(*(.tws_func_stub))
+        tws_func_stub_end = .;
+
+  . = ALIGN(4);
+        tlcap_channel_begin = .;
+        KEEP(*(.tlcap_channel))
+        tlcap_channel_end = .;
+
+        . = ALIGN(4);
+  _record_handle_begin = .;
+  PROVIDE(record_handle_begin = .);
+  KEEP(*(.debug_record_handle_ops))
+  _record_handle_end = .;
+  PROVIDE(record_handle_end = .);
+
+  . = ALIGN(32);
+   } > code0
+
+
+
+
+    . = ORIGIN(dcache_ram);
+    .dcache_ram_data ALIGN(32):SUBALIGN(4)
+    {
+     *(.dch_ram_data)
+  . = ALIGN(4);
+    } > dcache_ram
+
+    .dcache_ram_bss ALIGN(32):SUBALIGN(4)
+    {
+
+
+
+        btctler_bss_start = .;
+
+  . = ALIGN(4);
+        bredr_static_ram_start = .;
+        bredr_static_ram_end = bredr_static_ram_start + (6*1024);
+        . = bredr_static_ram_end + 8;
+
+  . = ALIGN(4);
+  *(.ble_static_ram)
+        btctler_bss_end = .;
+
+        *(.dcache_bss)
+     *(.dch_ram_bss)
+  . = ALIGN(4);
+
+
+  dcache_ram_bss_remain_begin = .;
+  . = ORIGIN(dcache_ram) + LENGTH(dcache_ram);
+  dcache_ram_bss_remain_end = .;
+  . = ALIGN(4);
+    } > dcache_ram
+
+    . = ORIGIN(icache_ram);
+    .icache_ram_data_code ALIGN(32):SUBALIGN(4)
+    {
+  icache_ram_data_code_pc_limit_begin = .;
+     *(.ich_ram_code)
+
+
+
+
+  . = ALIGN(4);
+        *(.icache_code)
+  . = ALIGN(4);
+  icache_ram_data_code_pc_limit_end = .;
+    } > icache_ram
+    .icache_ram_bss ALIGN(32):SUBALIGN(4)
+    {
+     *(.ich_ram_bss)
+
+
+
+  . = ALIGN(4);
+
+
+  icache_ram_bss_remain_begin = .;
+  . = ORIGIN(icache_ram) + LENGTH(icache_ram);
+  icache_ram_bss_remain_end = .;
+  . = ALIGN(4);
+    } > icache_ram
+}
+
+
+
+
+SECTIONS
+{
+    .text : ALIGN(4)
+    {
+        gsensor_dev_begin = .;
+        KEEP(*(.gsensor_dev))
+        gsensor_dev_end = .;
+
+        imusensor_dev_begin = .;
+        KEEP(*(.imusensor_dev))
+        imusensor_dev_end = .;
+
+        fm_dev_begin = .;
+        KEEP(*(.fm_dev))
+        fm_dev_end = .;
+
+        fm_emitter_dev_begin = .;
+        KEEP(*(.fm_emitter_dev))
+        fm_emitter_dev_end = .;
+
+        storage_device_begin = .;
+        KEEP(*(.storage_device))
+        storage_device_end = .;
+
+  . = ALIGN(4);
+     key_ops_begin = .;
+        KEEP(*(.key_operation))
+     key_ops_end = .;
+
+        . = ALIGN(4);
+        key_callback_begin = .;
+  KEEP(*(.key_cb))
+        key_callback_end = .;
+
+        . = ALIGN(4);
+  _watch_syscfg_begin = .;
+  PROVIDE(watch_syscfg_begin = .);
+  KEEP(*(.watch_syscfg))
+  _watch_syscfg_end = .;
+  PROVIDE(watch_syscfg_end = .);
+
+        . = ALIGN(4);
+        flashdb_partition_begin = .;
+  KEEP(*(.flashdb_partition))
+        flashdb_partition_end = .;
+
+  . = ALIGN(4);
+        sport_health_module_begin = .;
+  KEEP(*(.sport_health_module))
+        sport_health_module_end = .;
+
+  . = ALIGN(4);
+        sensor_dev_begin = .;
+  KEEP(*(.sensor_dev))
+        sensor_dev_end = .;
+
+  . = ALIGN(4);
+        sensor_hal_begin = .;
+  KEEP(*(.sensor_hal))
+        sensor_hal_end = .;
+
+  . = ALIGN(4);
+        ui_effect_module_begin = .;
+  KEEP(*(.ui_effect_module))
+        ui_effect_module_end = .;
+
+  . = ALIGN(4);
+        charge_ic_begin = .;
+        KEEP(*(.charge_ic))
+        charge_ic_end = .;
+
+  . = ALIGN(4);
+     pt_module_begin = .;
+     PROVIDE(pt_module_begin = .);
+     KEEP(*(.pt_module))
+     pt_module_end = .;
+     PROVIDE(pt_module_end = .);
+
+  . = ALIGN(32);
+    }
+
+ .data ALIGN(32):
+ {
+ } > ram0
+
+ .bss ALIGN(32):
+    {
+    } > ram0
+
+ .data_code ALIGN(32):
+ {
+ } > ram0
+
+}
+
+
+SECTIONS
+{
+    .data : ALIGN(4)
+    {
+        update_data_start = .;
+
+        update_data_end = .;
+    } > ram0
+
+    .bss (NOLOAD) :ALIGN(4)
+    {
+        update_bss_start = .;
+
+        *(.update_bss)
+        update_bss_end = .;
+    } > ram0
+
+    .text : ALIGN(4)
+    {
+  update_code_start = .;
+
+  *(.bt_updata_ram_code)
+  *(.update_const)
+  *(.update_code)
+
+  update_code_end = .;
+
+  . = ALIGN(4);
+    } > code0
+
+
+    UPDATE_CODE_TOTAL_SIZE = update_code_end - update_code_start;
+}
+SECTIONS
+{
+    .data : ALIGN(4)
+    {
+        btstack_data_start = .;
+        *(.bt_stack_data)
+        *(.ble_db_data)
+        *(.ble_sm_data)
+        *(.ble_att_data)
+        *(.ble_gatt_data)
+        *(.fmna_stack_data)
+        *(.fmna_plaform_data)
+        *(.fmna_crypto_data)
+
+
+        BTSTACK_LE_HOST_MESH_DATA_START = .;
+  . = (. +3) & ~ 3;
+        _net_buf_pool_list = .;
+        *(._net_buf_pool.static.*)
+
+        *(.ble_mesh_data)
+        *(.ble_mesh_tinycrypt_data)
+        BTSTACK_LE_HOST_MESH_DATA_SIZE = ABSOLUTE(. - BTSTACK_LE_HOST_MESH_DATA_START);
+
+        btstack_data_end = .;
+
+    } > ram0
+
+    .bss (NOLOAD) :ALIGN(4)
+    {
+        btstack_bss_start = .;
+        *(.bt_stack_bss)
+        *(.ble_db_bss)
+        *(.ble_sm_bss)
+        *(.ble_att_bss)
+        *(.ble_gatt_bss)
+        *(.btstack_pool)
+        *(.fmna_stack_bss)
+        *(.fmna_plaform_bss)
+        *(.fmna_crypto_bss)
+
+
+        BTSTACK_LE_HOST_MESH_BSS_START = .;
+        *(.ble_mesh_bss)
+        *(.ble_mesh_tinycrypt_bss)
+        BTSTACK_LE_HOST_MESH_BSS_SIZE = ABSOLUTE(. - BTSTACK_LE_HOST_MESH_BSS_START);
+
+        btstack_bss_end = .;
+    } > ram0
+
+    .text : ALIGN(4)
+    {
+        btstack_code_start = .;
+
+        . = ALIGN(4);
+
+        a2dp_source_media_codec_begin = .;
+        KEEP(*(.a2dp_source_media_codec))
+            a2dp_source_media_codec_end = .;
+        a2dp_sink_media_probe_begin = .;
+        KEEP(*(.a2dp_sink_media_probe))
+            a2dp_sink_media_probe_end = .;
+
+        a2dp_sink_media_codec_begin = .;
+        KEEP(*(.a2dp_sink_media_codec))
+            a2dp_sink_media_codec_end = .;
+
+        a2dp_event_handler_begin = .;
+        KEEP(*(.a2dp_event_handler))
+            a2dp_event_handler_end = .;
+
+        sdp_record_item_begin = .;
+        KEEP(*(.sdp_record_item))
+            sdp_record_item_end = .;
+
+        bt_sleep_begin = .;
+        KEEP(*(.bt_sleep))
+            bt_sleep_end = .;
+
+  *(.bt_stack_const)
+  *(.bt_stack_code)
+        *(.ble_db_const)
+        *(.ble_db_code)
+        *(.ble_sm_const)
+        *(.ble_sm_code)
+        *(.ble_att_const)
+        *(.ble_att_code)
+        *(.ble_gatt_const)
+        *(.ble_gatt_code)
+        *(.fmna_stack_const)
+        *(.fmna_stack_code)
+        *(.fmna_plaform_const)
+        *(.fmna_plaform_code)
+        *(.fmna_crypto_const)
+        *(.fmna_crypto_code)
+
+
+        BTSTACK_LE_HOST_MESH_CODE_START = .;
+        *(.ble_mesh_code)
+        *(.ble_mesh_tinycrypt_code)
+
+        *(.ble_mesh_const)
+        *(.ble_mesh_tinycrypt_const)
+        BTSTACK_LE_HOST_MESH_CODE_SIZE = ABSOLUTE(. - BTSTACK_LE_HOST_MESH_CODE_START);
+
+        btstack_code_end = .;
+  . = ALIGN(4);
+    } > code0
+}
+
+BTSTACK_LE_HOST_MESH_RAM_TOTAL = BTSTACK_LE_HOST_MESH_DATA_SIZE + BTSTACK_LE_HOST_MESH_BSS_SIZE;
+BTSTACK_LE_HOST_MESH_FLASH_TOTAL = BTSTACK_LE_HOST_MESH_CODE_SIZE;
+
+BTSTACK_CODE_SIZE = (btstack_code_end - btstack_code_start) + (btstack_data_end - btstack_data_start);
+SECTIONS
+{
+    .data ALIGN(4):SUBALIGN(4)
+    {
+        driver_data_start = .;
+
+
+        CLOCK_DATA_START = .;
+        *(.clock_data)
+        CLOCK_DATA_SIZE = ABSOLUTE(. - CLOCK_DATA_START);
+
+        *(.debug_data)
+
+        *(.uart_data)
+
+
+  *(.power_driver.data)
+
+        driver_data_end = .;
+        . = ALIGN(32);
+    } > ram0
+
+ .data_code ALIGN(4):SUBALIGN(4)
+ {
+
+
+
+     *(.power_driver.text.cache.L1)
+
+
+
+        *(.debug_code)
+        *(.debug_const)
+
+ } > ram0
+
+    .bss ALIGN(4):SUBALIGN(4)
+    {
+        driver_bss_start = .;
+
+        CLOCK_BSS_START = .;
+        *(.clock_bss)
+        CLOCK_BSS_SIZE = ABSOLUTE(. - CLOCK_BSS_START);
+
+        *(.debug_bss)
+
+        *(.uart_bss)
+
+        *(.sd_var)
+
+
+  *(.power_driver.data.bss)
+
+  . = ALIGN(4);
+  driver_bss_end = .;
+    } > ram0
+
+    .text ALIGN(4):SUBALIGN(4)
+    {
+        driver_code_start = .;
+
+        *(.fm_code)
+
+        CLOCK_CODE_START = .;
+        *(.clock_code)
+        *(.clock_const)
+        CLOCK_CODE_SIZE = ABSOLUTE(. - CLOCK_CODE_START);
+
+
+
+
+
+
+        *(.uart_code)
+        *(.uart_const)
+
+  . = ALIGN(4);
+  tzspi_target_begin = .;
+     PROVIDE(tzspi_target_begin = .);
+     KEEP(*(.tzspi_target))
+     tzspi_target_end = .;
+     PROVIDE(tzspi_target_end = .);
+
+
+  *(.power_driver.text)
+  *(.power_driver.text.const)
+
+  . = ALIGN(4);
+  lp_target_begin = .;
+     PROVIDE(lp_target_begin = .);
+     KEEP(*(.lp_target))
+     lp_target_end = .;
+     PROVIDE(lp_target_end = .);
+
+  . = ALIGN(4);
+     lp_request_begin = .;
+     PROVIDE(lp_request_begin = .);
+     KEEP(*(.lp_request))
+     lp_request_end = .;
+     PROVIDE(lp_request_end = .);
+
+  . = ALIGN(4);
+  p2m_msg_handler_begin = .;
+  PROVIDE(p2m_msg_handler_begin = .);
+  KEEP(*(.p2m_msg_handler))
+  PROVIDE(p2m_msg_handler_end = .);
+  p2m_msg_handler_end = .;
+
+  . = ALIGN(4);
+  phw_begin = .;
+  PROVIDE(phw_begin = .);
+  KEEP(*(.phw_operation))
+  PROVIDE(phw_end = .);
+  phw_end = .;
+
+
+    . = ALIGN(4);
+
+  pdrv_text_cache_l2_begin = .;
+        PROVIDE(pdrv_text_cache_l2_begin = .);
+
+  deepsleep_target_begin = .;
+        PROVIDE(deepsleep_target_begin = .);
+        KEEP(*(.deepsleep_target))
+        deepsleep_target_end = .;
+        PROVIDE(deepsleep_target_end = .);
+
+      *(.power_driver.text.cache.fetch)
+
+  pdrv_text_cache_l2_end = .;
+        PROVIDE(pdrv_text_cache_l2_end = .);
+
+
+
+
+        driver_code_end = .;
+  . = ALIGN(4);
+    } > code0
+
+
+    DRIVER_RAM_TOTAL = (driver_data_end - driver_data_start) + (driver_bss_end - driver_bss_start);
+    DRIVER_CODE_TOTAL = (driver_code_end - driver_code_start);
+}
+SECTIONS
+{
+    .data : ALIGN(4)
+    {
+        utils_data_start = .;
+        *(.utils_data)
+        utils_data_end = .;
+  . = ALIGN(4);
+
+    } > ram0
+
+    .bss (NOLOAD) :ALIGN(4)
+    {
+        utils_bss_start = .;
+        *(.utils_bss)
+        utils_bss_end = .;
+  . = ALIGN(4);
+
+    } > ram0
+
+    .text : ALIGN(4)
+    {
+        utils_text_start = .;
+        *(.utils_text)
+
+  . = ALIGN(4);
+  vfs_ops_begin = .;
+  KEEP(*(.vfs_operations))
+  vfs_ops_end = .;
+
+  . = ALIGN(4);
+     _resfile_ops_begin = .;
+  PROVIDE(resfile_ops_begin = .);
+     KEEP(*(.resfile_ops))
+     _resfile_ops_end = .;
+     PROVIDE(resfile_ops_end = .);
+
+  . = ALIGN(4);
+  *(.utils_data_code)
+
+        utils_text_end = .;
+  . = ALIGN(4);
+    } > code0
+
+ .data_code ALIGN(4):
+ {
+    } > ram0
+}
+
+SECTIONS
+{
+    .data : ALIGN(4)
+    {
+        system_ui_data_start = .;
+
+        system_ui_font_data_start = .;
+        *(.font_Arabic.data)
+        *(.font_ascii.data)
+        *(.font_big5.data)
+        *(.font_gbk.data)
+        *(.font_Hebrew.data)
+        *(.font_ksc.data)
+        *(.font_other_language.data)
+        *(.font_sdfs.data)
+        *(.font_sjis.data)
+        *(.font_textout.data)
+        *(.font_thai.data)
+        *(.font_utf8_2_unicode.data)
+        system_ui_font_data_end = .;
+        system_ui_font_data_total_size = system_ui_font_data_end - system_ui_font_data_start;
+
+        system_ui_framework_data_start = .;
+        *(.layer.data)
+        *(.layout.data)
+        *(.lyrics.data)
+        *(.ui_battery.data)
+        *(.ui_button.data)
+        *(.ui_core.data)
+        *(.ui_core_api.data)
+        *(.ui_core_dot.data)
+        *(.ui_file_attrs.data)
+        *(.ui_file_browser.data)
+        *(.ui_grid.data)
+        *(.ui_number.data)
+        *(.ui_p.data)
+        *(.ui_pic.data)
+        *(.ui_progress.data)
+        *(.ui_progress_multi.data)
+        *(.ui_rotatable_pic.data)
+        *(.ui_rotate.data)
+        *(.ui_slider.data)
+        *(.ui_slider_vert.data)
+        *(.ui_text.data)
+        *(.ui_time.data)
+        *(.ui_watch.data)
+        *(.window.data)
+        system_ui_framework_data_end = .;
+        system_ui_framework_data_total_size = system_ui_framework_data_end - system_ui_framework_data_start;
+
+        system_ui_resource_data_start = .;
+        *(.ascii.data)
+        *(.memvar.data)
+        *(.quicklz.data)
+        *(.resfile.data)
+        *(.rle.data)
+        system_ui_resource_data_end = .;
+        system_ui_resource_data_total_size = system_ui_resource_data_end - system_ui_resource_data_start;
+
+        system_ui_timer_data_start = .;
+        *(.timer.data)
+        system_ui_timer_data_end = .;
+        system_ui_timer_data_total_size = system_ui_timer_data_end - system_ui_timer_data_start;
+
+        system_ui_draw_data_start = .;
+        *(.buffer_manager.data)
+        *(.image_process.data)
+        *(.ui_bar_chart.data)
+        *(.ui_circle.data)
+        *(.ui_figure.data)
+        *(.ui_wave.data)
+        system_ui_draw_data_end = .;
+        system_ui_draw_data_total_size = system_ui_draw_data_end - system_ui_draw_data_start;
+
+        system_ui_simple_data_start = .;
+        *(.ap_res.data)
+        system_ui_simple_data_end = .;
+        system_ui_simple_data_total_size = system_ui_simple_data_end - system_ui_simple_data_start;
+
+        system_ui_vm_data_start = .;
+        *(.ui_vm_common.data)
+        system_ui_vm_data_end = .;
+        system_ui_vm_data_total_size = system_ui_vm_data_end - system_ui_vm_data_start;
+
+        system_lv_ui_core_data_start = .;
+        *(.lv_ui_core.data)
+        system_lv_ui_core_data_end = .;
+        system_lv_ui_core_data_total_size = system_lv_ui_core_data_end - system_lv_ui_core_data_start;
+
+        system_lv_ui_generated_data_start = .;
+        *(.lv_ui_generated.data)
+        system_lv_ui_generated_data_end = .;
+        system_lv_ui_generated_data_total_size = system_lv_ui_generated_data_end - system_lv_ui_generated_data_start;
+
+  . = ALIGN(4);
+        system_lcd_device_data_start = .;
+        lcd_device_begin = .;
+        KEEP(*(.lcd_device_info))
+        lcd_device_end = .;
+        system_lcd_device_data_end = .;
+        system_lcd_device_data_total_size = system_lcd_device_data_end - system_lcd_device_data_start;
+
+        . = ALIGN(4);
+        system_ui_data_end = .;
+    } > ram0
+
+    .bss (NOLOAD) :ALIGN(4)
+    {
+        system_ui_bss_start = .;
+
+PROVIDE(ui_varable_reg_begin = .);
+
+
+. = ALIGN(4); PROVIDE(ui_varable_reg_begin_10 = .); KEEP(*(.ui_varable_reg_10)) PROVIDE(ui_varable_reg_end_10 = .);
+. = ALIGN(4); PROVIDE(ui_varable_reg_begin_11 = .); KEEP(*(.ui_varable_reg_11)) PROVIDE(ui_varable_reg_end_11 = .);
+. = ALIGN(4); PROVIDE(ui_varable_reg_begin_12 = .); KEEP(*(.ui_varable_reg_12)) PROVIDE(ui_varable_reg_end_12 = .);
+
+
+PROVIDE(ui_varable_reg_end = .);
+
+        system_ui_font_data_bss_start = .;
+        *(.font_Arabic.data.bss)
+        *(.font_ascii.data.bss)
+        *(.font_big5.data.bss)
+        *(.font_gbk.data.bss)
+        *(.font_Hebrew.data.bss)
+        *(.font_ksc.data.bss)
+        *(.font_other_language.data.bss)
+        *(.font_sdfs.data.bss)
+        *(.font_sjis.data.bss)
+        *(.font_textout.data.bss)
+        *(.font_thai.data.bss)
+        *(.font_utf8_2_unicode.data.bss)
+        system_ui_font_data_bss_end = .;
+        system_ui_font_data_bss_total_size = system_ui_font_data_bss_end - system_ui_font_data_bss_start;
+
+        system_ui_framework_data_bss_start = .;
+        *(.layer.data.bss)
+        *(.layout.data.bss)
+        *(.lyrics.data.bss)
+        *(.ui_battery.data.bss)
+        *(.ui_button.data.bss)
+        *(.ui_core.data.bss)
+        *(.ui_core_api.data.bss)
+        *(.ui_core_dot.data.bss)
+        *(.ui_file_attrs.data.bss)
+        *(.ui_file_browser.data.bss)
+        *(.ui_grid.data.bss)
+        *(.ui_number.data.bss)
+        *(.ui_p.data.bss)
+        *(.ui_pic.data.bss)
+        *(.ui_progress.data.bss)
+        *(.ui_progress_multi.data.bss)
+        *(.ui_rotatable_pic.data.bss)
+        *(.ui_rotate.data.bss)
+        *(.ui_slider.data.bss)
+        *(.ui_slider_vert.data.bss)
+        *(.ui_text.data.bss)
+        *(.ui_time.data.bss)
+        *(.ui_watch.data.bss)
+        *(.window.data.bss)
+        system_ui_framework_data_bss_end = .;
+        system_ui_framework_data_bss_total_size = system_ui_framework_data_bss_end - system_ui_framework_data_bss_start;
+
+        system_ui_resource_data_bss_start = .;
+        *(.ascii.data.bss)
+        *(.mem_var.data.bss)
+        *(.quicklz.data.bss)
+        *(.resfile.data.bss)
+        *(.rle.data.bss)
+        system_ui_resource_data_bss_end = .;
+        system_ui_resource_data_bss_total_size = system_ui_resource_data_bss_end - system_ui_resource_data_bss_start;
+
+        system_ui_timer_data_bss_start = .;
+        *(.timer.data.bss)
+        system_ui_timer_data_bss_end = .;
+        system_ui_timer_data_bss_total_size = system_ui_timer_data_bss_end - system_ui_timer_data_bss_start;
+
+        system_ui_draw_data_bss_start = .;
+        *(.buffer_manager.data.bss)
+        *(.image_process.data.bss)
+        *(.ui_bar_chart.data.bss)
+        *(.ui_circle.data.bssa)
+        *(.ui_figure.data.bss)
+        *(.ui_wave.data.bss)
+        system_ui_draw_data_bss_end = .;
+        system_ui_draw_data_bss_total_size = system_ui_draw_data_bss_end - system_ui_draw_data_bss_start;
+
+        system_ui_simple_data_bss_start = .;
+        *(.ap_res.data.bss)
+        system_ui_simple_data_bss_end = .;
+        system_ui_simple_data_bss_total_size = system_ui_simple_data_bss_end - system_ui_simple_data_bss_start;
+
+        system_ui_vm_data_bss_start = .;
+        *(.ui_vm_common.data.bss)
+        system_ui_vm_data_bss_end = .;
+        system_ui_vm_data_bss_total_size = system_ui_vm_data_bss_end - system_ui_vm_data_bss_start;
+
+        system_lv_ui_core_data_bss_start = .;
+        *(.lv_ui_core.data.bss)
+        system_lv_ui_core_data_bss_end = .;
+        system_lv_ui_core_data_bss_total_size = system_lv_ui_core_data_bss_end - system_lv_ui_core_data_bss_start;
+
+        system_lv_ui_generated_data_bss_start = .;
+        *(.lv_ui_generated.data.bss)
+        system_lv_ui_generated_data_bss_end = .;
+        system_lv_ui_generated_data_bss_total_size = system_lv_ui_generated_data_bss_end - system_lv_ui_generated_data_bss_start;
+
+        . = ALIGN(4);
+        system_ui_bss_end = .;
+    } > ram0
+
+    .text : ALIGN(4)
+    {
+        system_ui_text_start = .;
+
+        system_ui_font_text_start = .;
+        *(.ui_ram)
+        *(.font_Arabic.text)
+        *(.font_Arabic.text.const)
+        *(.font_ascii.text)
+        *(.font_ascii.text.const)
+        *(.font_big5.text)
+        *(.font_big5.text.const)
+        *(.font_gbk.text)
+        *(.font_gbk.text.const)
+        *(.font_Hebrew.text)
+        *(.font_Hebrew.text.const)
+        *(.font_ksc.text)
+        *(.font_ksc.text.const)
+        *(.font_other_language.text)
+        *(.font_other_language.text.const)
+        *(.font_sdfs.text)
+        *(.font_sdfs.text.const)
+        *(.font_sjis.text)
+        *(.font_sjis.text.const)
+        *(.font_textout.text)
+        *(.font_textout.text.const)
+        *(.font_thai.text)
+        *(.font_thai.text.const)
+        *(.font_utf8_2_unicode.text)
+        *(.font_utf8_2_unicode.text.const)
+        system_ui_font_text_end = .;
+        system_ui_font_text_total_size = system_ui_font_text_end - system_ui_font_text_start;
+
+        system_ui_framework_text_start = .;
+        *(.layer.text)
+        *(.layout.text)
+        *(.lyrics.text)
+        *(.ui_battery.text)
+        *(.ui_button.text)
+        *(.ui_core.text)
+        *(.ui_core_api.text)
+        *(.ui_core_dot.text)
+        *(.ui_file_attrs.text)
+        *(.ui_file_browser.text)
+        *(.ui_grid.text)
+        *(.ui_number.text)
+        *(.ui_p.text)
+        *(.ui_pic.text)
+        *(.ui_progress.text)
+        *(.ui_progress_multi.text)
+        *(.ui_rotatable_pic.text)
+        *(.ui_rotate.text)
+        *(.ui_slider.text)
+        *(.ui_slider_vert.text)
+        *(.ui_text.text)
+        *(.ui_time.text)
+        *(.ui_watch.text)
+        *(.window.text)
+        *(.layer.text.const)
+        *(.layout.text.const)
+        *(.lyrics.text.const)
+        *(.ui_battery.text.const)
+        *(.ui_button.text.const)
+        *(.ui_core.text.const)
+        *(.ui_core_api.text.const)
+        *(.ui_core_dot.text.const)
+        *(.ui_file_attrs.text.const)
+        *(.ui_file_browser.text.const)
+        *(.ui_grid.text.const)
+        *(.ui_number.text.const)
+        *(.ui_p.text.const)
+        *(.ui_pic.text.const)
+        *(.ui_progress.text.const)
+        *(.ui_progress_multi.text.const)
+        *(.ui_rotatable_pic.text.const)
+        *(.ui_rotate.text.const)
+        *(.ui_slider.text.const)
+        *(.ui_slider_vert.text.const)
+        *(.ui_text.text.const)
+        *(.ui_time.text.const)
+        *(.ui_watch.text.const)
+        *(.window.text.const)
+        system_ui_framework_text_end = .;
+        system_ui_framework_text_total_size = system_ui_framework_text_end - system_ui_framework_text_start;
+
+        system_ui_resource_text_start = .;
+        *(.ascii.text)
+        *(.mem_var.text)
+        *(.quicklz.text)
+        *(.resfile.text)
+        *(.rle.text)
+        *(.ascii.text.const)
+        *(.memvar.text.const)
+        *(.quicklz.text.const)
+        *(.resfile.text.const)
+        *(.rle.text.const)
+        system_ui_resource_text_end = .;
+        system_ui_resource_text_total_size = system_ui_resource_text_end - system_ui_resource_text_start;
+
+        system_ui_timer_text_start = .;
+        *(.timer.text)
+        *(.timer.text.const)
+        system_ui_timer_text_end = .;
+        system_ui_timer_text_total_size = system_ui_timer_text_end - system_ui_timer_text_start;
+
+        system_ui_draw_text_start = .;
+        *(.buffer_manager.text)
+        *(.image_process.text)
+        *(.ui_bar_chart.text)
+        *(.ui_circle.text)
+        *(.ui_figure.text)
+        *(.ui_wave.text)
+        *(.buffer_manager.text.const)
+        *(.image_process.text.const)
+        *(.ui_bar_chart.text.const)
+        *(.ui_circle.text.const)
+        *(.ui_figure.text.const)
+        *(.ui_wave.text.const)
+        system_ui_draw_text_end = .;
+        system_ui_draw_text_total_size = system_ui_draw_text_end - system_ui_draw_text_start;
+
+        system_ui_simple_text_start = .;
+        *(.ap_res.text)
+        *(.ap_res.text.const)
+        system_ui_simple_text_end = .;
+        system_ui_simple_text_total_size = system_ui_simple_text_end - system_ui_simple_text_start;
+
+        system_ui_vm_text_start = .;
+        *(.ui_vm_common.text)
+        *(.ui_vm_common.text.const)
+        system_ui_vm_text_end = .;
+        system_ui_vm_text_total_size = system_ui_vm_text_end - system_ui_vm_text_start;
+
+        system_lv_ui_core_text_start = .;
+        *(.lv_ui_core.text)
+        *(.lv_ui_core.text.const)
+        system_lv_ui_core_text_end = .;
+        system_lv_ui_core_text_total_size = system_lv_ui_core_text_end - system_lv_ui_core_text_start;
+
+        system_lv_ui_generated_text_start = .;
+        *(.lv_ui_generated.text)
+        *(.lv_ui_generated.text.const)
+        system_lv_ui_generated_text_end = .;
+        system_lv_ui_generated_text_total_size = system_lv_ui_generated_text_end - system_lv_ui_generated_text_start;
+
+        . = ALIGN(4);
+        lcd_interface_begin = .;
+        KEEP(*(.lcd_if_info))
+        lcd_interface_end = .;
+
+
+  ui_style_begin = .;
+  KEEP(*(.ui_style))
+  ui_style_end = .;
+
+
+        elm_event_handler_begin_JL = .;
+        KEEP(*(.elm_event_handler_JL))
+  elm_event_handler_end_JL = .;
+
+        elm_event_handler_begin_UPGRADE = .;
+        KEEP(*(.elm_event_handler_UPGRADE))
+        elm_event_handler_end_UPGRADE = .;
+
+
+
+  elm_event_handler_begin_DIAL = .;
+        KEEP(*(.elm_event_handler_DIAL))
+  elm_event_handler_end_DIAL = .;
+
+
+  control_event_handler_begin = .;
+        KEEP(*(.control_event_handler))
+  control_event_handler_end = .;
+
+        control_ops_begin = .;
+        KEEP(*(.control_ops))
+        control_ops_end = .;
+
+        battery_notify_begin = .;
+        *(.battery_notify)
+        battery_notify_end = .;
+
+  . = ALIGN(4);
+        lcd_sleep_ctrl_headler_begin = .;
+        KEEP(*(.lcd_sleep_headler))
+        lcd_sleep_ctrl_headler_end = .;
+        PROVIDE(ui_varable_reg_tab_begin = .);
+        *(.ui_varable_reg_tab)
+        PROVIDE(ui_varable_reg_tab_end = .);
+
+        ui_module_event_handler_begin = .;
+        *(.ui_module_event_handler)
+  ui_module_event_handler_end = .;
+
+        ui_screen_action_handler_begin = .;
+        *(.ui_screen_action_handler)
+  ui_screen_action_handler_end = .;
+
+        ui_key_event_handler_begin = .;
+        *(.ui_key_event_handler)
+        ui_key_event_handler_end = .;
+
+
+        . = ALIGN(4);
+        system_ui_text_end = .;
+    } > code0
+
+ .data_code ALIGN(32):
+ {
+        system_ui_data_text_start = .;
+        system_ui_data_text_end = .;
+ } > ram0
+
+}
+
+ui_ld_data_size = system_ui_data_end - system_ui_data_start;
+ui_ld_bss_size = system_ui_bss_end - system_ui_bss_start;
+ui_ld_text_size = system_ui_text_end - system_ui_text_start;
+ui_ld_data_text_size = system_ui_data_text_end - system_ui_data_text_start;
+
+ui_ld_code_size = ui_ld_data_size + ui_ld_text_size + ui_ld_data_text_size;
+ui_ld_ram_size = ui_ld_data_size + ui_ld_bss_size + ui_ld_data_text_size;
+
+SECTIONS
+{
+    .data ALIGN(32):SUBALIGN(4)
+    {
+        audio_cvp_data_begin = .;
+     . = ALIGN(4);
+        *(.jlsp_aec_data)
+        *(.jlsp_nlp_data)
+        *(.jlsp_dns_data)
+        *(.jlsp_enc_data)
+        *(.jlsp_prep_data)
+        *(.jlsp_wn_data)
+        *(.jlsp_tri_data)
+        *(.jlsp_agc_data)
+        *(.jlsp_dms_hybrid_data)
+        *(.jlsp_dms_awn_data)
+        *(.sms_data)
+        *(.sms_stereo_data)
+        *(.dms_data)
+        *(.data._*)
+        *(.aec_data)
+        *(.res_data)
+        *(.ns_data)
+        *(.jlsp_data)
+        *(.nlp_data)
+        *(.der_data)
+        *(.qmf_data)
+        *(.fft_data)
+        audio_cvp_data_end = .;
+        audio_cvp_data_size = audio_cvp_data_end - audio_cvp_data_begin ;
+     . = ALIGN(4);
+    } > ram0
+
+    .bss ALIGN(32):SUBALIGN(4)
+    {
+     audio_cvp_bss_begin = .;
+        . = ALIGN(4);
+        *(.sms_bss)
+        *(.sms_stereo_bss)
+        *(.aec_bss)
+        *(.nlp_bss)
+        *(.res_bss)
+        *(.ns_bss)
+        *(.der_bss)
+        . = ALIGN(4);
+        *(.jlsp_bss)
+        *(.jlsp_aec_bss)
+        *(.jlsp_nlp_bss)
+        *(.jlsp_dns_bss)
+        *(.jlsp_enc_bss)
+        *(.jlsp_prep_bss)
+        *(.jlsp_wn_bss)
+        *(.jlsp_tri_bss)
+        *(.jlsp_agc_bss)
+        *(.jlsp_dms_hybrid_bss)
+        *(.jlsp_dms_awn_bss)
+     audio_cvp_bss_end = .;
+     audio_cvp_bss_size = audio_cvp_bss_end - audio_cvp_bss_begin ;
+    } > ram0
+
+    .text ALIGN(32):SUBALIGN(4)
+    {
+        . = ALIGN(4);
+        cvp_code_begin = . ;
+        *(.dns_16k_data)
+        *(.dns_8k_data)
+        . = ALIGN(4);
+  *(.jlsp_const)
+  *(.jlsp_code)
+        *(.jlsp_dns_code)
+        *(.jlsp_dns_const)
+        *(.dns_param_data_wind)
+        *(.dns_common_data_wind)
+
+  *(.ns_sparse_code )
+  *(.aec_sparse_code)
+  *(.nlp_sparse_code)
+  *(.der_sparse_code)
+  *(.qmf_sparse_code)
+        *(.sms_sparse_code)
+        *(.sms_stereo_sparse_code)
+        *(.dms_sparse_code)
+        *(.opcore_maskrom)
+
+        . = ALIGN(4);
+        *(.text._*)
+
+
+        *(.jlsp_aec_code)
+  *(.jlsp_aec_const)
+
+
+        *(.nlp_code)
+        *(.nlp_const)
+  *(.qmf_code)
+  *(.qmf_const)
+        *(.jlsp_nlp_code)
+  *(.jlsp_nlp_const)
+
+
+  *(.ns_code)
+  *(.ns_const)
+
+
+  . = ALIGN(4);
+  *(.aec_mem)
+        *(.aec_mux)
+  *(.aec_code)
+  *(.aec_const)
+  *(.res_code)
+  *(.res_const)
+        *(.bark_const)
+  *(.fft_code)
+  *(.fft_const)
+        *(.der_code)
+        *(.der_const)
+
+
+     . = ALIGN(4);
+        *(.dns_common_data)
+        *(.dns_param_data_single)
+        *(.dns_param_data_dual)
+     . = ALIGN(4);
+
+
+        *(.agc_code)
+        *(.agc_const)
+        *(.jlsp_agc_code)
+        *(.jlsp_agc_const)
+
+
+        *(.dms_code)
+        *(.dms_const)
+        *(.jlsp_enc_code)
+        *(.jlsp_enc_const)
+        *(.jlsp_dms_hybrid_code)
+        *(.jlsp_dms_hybrid_const)
+  *(.jlsp_dms_awn_code)
+        *(.jlsp_dms_awn_const)
+
+
+        *(.sms_const)
+        *(.sms_code)
+        *(.sms_stereo_const)
+        *(.sms_stereo_code)
+
+
+
+        *(.jlsp_prep_code)
+        *(.jlsp_prep_const)
+
+
+        *(.jlsp_wn_code)
+        *(.jlsp_wn_const)
+
+
+        *(.jlsp_tri_code)
+        *(.jlsp_tri_const)
+
+  . = ALIGN(4);
+  cvp_code_end = . ;
+  cvp_code_size = cvp_code_end - cvp_code_begin ;
+
+    } > code0
+
+}
+SECTIONS {
+    .data ALIGN(32): SUBALIGN(4)
+    {
+        media_lib_data_begin = .;
+        . = ALIGN(4);
+
+
+ . = ALIGN(4);
+ audio_sync_data_begin = .;
+        *(.audio_sync_data)
+ audio_sync_data_end = .;
+ . = ALIGN(4);
+
+ *(.mp3_dec.data)
+ *(.mp3.data)
+ *(.wma_dec.data)
+ *(.wma.data)
+    *(.wav_dec.data)
+    *(.wav.data)
+ *(.flac_dec.data)
+ *(.flac.data)
+
+    *(.mp3tsy_dec.data)
+    *(.mty.data)
+ *(.f2a_dec.data)
+ *(.f2a.data)
+ *(.opus_enc.data)
+ *(.opus.data)
+ *(.ogg_opus_dec.data)
+ *(.ogg.data)
+ *(.ogg_vorbis_dec.data)
+
+    *(.sbc_data)
+    *(.msbc_data)
+    *(.cvsd_data)
+    *(.bt_aac_dec.data)
+    *(.btaac_rom_dec.data)
+    *(.aac.data)
+    *(.aptx_dec.data)
+    *(.ldac_dec.data)
+ *(.sbc_eng_data)
+ *(.bt_audioplc_data)
+    *(.lc3_decoder_data)
+
+
+
+
+
+    *(.wtg_dec.data)
+    *(.g729.data)
+    *(.wtgv2_dec.data)
+    *(.wts.data)
+    *(.dts_dec.data)
+    *(.dts.data)
+
+ *(.m4a_dec.data)
+ *(.m4a.data)
+ *(.alac.data)
+
+ *(.amr_dec.data)
+ *(.amr.data)
+
+
+ *(.anc_data)
+ *(.anc_core_data)
+ *(.anc_user_data)
+ *(.anc_box_data)
+ *(.anc_btspp_data)
+ *(.anc_debug_data)
+
+ *(.ape_dec.data)
+ *(.ape.data)
+ *(.audio_track_data)
+
+ *(.audio_eq_data)
+    *(.audio_drc_data)
+    *(.audio_vbass_data)
+    *(.audio_surround_data)
+ *(.audio_pitch_data)
+ *(.audio_pitchspeed_data)
+    *(.pitchshifter_data)
+ *(.audio_noisegate_data)
+ *(.howlings_phf_data)
+    *(.audio_reverb_data)
+    *(.audio_echo_data)
+ media_lib_data_end = .;
+        media_lib_data_size = media_lib_data_end - media_lib_data_begin ;
+        . = ALIGN(4);
+    } > ram0
+
+    .bss(NOLOAD): SUBALIGN(4)
+    {
+        media_lib_bss_begin = .;
+        . = ALIGN(4);
+
+
+ . = ALIGN(4);
+ audio_sync_bss_begin = .;
+        *(.audio_sync_bss)
+ audio_sync_bss_end = .;
+ . = ALIGN(4);
+ *(.mp3_dec.data.bss)
+ *(.mp3.data.bss)
+ *(.mp3tsy.data.bss)
+ *(.mty.data.bss)
+ *(.flac_dec.data.bss)
+ *(.flac.data.bss)
+
+ *(.wma_dec.data.bss)
+ *(.wma.data.bss)
+ *(.wav.data.bss)
+ *(.wav_dec.data.bss)
+  *(.f2a_dec.data.bss)
+  *(.f2a.data.bss)
+ *(.opus_enc.data.bss)
+  *(.opus.data.bss)
+ *(.ogg_opus_dec.bss)
+  *(.ogg.data.bss)
+ *(.ogg_vorbis_dec.bss)
+
+    *(.cvsd_bss)
+    *(.bt_aac_dec.data.bss)
+    *(.btaac_ron_dec.data.bss)
+    *(.aac.data.bss)
+    *(.aptx_dec.data.bss)
+    *(.ldac_dec.data.bss)
+ *(.sbc_eng_bss)
+ *(.bt_audioplc_bss)
+    *(.lc3_decoder_bss)
+
+
+
+
+    *(.wtg_dec.data.bss)
+    *(.g729.data.bss)
+    *(.wtgv2_dec.data.bss)
+    *(.wts.data.bss)
+    *(.dts_dec.data.bss)
+    *(.dts.data.bss)
+
+ *(.anc_bss)
+ *(.anc_core_bss)
+ *(.anc_user_bss)
+ *(.anc_box_bss)
+ *(.anc_btspp_bss)
+ *(.anc_debug_bss)
+
+ *(.ape_dec.data.bss)
+ *(.ape.data.bss)
+
+
+ *(.amr_dec.data.bss)
+ *(.amr.data.bss)
+
+ *(.m4a_dec.data.bss)
+ *(.m4a.data.bss)
+ *(.alac.data.bss)
+ *(.audio_track_bss)
+ media_lib_bss_end = .;
+        media_lib_bss_size = media_lib_bss_end - media_lib_bss_begin ;
+        . = ALIGN(4);
+    } > ram0
+
+    .text ALIGN(32): SUBALIGN(4)
+    {
+        media_lib_text_begin = .;
+        . = ALIGN(4);
+
+
+  . = ALIGN(4);
+        media_text_start = .;
+        MEDIA_CODE_BEGIN = .;
+  audio_sync_code_begin = .;
+  *(.audio_sync_code)
+   audio_sync_code_end = .;
+  . = ALIGN(4);
+        MEDIA_CODE_SIZE = . - MEDIA_CODE_BEGIN;
+
+
+  *(.msbc_enc)
+  *(.cvsd_codec)
+
+
+  aac_dec_code_begin = .;
+  *(.bt_aac_dec_code)
+  *(.bt_aac_dec_sparse_code)
+  aac_dec_code_end = .;
+  aac_dec_code_size = aac_dec_code_end - aac_dec_code_begin ;
+
+  . = ALIGN(4);
+  bt_aac_dec_const_begin = .;
+  *(.bt_aac_dec_const)
+  *(.bt_aac_dec_sparse_const)
+  bt_aac_dec_const_end = .;
+  bt_aac_dec_const_size = bt_aac_dec_const_end - bt_aac_dec_const_begin ;
+
+  . = ALIGN(4);
+  *(.aac_mem)
+  *(.aac_ctrl_mem)
+
+        . = ALIGN(4);
+
+  *(.sbc_eng_code)
+  *(.sbc_code)
+  *(.sbc_const)
+        *(.sbc_dec.text.cache.L2.const)
+        *(.sbc_dec.text.cache.L2.run)
+
+
+  *(.msbc_enc)
+  *(.msbc_code)
+  *(.msbc_const)
+  *(.msbc_codec_code)
+  *(.msbc_codec_const)
+        *(.msbc_codec.cache.L2.const)
+        *(.msbc_codec.cache.L2.code)
+
+     *(.lfaudio_plc.text.L2.run)
+
+  *(.bt_audioplc_code)
+  *(.bt_audioplc_sparse_code)
+  *(.bt_audioplc_const)
+        *(.lf_audioplc_code)
+  *(.lf_audioplc_sparse_code)
+  *(.lf_audioplc_const)
+
+  . = ALIGN(4);
+        *(.pcm_code)
+        *(.pcm_const)
+
+        *(.cvsd_code)
+        *(.cvsd_const)
+
+  *(.wtg_dec.text)
+        *(.g729.text)
+        *(.g729.text.const)
+  *(.wtgv2_dec.text)
+  *(.wts.text)
+  *(.wts.text.const)
+
+  *(.mp3_dec.text)
+  *(.mp3.text)
+  *(.mp3.text.const)
+  *(.mp3tsy_dec.text)
+  *(.mty.text)
+  *(.mty.text.const)
+
+     *(.f2a_dec.text)
+     *(.f2a.text)
+     *(.f2a.text.const)
+
+  *(.opus_enc.text)
+     *(.opus_enc.text.const)
+     *(.opus.text)
+     *(.opus.text.const)
+     *(.ogg_opus_dec.text)
+    *(.ogg.text)
+    *(.ogg.text.const)
+   *(.ogg_vorbis_dec.text)
+
+  *(.ape_dec.text)
+  *(.ape_dec.text.const)
+  *(.ape.text)
+  *(.ape.text.const)
+
+        *(.wma_dec.text)
+  *(.wma.text)
+  *(.wma.text.const)
+
+        *(.wav_dec.text)
+  *(.wav.text)
+  *(.wav.text.const)
+
+        *( .wtg_dec_code )
+        *( .wtg_dec_const)
+        *( .wtg_dec_sparse_code)
+
+
+  *(.sine_code)
+  *(.sine_const)
+
+
+
+
+
+
+
+        *(.bt_aac_dec.text)
+     *(.bt_aac_dec.text.const)
+     *(.btaac_rom_dec.text)
+     *(.aac.text.const)
+     *(.aac.text)
+        *(.aptx_dec.text)
+     *(.aptx_dec.text.const)
+        *(.ldac_dec.text)
+     *(.ldac_dec.text.const)
+     *(.amr_dec.text)
+        *(.amr_dec.text.const)
+     *(.amr.text)
+        *(.amr.text.const)
+
+  *(.audio_decoder_code)
+  *(.audio_decoder_const)
+        *(.audio_track_const)
+        *(.audio_track_code)
+  *(.dts_dec.text)
+  *(.dts_dec.text.const)
+  *(.dts.text)
+  *(.dts.text.const)
+
+  *(.flac_dec.text)
+  *(.flac_dec.text.const)
+  *(.flac.text)
+  *(.flac.text.const)
+     *(.m4a_dec.text)
+     *(.m4a_dec.text.const)
+     *(.m4a_dec.bt_aac.text.const)
+     *(.m4a.text)
+     *(.m4a.text.const)
+     *(.alac.text)
+     *(.alac.text.const)
+
+
+  *(.media_device_code)
+  *(.media_device_const)
+  *(.audio_encoder_code)
+  *(.audio_encoder_const)
+  *(.mixer_code)
+  *(.mixer_const)
+  *(.dec_server_code)
+  *(.dec_server_const)
+  *(.rec_server_code)
+  *(.rec_server_const)
+  *(.auto_mute_code)
+  *(.auto_mute_const)
+  *(.plc_code)
+  *(.plc_const)
+  *(.wireless_sync_code)
+  *(.wireless_sync_const)
+  *(.sbc_eng_code)
+  *(.sbc_eng_const)
+
+     anc_code_begin = .;
+  *(.anc_user_const)
+  *(.anc_user_code)
+  *(.anc_const)
+  *(.anc_code)
+  *(.anc_core_const)
+  *(.anc_core_code)
+  *(.anc_box_const)
+  *(.anc_box_code)
+  *(.anc_btspp_const)
+  *(.anc_btspp_code)
+  *(.anc_debug_const)
+  *(.anc_debug_code)
+     anc_code_end = .;
+  anc_code_size = anc_code_end - anc_code_begin;
+
+  *(.audio_codec_code)
+
+  *(.bt_compressor_sparse_const)
+  *(.bt_compressor_sparse_code)
+  *(.compressor_sparse_code)
+  *(.compressor_sparse_const)
+  *(.drc_sparse_code)
+  *(.drc_sparse_const)
+
+  *(.bt_limiter_sparse_const)
+  *(.bt_limiter_sparse_code)
+  *(.limiter_sparse_code)
+  *(.limiter_sparse_const)
+
+  *(.bt_crossOver_sparse_const)
+  *(.bt_crossOver_sparse_code)
+  *(.crossOver_sparse_code)
+  *(.crossOver_sparse_const)
+        *(.reverb_cal_sparse_code)
+
+
+        *(.reverb_cal_code)
+        *(.reverb_cal_const)
+  *(.platereverb_code)
+  *(.platereverb_const)
+     *(.audio_reverb_code)
+        *(.audio_reverb_const)
+        *(.reverb0_code)
+  *(.reverb0_const)
+
+
+
+     *(.audio_echo_code)
+        *(.audio_echo_const)
+  *(.echo_cal_code)
+  *(.echo_cal_const)
+
+
+
+
+
+  *(.audio_eq_code)
+  *(.audio_eq_const)
+
+
+     *(.audio_drc_code)
+  *(.audio_drc_const)
+        *(.drc_const)
+  *(.drc_code)
+  *(.sw_drc_code)
+  *(.sw_drc_const)
+
+
+
+        *(.howlings_phf_code)
+  *(.howlings_phf_const)
+
+        *(.notchhowling_code)
+  *(.notchhowling_const)
+  *(.notchhowling_sparse_code)
+  *(.notchhowling_sparse_const)
+
+  *(.howlings_phf_sparse_code)
+
+
+  *(.audio_noisegate_code)
+  *(.audio_noisegate_const)
+
+  *(.noisegate_code)
+  *(.noisegate_const)
+  *(.noisegate_sparse_code)
+  *(.noisegate_sparse_const)
+
+
+
+
+
+  *(.audio_gain_code)
+  *(.audio_gain_const)
+
+
+
+  *(.dynamic_eq_code)
+  *(.dynamic_eq_const)
+     *(.dynamic_eq_detect_code)
+  *(.dynamic_eq_detect_const)
+  *(.dynamic_eq_sparse_code)
+  *(.dynamic_eq_sparse_const)
+     *(.dynamic_eq_detect_sparse_code)
+  *(.dynamic_eq_detect_sparse_const)
+
+
+
+
+  *(.audio_mic_effect_const)
+  *(.audio_mic_effect_code)
+
+
+  *(.audio_mic_stream_const)
+  *(.audio_mic_stream_code)
+
+
+  *(.audio_effect_adj_const)
+  *(.audio_effect_adj_code)
+
+
+
+  *(.audio_vbass_code)
+  *(.audio_vbass_const)
+  *(.vbss_code)
+  *(.vbss_const)
+        *(.vbss_sparse_code)
+  *(.vbss_sparse_const)
+
+
+        *(.pitchshifter_code)
+     *(.pitchshifter_const)
+  *(.audio_pitch_code)
+  *(.audio_pitch_const)
+  *(.audio_pitchspeed_code)
+  *(.audio_pitchspeed_const)
+        *(.pitchshifter_sparse_code)
+
+
+
+
+  *(.audio_surround_code)
+  *(.audio_surround_const)
+  *(.sur_cal_common_code)
+        *(.sur_TYPE0_cal_code)
+     *(.sur_TYPE1_cal_code)
+  *(.sur_TYPE0_cal_const)
+     *(.sur_TYPE1_cal_const)
+
+  *(.sur_LRDRIFT2_cal_code)
+  *(.sur_LRDRIFT2_cal_const)
+     *(.sur_ROTATE_cal_code)
+     *(.sur_ROTATE_cal_const)
+        *(.sur_LRDRIFT_cal_code)
+        *(.sur_LRDRIFT_cal_const)
+  *(.sur_cal_sparse_code)
+
+
+     *(.mp3_encode_code)
+     *(.mp3_enc_code)
+  *(.mp3_enc_const)
+  *(.mp3_enc_sparse_code)
+  *(.mp3_enc_sparse_const)
+  . = ALIGN(4);
+  *(.mp2_encode_code)
+  *(.mp2_encode_const)
+  *(.mp2_encode_sparse_code)
+  *(.mp2_encode_sparse_const)
+  . = ALIGN(4);
+  *(.adpcm_encode_code)
+  *(.adpcm_encode_const)
+  *(.adpcm_encode_sparse_code)
+  *(.adpcm_encode_sparse_const)
+  . = ALIGN(4);
+
+  . = ALIGN(4);
+     _audio_decoder_begin = .;
+     PROVIDE(audio_decoder_begin = .);
+     KEEP(*(.audio_decoder))
+     _audio_decoder_end = .;
+     PROVIDE(audio_decoder_end = .);
+
+     _audio_encoder_begin = .;
+     PROVIDE(audio_encoder_begin = .);
+     KEEP(*(.audio_encoder))
+     _audio_encoder_end = .;
+     PROVIDE(audio_encoder_end = .);
+
+     _audio_package_begin = .;
+     PROVIDE(audio_package_begin = .);
+     KEEP(*(.audio_package))
+     _audio_package_end = .;
+     PROVIDE(audio_package_end = .);
+
+     _audio_dev_begin = .;
+     PROVIDE(audio_dev_begin = .);
+     KEEP(*(.audio_device))
+     _audio_dev_end = .;
+     PROVIDE(audio_dev_end = .);
+
+     _audio_hwaccel_begin = .;
+     PROVIDE(audio_hwaccel_begin = .);
+     KEEP(*(.audio_hwaccel))
+     _audio_hwaccel_end = .;
+     PROVIDE(audio_hwaccel_end = .);
+
+  . = ALIGN(4);
+     media_code_begin = .;
+         *(.media.*.text)
+  . = ALIGN(4);
+
+  *(.app_audio_code)
+  *(.app_audio_const)
+
+  *(.compressor_code)
+  *(.compressor_const)
+  *(.bt_compressor_const)
+  *(.bt_compressor_code)
+
+  *(.crossOver_code)
+  *(.crossOver_const)
+  *(.bt_crossOver_const)
+  *(.bt_crossOver_code)
+
+  *(.limiter_code)
+  *(.limiter_const)
+  *(.bt_limiter_const)
+  *(.bt_limiter_code)
+  *(.drc_const)
+  *(.drc_code)
+
+     *(.audio_gain_code)
+  *(.audio_gain_const)
+
+     *(.vbss_code)
+  *(.vbss_const)
+        *(.vbss_sparse_code)
+  *(.vbss_sparse_const)
+
+        *(.specshow_code)
+        *(.specshow_const)
+        *(.specshow_sparse_code)
+        *(.specshow_sparse_const)
+  *(.spectrum_fft_code)
+  *(.spectrum_fft_const)
+        *(.spectrum_eq_code)
+  *(.spectrum_eq_const)
+        *(.audio_vocal_remove_code)
+
+
+     . = ALIGN(4);
+  *(.sur_cal_const)
+  *(.sur_cal_code)
+        . = ALIGN(4);
+     *(.lib_pitchshift_code)
+     *(.lib_pitchshift_const)
+     . = ALIGN(4);
+        *(.lc3_decoder_code)
+        *(.lc3_decoder_const)
+            *(.speex_code)
+     *(.opus_code)
+     *(.opus_encoder_code)
+     *(.speex_encoder_code)
+     *(.resample_fastcal_sparse_code)
+            *(.resample_fastcal_code)
+            *(.resample_fastcal_const)
+     . = ALIGN(4);
+
+     media_code_end = .;
+  . = ALIGN(4);
+  media_code_size = media_code_end - media_code_begin;
+
+  . = ALIGN(4);
+        media_text_end = .;
+ media_lib_text_end = .;
+        media_lib_text_size = media_lib_text_end - media_lib_text_begin ;
+        . = ALIGN(4);
+    } > code0
+}
+
+
+
+
+
+
+SECTIONS
+{
+    .data : ALIGN(4)
+    {
+  . = ALIGN(4);
+        system_data_start = .;
+
+  _video_subdev_begin = .;
+  PROVIDE(video_subdev_begin = .);
+  KEEP(*(.video_subdev.0))
+  KEEP(*(.video_subdev.1))
+  KEEP(*(.video_subdev.2))
+  KEEP(*(.video_subdev.3))
+  KEEP(*(.video_subdev.4))
+  KEEP(*(.video_subdev.5))
+  _video_subdev_end = .;
+  PROVIDE(video_subdev_end = .);
+
+  _audio_subdev_begin = .;
+  PROVIDE(audio_subdev_begin = .);
+  KEEP(*(.audio_subdev.0))
+  KEEP(*(.audio_subdev.1))
+  KEEP(*(.audio_subdev.2))
+  KEEP(*(.audio_subdev.3))
+  _audio_subdev_end = .;
+  PROVIDE(audio_subdev_end = .);
+
+  _iic_device_begin = .;
+  PROVIDE(iic_device_begin = .);
+  KEEP(*(.iic))
+  _iic_device_end = .;
+  PROVIDE(iic_device_end = .);
+
+        _avin_spi_device_begin = .;
+  PROVIDE(avin_spi_device_begin = .);
+  KEEP(*(.sw_spi))
+  _avin_spi_device_end = .;
+  PROVIDE(avin_spi_device_end = .);
+
+  _video_dev_begin = .;
+  PROVIDE(video_dev_begin = .);
+  KEEP(*(.video_device))
+  _video_dev_end = .;
+  PROVIDE(video_dev_end = .);
+
+  _key_driver_ops_begin = .;
+  PROVIDE(key_driver_ops_begin = .);
+  KEEP(*(.key_driver_ops))
+  _key_driver_ops_end = .;
+  PROVIDE(key_driver_ops_end = .);
+
+  _touch_driver_begin = .;
+  PROVIDE(touch_driver_begin = .);
+  KEEP(*(.touch_driver))
+  _touch_driver_end = .;
+  PROVIDE(touch_driver_end = .);
+
+  _static_hi_timer_begin = .;
+  PROVIDE(static_hi_timer_begin = .);
+  KEEP(*(.hi_timer))
+  _static_hi_timer_end = .;
+  PROVIDE(static_hi_timer_end = .);
+
+  _sys_cpu_timer_begin = .;
+  PROVIDE(sys_cpu_timer_begin = .);
+  KEEP(*(.sys_cpu_timer))
+  _sys_cpu_timer_end = .;
+  PROVIDE(sys_cpu_timer_end = .);
+
+     _sys_config_begin = .;
+     PROVIDE(sys_config_begin = .);
+     KEEP(*(.sys_cfg))
+     _sys_config_end = .;
+     PROVIDE(sys_config_end = .);
+
+     _sys_fat_begin = .;
+     PROVIDE(sys_fat_begin = .);
+     KEEP(*(.fs_fat))
+     _sys_fat_end = .;
+     PROVIDE(sys_fat_end = .);
+
+  _app_begin = .;
+  PROVIDE(app_begin = .);
+  KEEP(*(.app))
+  _app_end = .;
+  PROVIDE(app_end = .);
+
+     *(.crypto_ecdh_data)
+     *(.crypto_data)
+
+     *(.mem_data)
+        *(.os_port_data)
+
+  *(.os_str)
+        *(.os_data)
+
+     *(.uECC_data)
+     *(.ECDH_sample_data)
+
+ . = ALIGN(4);
+         __movable_slot_start = .;
+         *(movable.slot.*);
+         __movable_slot_end = .;
+
+ . = ALIGN(32);
+        system_data_end = .;
+
+
+        *(.data*)
+        *(.*.data)
+
+        . = ALIGN(32);
+    } > ram0
+
+    .bss (NOLOAD) :ALIGN(4)
+    {
+        system_bss_start = .;
+        . = ALIGN(4);
+        *(.os_bss)
+        *(.mem_heap)
+        *(.mem_bss)
+        *(.os_port_bss)
+
+        *(.uECC_bss)
+        *(.ECDH_sample_bss)
+ . = ALIGN(4);
+
+        system_bss_end = .;
+
+        *(.*.bss)
+        *(.bss.*)
+        *(.*.data.bss)
+        . = ALIGN(4);
+        *(.*.data.bss.nv)
+
+        . = ALIGN(32);
+    } > ram0
+
+    .text : ALIGN(4)
+    {
+  . = ALIGN(4);
+        system_text_start = .;
+
+   _device_node_begin = .;
+     PROVIDE(device_node_begin = .);
+     KEEP(*(.device))
+     _device_node_end = .;
+     PROVIDE(device_node_end = .);
+
+  config_target_begin = .;
+     PROVIDE(config_target_begin = .);
+     KEEP(*(.config_target))
+  config_target_end = .;
+     PROVIDE(config_target_end = .);
+
+     system_code_begin = .;
+     KEEP(*(.system.*.text))
+     system_code_end = .;
+  . = ALIGN(4);
+  system_code_size = system_code_end - system_code_begin;
+
+     _lib_version_begin = .;
+     PROVIDE(lib_version_begin = .);
+     KEEP(*(.lib_version))
+     _lib_version_end = .;
+     PROVIDE(lib_version_end = .);
+
+  _initcall_begin = .;
+  PROVIDE(initcall_begin = .);
+     KEEP(*(.initcall))
+  _initcall_end = .;
+  PROVIDE(initcall_end = .);
+
+  _early_initcall_begin = .;
+  PROVIDE(early_initcall_begin = .);
+  KEEP(*(.early.initcall))
+  _early_initcall_end = .;
+  PROVIDE(early_initcall_end = .);
+
+  _late_initcall_begin = .;
+  PROVIDE(late_initcall_begin = .);
+  KEEP(*(.late.initcall))
+  _late_initcall_end = .;
+  PROVIDE(late_initcall_end = .);
+
+  _platform_initcall_begin = .;
+  PROVIDE(platform_initcall_begin = .);
+  KEEP(*(.platform.initcall))
+  _platform_initcall_end = .;
+  PROVIDE(platform_initcall_end = .);
+
+  _module_initcall_begin = .;
+  PROVIDE(module_initcall_begin = .);
+  KEEP(*(.module.initcall))
+  _module_initcall_end = .;
+  PROVIDE(module_initcall_end = .);
+
+  platform_uninitcall_begin = .;
+  KEEP(*(.platform.uninitcall))
+  platform_uninitcall_end = .;
+
+  _sys_event_handler_begin = .;
+  PROVIDE(sys_event_handler_begin = .);
+  KEEP(*(.sys_event.4.handler))
+  KEEP(*(.sys_event.3.handler))
+  KEEP(*(.sys_event.2.handler))
+  KEEP(*(.sys_event.1.handler))
+  KEEP(*(.sys_event.0.handler))
+  _sys_event_handler_end = .;
+  PROVIDE(sys_event_handler_end = .);
+
+  _syscfg_arg_begin = .;
+  PROVIDE(syscfg_arg_begin = .);
+  KEEP(*(.syscfg.arg))
+  _syscfg_arg_end = .;
+  PROVIDE(syscfg_arg_end = .);
+
+  _syscfg_handler_begin = .;
+  PROVIDE(syscfg_handler_begin = .);
+  KEEP(*(.syscfg.handler))
+  _syscfg_handler_end = .;
+  PROVIDE(syscfg_handler_end = .);
+
+  _syscfg_ops_begin = .;
+  PROVIDE(syscfg_ops_begin = .);
+  KEEP(*(.syscfg.2.ops))
+  KEEP(*(.syscfg.1.ops))
+  KEEP(*(.syscfg.0.ops))
+  _syscfg_ops_end = .;
+  PROVIDE(syscfg_ops_end = .);
+
+  _server_info_begin = .;
+  PROVIDE(server_info_begin = .);
+  KEEP(*(.server_info))
+  _server_info_end = .;
+  PROVIDE(server_info_end = .);
+
+  _bus_device_begin = .;
+  PROVIDE(bus_device_begin = .);
+  KEEP(*(.bus_device))
+  _bus_device_end = .;
+  PROVIDE(bus_device_end = .);
+
+     _sys_power_hal_ops_begin = .;
+     PROVIDE(sys_power_hal_ops_begin = .);
+     KEEP(*(.sys_power_hal_ops))
+     _sys_power_hal_ops_end = .;
+     PROVIDE(sys_power_hal_ops_end = .);
+
+
+        memory_defrag_lock_begin = .;
+  KEEP(*(.memory_defrag_lock))
+  memory_defrag_lock_end = .;
+
+
+     crypto_begin = .;
+     *(.crypto_ecdh_code)
+     *(.crypto_ecdh_const)
+
+     *(.crypto_bigint_code)
+     *(.crypto_bigint_const)
+
+     *(.crypto_code)
+     *(.crypto_const)
+
+     *(.ECDH_sample_code)
+     *(.ECDH_sample_const)
+
+     *(.uECC_code)
+     *(.uECC_const)
+
+     *(.hmac_code)
+     *(.hmac_const)
+
+     *(.hash_sample_code)
+     *(.hash_sample_const)
+
+     *(.aes_cmac_sample_code)
+     *(.aes_cmac_sample_const)
+     crypto_end = .;
+     crypto_size = . - crypto_begin;
+
+        *(.mem_code)
+        *(.mem_const)
+
+        *(.os_port_code)
+        *(.os_port_const)
+
+        *(.os_const)
+
+  . = ALIGN(4);
+  *(.os_code)
+  . = ALIGN(4);
+
+        *(.math_fast_funtion_code)
+
+        __movable_function_start = .;
+        *(movable.text.*);
+        *(movable.stub.*);
+        *(movable.region.*);
+
+ . = ALIGN(4);
+        __movable_function_end = .;
+        __movable_function_size = __movable_function_end - __movable_function_start;
+
+        system_text_end = .;
+
+
+        system_code_total_size = system_text_end - system_text_start;
+
+
+  *(.*.text)
+  *(.*.text.const)
+        *(.*.text.const.cache.L2)
+        *(.*.text.cache.L2*)
+  *(.*.text.cache.L1*)
+
+  . = ALIGN(4);
+
+  *(.LOG_TAG_CONST*)
+        *(.rodata*)
+  . = ALIGN(32);
+    } > code0
+
+ .data_code ALIGN(32):
+ {
+  . = ALIGN(32);
+    } > ram0
+}
+
+
+
+ASSERT(ADDR(.mmu_tlb) <= 0x101000,"mmu tlb location unreasonable !!!");
+
+
+spi_code_size = _SPI_CODE_FLASH_END - _SPI_CODE_CORE_START;
+ASSERT(FREE_DACHE_WAY <= 3,"cache ram size config err !!!");
+ASSERT(FREE_IACHE_WAY <= 3,"cache ram size config err !!!");
+
+ASSERT(spi_code_size <= ((4 - FREE_IACHE_WAY) * 8K),"icache size less than spi code size !!!");
+
+
+text_begin = ADDR(.text);
+text_size = SIZEOF(.text);
+text_end = text_begin + text_size;
+ASSERT((text_size % 4) == 0,"!!! text_size Not Align 4 Bytes !!!");
+
+bss_begin = ADDR(.bss);
+bss_size = SIZEOF(.bss);
+bss_end = bss_begin + bss_size;
+ASSERT((bss_size % 4) == 0,"!!! bss_size Not Align 4 Bytes !!!");
+
+boot_info_addr = ADDR(.boot_info);
+boot_info_size = SIZEOF(.boot_info);
+ASSERT(boot_info_size >= 128,"!!! boot_info_size must larger than 128 Bytes !!!");
+
+data_addr = ADDR(.data);
+data_begin = text_begin + text_size;
+data_size = SIZEOF(.data);
+ASSERT((data_size % 4) == 0,"!!! data_size Not Align 4 Bytes !!!");
+
+data_code_addr = ADDR(.data_code);
+data_code_begin = data_begin + data_size;
+data_code_size = SIZEOF(.data_code);
+ASSERT((data_code_size % 4) == 0,"!!! data_code_size Not Align 4 Bytes !!!");
+ps_ram_data_code_begin = data_code_begin + data_code_size;
+
+ps_ram_data_code_addr = ADDR(.ps_ram_data_code);
+ps_ram_data_code_size = SIZEOF(.ps_ram_data_code);
+
+
+dcache_ram_bss_begin = ADDR(.dcache_ram_bss);
+dcache_ram_bss_size = SIZEOF(.dcache_ram_bss);
+dcache_ram_bss_end = dcache_ram_bss_begin + dcache_ram_bss_size;
+ASSERT((dcache_ram_bss_size % 4) == 0,"!!! dcache_ram_bss_size Not Align 4 Bytes !!!");
+
+dcache_ram_data_addr = ADDR(.dcache_ram_data);
+dcache_ram_data_begin = ps_ram_data_code_begin + ps_ram_data_code_size;
+dcache_ram_data_size = SIZEOF(.dcache_ram_data);
+ASSERT((dcache_ram_data_size % 4) == 0,"!!! dcache_ram_data_size Not Align 4 Bytes !!!");
+
+
+icache_ram_bss_begin = ADDR(.icache_ram_bss);
+icache_ram_bss_size = SIZEOF(.icache_ram_bss);
+icache_ram_bss_end = icache_ram_bss_begin + icache_ram_bss_size;
+ASSERT((icache_ram_bss_size % 4) == 0,"!!! icache_ram_bss_size Not Align 4 Bytes !!!");
+
+icache_ram_data_code_addr = ADDR(.icache_ram_data_code);
+icache_ram_data_code_begin = dcache_ram_data_begin + dcache_ram_data_size;
+icache_ram_data_code_size = SIZEOF(.icache_ram_data_code);
+ASSERT((icache_ram_data_code_size % 4) == 0,"!!! icache_ram_data_code_size Not Align 4 Bytes !!!");
+
+
+
+bank_code_load_addr = icache_ram_data_code_begin + icache_ram_data_code_size;
+
+
+
+
+
+ASSERT(0x800000 > text_size,"check sdk_config.h CONFIG_FLASH_SIZE < text_size");
+ASSERT(_HEAP_BEGIN >= bss_begin,"_HEAP_BEGIN < bss_begin");
+ASSERT(_HEAP_BEGIN >= data_addr,"_HEAP_BEGIN < data_addr");
+ASSERT(_HEAP_BEGIN >= data_code_addr,"_HEAP_BEGIN < data_code_addr");
+
+
+
+PROVIDE(HEAP_BEGIN = _HEAP_BEGIN);
+PROVIDE(HEAP_END = _HEAP_END);
+_MALLOC_SIZE = _HEAP_END - _HEAP_BEGIN;
+PROVIDE(MALLOC_SIZE = _HEAP_END - _HEAP_BEGIN);
+
+ASSERT(MALLOC_SIZE >= 0x8000, "heap space too small !")
+
+
+
+
+report_text_beign = ADDR(.text);
+report_text_size = SIZEOF(.text);
+report_text_end = report_text_beign + report_text_size;
+
+report_mmu_tlb_begin = ADDR(.mmu_tlb);
+report_mmu_tlb_size = SIZEOF(.mmu_tlb);
+report_mmu_tlb_end = report_mmu_tlb_begin + report_mmu_tlb_size;
+
+report_boot_info_begin = ADDR(.boot_info);
+report_boot_info_size = SIZEOF(.boot_info);
+report_boot_info_end = report_boot_info_begin + report_boot_info_size;
+
+report_irq_stack_begin = ADDR(.irq_stack);
+report_irq_stack_size = SIZEOF(.irq_stack);
+report_irq_stack_end = report_irq_stack_begin + report_irq_stack_size;
+
+report_data_begin = ADDR(.data);
+report_data_size = SIZEOF(.data);
+report_data_end = report_data_begin + report_data_size;
+
+report_bss_begin = ADDR(.bss);
+report_bss_size = SIZEOF(.bss);
+report_bss_end = report_bss_begin + report_bss_size;
+
+report_data_code_begin = ADDR(.data_code);
+report_data_code_size = SIZEOF(.data_code);
+report_data_code_end = report_data_code_begin + report_data_code_size;
+
+report_overlay_begin = __report_overlay_begin;
+report_overlay_size = __report_overlay_end - __report_overlay_begin;
+report_overlay_end = __report_overlay_end;
+
+report_heap_beign = _HEAP_BEGIN;
+report_heap_size = _HEAP_END - _HEAP_BEGIN;
+report_heap_end = _HEAP_END;
+
+ps_ram_bss_addr = ADDR(.ps_ram_bss);
+ps_ram_bss_size = SIZEOF(.ps_ram_bss);
+
+ps_ram_noinit_addr = ADDR(.ps_ram_noinit);
+ps_ram_noinit_size = SIZEOF(.ps_ram_noinit);
+
+ps_ram_size = PSRAM_SIZE;
+
+PROVIDE(PSRAM_HEAP_BEGIN = _PSRAM_HEAP_BEGIN);
+PROVIDE(PSRAM_HEAP_END = _PSRAM_HEAP_END);
+_PSRAM_MALLOC_SIZE = _PSRAM_HEAP_END - _PSRAM_HEAP_BEGIN;
+PROVIDE(PSRAM_MALLOC_SIZE = _PSRAM_HEAP_END - _PSRAM_HEAP_BEGIN);
+
+
+br35_PHY_RAM_SIZE = PHY_RAM_SIZE;
+br35_SDK_RAM_SIZE = report_mmu_tlb_size + report_boot_info_size + report_irq_stack_size + report_data_size + report_bss_size + report_overlay_size + report_data_code_size + report_heap_size;

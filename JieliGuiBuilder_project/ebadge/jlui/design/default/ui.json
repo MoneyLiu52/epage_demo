@@ -1,0 +1,2955 @@
+{
+  "name": "ebadge",
+  "size": {
+    "width": 320,
+    "height": 385
+  },
+  "version": "0.1.18",
+  "default_scr": "wallpaper",
+  "screen": [
+    {
+      "name": "wallpaper",
+      "id": "#4KJYT1reGobLyXDv",
+      "type": "scr",
+      "screen_type": "Standard",
+      "version": 151,
+      "width": 320,
+      "height": 385,
+      "visible": true,
+      "scrollbar_mode": "OFF",
+      "flag": [],
+      "flag_enable": false,
+      "clear_flag": [
+        "LV_OBJ_FLAG_SCROLLABLE"
+      ],
+      "clear_flag_enable": true,
+      "state": "LV_STATE_DEFAULT",
+      "user_data": "",
+      "display_kb": false,
+      "kb_mode": "LV_KEYBOARD_MODE_TEXT_LOWER",
+      "py_mode": "LV_IME_PINYIN_MODE_K26",
+      "chinese_input": false,
+      "chinese_library_id": "",
+      "keyboard_font_type": "montserratMedium",
+      "keyboard_font_size": 16,
+      "keyboard_width_pct": 100,
+      "keyboard_height_pct": 40,
+      "is_unload_func": false,
+      "is_load_func": false,
+      "focus": false,
+      "setup_scr_inc": "",
+      "setup_scr_code": "",
+      "style": [
+        {
+          "part": "LV_PART_MAIN",
+          "state": "LV_STATE_DEFAULT",
+          "disable": false,
+          "bg_opa": 0,
+          "name": "gui_scr_main_default_style"
+        }
+      ],
+      "widgets": [
+        {
+          "id": "#XLFYFiQzFhBtjC4g",
+          "type": "img",
+          "name": "wallpaper_img_1",
+          "pos": [
+            0,
+            0
+          ],
+          "size": [
+            320,
+            385
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": true,
+          "flag": [
+            "LV_OBJ_FLAG_EVENT_BUBBLE"
+          ],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "img_path": "",
+          "color_format": "true-color-alpha",
+          "rotate": 0,
+          "pivot": [
+            0,
+            0
+          ],
+          "zoom": 256,
+          "use_fs": true,
+          "fs_type": "flash",
+          "img_flash_path": "",
+          "img_sd_path": "",
+          "mask_path": "",
+          "mask_flash_path": "",
+          "mask_sd_path": "",
+          "mask_pivot": [
+            0,
+            0
+          ],
+          "mask_rotate": 0,
+          "mask_zoom": 256,
+          "mask_offset_x": 0,
+          "mask_offset_y": 0,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_img_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ],
+            "pivot": [
+              {},
+              {}
+            ]
+          }
+        },
+        {
+          "id": "#886TGBTTA0sZThPK",
+          "type": "cont",
+          "name": "wallpaper_view_menu",
+          "pos": [
+            0,
+            -385
+          ],
+          "size": [
+            320,
+            385
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": true,
+          "flag": [
+            "LV_OBJ_FLAG_EVENT_BUBBLE"
+          ],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "default_style": false,
+          "child": [
+            {
+              "id": "#FNNHtXerBs5uMhwl",
+              "type": "cont",
+              "name": "wallpaper_view_volume",
+              "pos": [
+                73,
+                64
+              ],
+              "size": [
+                168,
+                48
+              ],
+              "user_data": "",
+              "guibuilder": "all",
+              "state": "LV_STATE_DEFAULT",
+              "flag_enable": true,
+              "flag": [
+                "LV_OBJ_FLAG_CLICKABLE"
+              ],
+              "clear_flag_enable": true,
+              "clear_flag": [
+                "LV_OBJ_FLAG_SCROLLABLE",
+                "LV_OBJ_FLAG_SCROLL_ELASTIC",
+                "LV_OBJ_FLAG_SCROLL_MOMENTUM"
+              ],
+              "visible": true,
+              "focus": false,
+              "is_move_animation": false,
+              "path_type": "linear",
+              "move_animation": {
+                "des_pos": [
+                  0,
+                  0
+                ],
+                "duration": 1000,
+                "delay": 0,
+                "repeat_count": 0,
+                "repeat_delay": 0,
+                "playback_time": 0,
+                "playback_delay": 0,
+                "start_cb_inc": "",
+                "start_cb_code": "",
+                "ready_cb_inc": "",
+                "ready_cb_code": "",
+                "deleted_cb_inc": "",
+                "deleted_cb_code": ""
+              },
+              "scrollbar_mode": "OFF",
+              "default_style": false,
+              "child": [
+                {
+                  "id": "#R9auA5v8dovVS7US",
+                  "type": "bar",
+                  "name": "wallpaper_bar_volume",
+                  "pos": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    168,
+                    48
+                  ],
+                  "user_data": "",
+                  "guibuilder": "all",
+                  "state": "LV_STATE_DEFAULT",
+                  "flag_enable": false,
+                  "flag": [],
+                  "clear_flag_enable": false,
+                  "clear_flag": [],
+                  "visible": true,
+                  "focus": false,
+                  "is_move_animation": false,
+                  "path_type": "linear",
+                  "move_animation": {
+                    "des_pos": [
+                      0,
+                      0
+                    ],
+                    "duration": 1000,
+                    "delay": 0,
+                    "repeat_count": 0,
+                    "repeat_delay": 0,
+                    "playback_time": 0,
+                    "playback_delay": 0,
+                    "start_cb_inc": "",
+                    "start_cb_code": "",
+                    "ready_cb_inc": "",
+                    "ready_cb_code": "",
+                    "deleted_cb_inc": "",
+                    "deleted_cb_code": ""
+                  },
+                  "scrollbar_mode": "OFF",
+                  "default_style": false,
+                  "mode": "LV_BAR_MODE_NORMAL",
+                  "animtime": 1000,
+                  "animValue": [
+                    {
+                      "bar_value": 90,
+                      "anim": "LV_ANIM_OFF"
+                    }
+                  ],
+                  "style": [
+                    {
+                      "part": "LV_PART_MAIN",
+                      "state": "LV_STATE_DEFAULT",
+                      "disable": false,
+                      "name": "gui_bar_main_default_style"
+                    },
+                    {
+                      "part": "LV_PART_INDICATOR",
+                      "state": "LV_STATE_DEFAULT",
+                      "disable": false,
+                      "name": "gui_bar_indicator_default_style"
+                    }
+                  ],
+                  "range": [
+                    0,
+                    100
+                  ],
+                  "bindMsg": {
+                    "pos": [
+                      {},
+                      {}
+                    ],
+                    "size": [
+                      {},
+                      {}
+                    ]
+                  }
+                },
+                {
+                  "id": "#BLGTgLokU8j5xNjn",
+                  "type": "img",
+                  "name": "wallpaper_img_8",
+                  "pos": [
+                    10,
+                    8
+                  ],
+                  "size": [
+                    32,
+                    32
+                  ],
+                  "user_data": "",
+                  "guibuilder": "all",
+                  "state": "LV_STATE_DEFAULT",
+                  "flag_enable": true,
+                  "flag": [
+                    "LV_OBJ_FLAG_EVENT_BUBBLE"
+                  ],
+                  "clear_flag_enable": false,
+                  "clear_flag": [],
+                  "visible": true,
+                  "focus": false,
+                  "is_move_animation": false,
+                  "path_type": "linear",
+                  "move_animation": {
+                    "des_pos": [
+                      0,
+                      0
+                    ],
+                    "duration": 1000,
+                    "delay": 0,
+                    "repeat_count": 0,
+                    "repeat_delay": 0,
+                    "playback_time": 0,
+                    "playback_delay": 0,
+                    "start_cb_inc": "",
+                    "start_cb_code": "",
+                    "ready_cb_inc": "",
+                    "ready_cb_code": "",
+                    "deleted_cb_inc": "",
+                    "deleted_cb_code": ""
+                  },
+                  "scrollbar_mode": "OFF",
+                  "is_effects": false,
+                  "effects": {
+                    "type": "attention",
+                    "value": "attention_flash",
+                    "duration": 1500,
+                    "delay": 0
+                  },
+                  "default_style": false,
+                  "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+                  "color_format": "true-color-alpha",
+                  "rotate": 0,
+                  "pivot": [
+                    0,
+                    0
+                  ],
+                  "zoom": 256,
+                  "use_fs": true,
+                  "fs_type": "flash",
+                  "img_flash_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+                  "img_sd_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+                  "mask_path": "",
+                  "mask_flash_path": "",
+                  "mask_sd_path": "",
+                  "mask_pivot": [
+                    0,
+                    0
+                  ],
+                  "mask_rotate": 0,
+                  "mask_zoom": 256,
+                  "mask_offset_x": 0,
+                  "mask_offset_y": 0,
+                  "style": [
+                    {
+                      "part": "LV_PART_MAIN",
+                      "state": "LV_STATE_DEFAULT",
+                      "disable": false,
+                      "name": "gui_img_main_default_style"
+                    }
+                  ],
+                  "bindMsg": {
+                    "pos": [
+                      {},
+                      {}
+                    ],
+                    "size": [
+                      {},
+                      {}
+                    ],
+                    "pivot": [
+                      {},
+                      {}
+                    ]
+                  }
+                }
+              ],
+              "style": [
+                {
+                  "part": "LV_PART_MAIN",
+                  "state": "LV_STATE_DEFAULT",
+                  "disable": false,
+                  "name": "gui_cont_main_default_style"
+                }
+              ],
+              "bindMsg": {
+                "pos": [
+                  {},
+                  {}
+                ],
+                "size": [
+                  {},
+                  {}
+                ]
+              }
+            },
+            {
+              "id": "#OlsMnHkEbamyuz1d",
+              "type": "cont",
+              "name": "wallpaper_view_brightness",
+              "pos": [
+                75,
+                150
+              ],
+              "size": [
+                168,
+                48
+              ],
+              "user_data": "",
+              "guibuilder": "all",
+              "state": "LV_STATE_DEFAULT",
+              "flag_enable": true,
+              "flag": [
+                "LV_OBJ_FLAG_CLICKABLE"
+              ],
+              "clear_flag_enable": true,
+              "clear_flag": [
+                "LV_OBJ_FLAG_SCROLLABLE",
+                "LV_OBJ_FLAG_SCROLL_ELASTIC",
+                "LV_OBJ_FLAG_SCROLL_MOMENTUM"
+              ],
+              "visible": true,
+              "focus": false,
+              "is_move_animation": false,
+              "path_type": "linear",
+              "move_animation": {
+                "des_pos": [
+                  0,
+                  0
+                ],
+                "duration": 1000,
+                "delay": 0,
+                "repeat_count": 0,
+                "repeat_delay": 0,
+                "playback_time": 0,
+                "playback_delay": 0,
+                "start_cb_inc": "",
+                "start_cb_code": "",
+                "ready_cb_inc": "",
+                "ready_cb_code": "",
+                "deleted_cb_inc": "",
+                "deleted_cb_code": ""
+              },
+              "scrollbar_mode": "OFF",
+              "default_style": false,
+              "child": [
+                {
+                  "id": "#0Lg0KWEYlc7Bwmt4",
+                  "type": "bar",
+                  "name": "wallpaper_bar_brightness",
+                  "pos": [
+                    0,
+                    0
+                  ],
+                  "size": [
+                    168,
+                    48
+                  ],
+                  "user_data": "",
+                  "guibuilder": "all",
+                  "state": "LV_STATE_DEFAULT",
+                  "flag_enable": false,
+                  "flag": [],
+                  "clear_flag_enable": false,
+                  "clear_flag": [],
+                  "visible": true,
+                  "focus": false,
+                  "is_move_animation": false,
+                  "path_type": "linear",
+                  "move_animation": {
+                    "des_pos": [
+                      0,
+                      0
+                    ],
+                    "duration": 1000,
+                    "delay": 0,
+                    "repeat_count": 0,
+                    "repeat_delay": 0,
+                    "playback_time": 0,
+                    "playback_delay": 0,
+                    "start_cb_inc": "",
+                    "start_cb_code": "",
+                    "ready_cb_inc": "",
+                    "ready_cb_code": "",
+                    "deleted_cb_inc": "",
+                    "deleted_cb_code": ""
+                  },
+                  "scrollbar_mode": "OFF",
+                  "default_style": false,
+                  "mode": "LV_BAR_MODE_NORMAL",
+                  "animtime": 1000,
+                  "animValue": [
+                    {
+                      "bar_value": 90,
+                      "anim": "LV_ANIM_OFF"
+                    }
+                  ],
+                  "style": [
+                    {
+                      "part": "LV_PART_MAIN",
+                      "state": "LV_STATE_DEFAULT",
+                      "disable": false,
+                      "name": "gui_bar_main_default_style"
+                    },
+                    {
+                      "part": "LV_PART_INDICATOR",
+                      "state": "LV_STATE_DEFAULT",
+                      "disable": false,
+                      "name": "gui_bar_indicator_default_style"
+                    }
+                  ],
+                  "range": [
+                    0,
+                    100
+                  ],
+                  "bindMsg": {
+                    "pos": [
+                      {},
+                      {}
+                    ],
+                    "size": [
+                      {},
+                      {}
+                    ]
+                  }
+                },
+                {
+                  "id": "#J3fZHdisNTrV9llo",
+                  "type": "img",
+                  "name": "wallpaper_img_9",
+                  "pos": [
+                    10,
+                    8
+                  ],
+                  "size": [
+                    32,
+                    32
+                  ],
+                  "user_data": "",
+                  "guibuilder": "all",
+                  "state": "LV_STATE_DEFAULT",
+                  "flag_enable": true,
+                  "flag": [
+                    "LV_OBJ_FLAG_EVENT_BUBBLE"
+                  ],
+                  "clear_flag_enable": false,
+                  "clear_flag": [],
+                  "visible": true,
+                  "focus": false,
+                  "is_move_animation": false,
+                  "path_type": "linear",
+                  "move_animation": {
+                    "des_pos": [
+                      0,
+                      0
+                    ],
+                    "duration": 1000,
+                    "delay": 0,
+                    "repeat_count": 0,
+                    "repeat_delay": 0,
+                    "playback_time": 0,
+                    "playback_delay": 0,
+                    "start_cb_inc": "",
+                    "start_cb_code": "",
+                    "ready_cb_inc": "",
+                    "ready_cb_code": "",
+                    "deleted_cb_inc": "",
+                    "deleted_cb_code": ""
+                  },
+                  "scrollbar_mode": "OFF",
+                  "is_effects": false,
+                  "effects": {
+                    "type": "attention",
+                    "value": "attention_flash",
+                    "duration": 1500,
+                    "delay": 0
+                  },
+                  "default_style": false,
+                  "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+                  "color_format": "true-color-alpha",
+                  "rotate": 0,
+                  "pivot": [
+                    0,
+                    0
+                  ],
+                  "zoom": 256,
+                  "use_fs": true,
+                  "fs_type": "flash",
+                  "img_flash_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+                  "img_sd_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+                  "mask_path": "",
+                  "mask_flash_path": "",
+                  "mask_sd_path": "",
+                  "mask_pivot": [
+                    0,
+                    0
+                  ],
+                  "mask_rotate": 0,
+                  "mask_zoom": 256,
+                  "mask_offset_x": 0,
+                  "mask_offset_y": 0,
+                  "style": [
+                    {
+                      "part": "LV_PART_MAIN",
+                      "state": "LV_STATE_DEFAULT",
+                      "disable": false,
+                      "name": "gui_img_main_default_style"
+                    }
+                  ],
+                  "bindMsg": {
+                    "pos": [
+                      {},
+                      {}
+                    ],
+                    "size": [
+                      {},
+                      {}
+                    ],
+                    "pivot": [
+                      {},
+                      {}
+                    ]
+                  }
+                }
+              ],
+              "style": [
+                {
+                  "part": "LV_PART_MAIN",
+                  "state": "LV_STATE_DEFAULT",
+                  "disable": false,
+                  "name": "gui_cont_main_default_style"
+                }
+              ],
+              "bindMsg": {
+                "pos": [
+                  {},
+                  {}
+                ],
+                "size": [
+                  {},
+                  {}
+                ]
+              }
+            }
+          ],
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "bg_color": "#000000",
+              "bg_opa": 255,
+              "border_width": 2,
+              "name": "gui_cont_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ]
+          }
+        }
+      ],
+      "bindMsg": {},
+      "bindStyle": {}
+    },
+    {
+      "name": "charge",
+      "id": "#6YLkIdTYu8Eifouh",
+      "type": "scr",
+      "screen_type": "Standard",
+      "version": 151,
+      "width": 320,
+      "height": 385,
+      "visible": true,
+      "scrollbar_mode": "OFF",
+      "flag": [],
+      "flag_enable": false,
+      "clear_flag": [],
+      "clear_flag_enable": false,
+      "state": "LV_STATE_DEFAULT",
+      "user_data": "",
+      "display_kb": false,
+      "kb_mode": "LV_KEYBOARD_MODE_TEXT_LOWER",
+      "py_mode": "LV_IME_PINYIN_MODE_K26",
+      "chinese_input": false,
+      "chinese_library_id": "",
+      "keyboard_font_type": "montserratMedium",
+      "keyboard_font_size": 16,
+      "keyboard_width_pct": 100,
+      "keyboard_height_pct": 40,
+      "is_unload_func": false,
+      "is_load_func": false,
+      "focus": false,
+      "setup_scr_inc": "",
+      "setup_scr_code": "",
+      "style": [
+        {
+          "part": "LV_PART_MAIN",
+          "state": "LV_STATE_DEFAULT",
+          "disable": false,
+          "border_opa": 255,
+          "name": "gui_scr_main_default_style"
+        }
+      ],
+      "widgets": [
+        {
+          "id": "#pCYDetIKNSV8nbpP",
+          "type": "meter",
+          "name": "charge_meter_charge",
+          "pos": [
+            62,
+            80
+          ],
+          "size": [
+            200,
+            200
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "default_style": false,
+          "scales": [
+            {
+              "tick_cnt": 0,
+              "tick_width": 2,
+              "tick_len": 10,
+              "tick_color": "#ffffff",
+              "label_gap": 10,
+              "major_tick_enable": false,
+              "major_tick_nth": 8,
+              "major_tick_width": 5,
+              "major_tick_len": 15,
+              "major_tick_color": "#ffff00",
+              "range_enable": true,
+              "min_value": 0,
+              "max_value": 360,
+              "angle_range": 360,
+              "rotation": 90,
+              "needle_lines": [],
+              "needle_imgs": [],
+              "arcs": [
+                {
+                  "width": 10,
+                  "color": "#3AA300",
+                  "r_mod": 0,
+                  "start_value": 0,
+                  "end_value": 360,
+                  "arc_num": 0
+                },
+                {
+                  "width": 10,
+                  "color": "#62FA00",
+                  "r_mod": 0,
+                  "start_value": 180,
+                  "end_value": 270,
+                  "arc_num": 1
+                }
+              ],
+              "scale_lines": [],
+              "scale_num": 1
+            }
+          ],
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "object": "main",
+              "disable": false,
+              "name": "gui_meter_main_default_style"
+            },
+            {
+              "part": "LV_PART_TICKS",
+              "state": "LV_STATE_DEFAULT",
+              "desc": "digit",
+              "object": "main",
+              "disable": false,
+              "name": "gui_meter_ticks_default_style"
+            },
+            {
+              "part": "LV_PART_INDICATOR",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_meter_indicator_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ],
+            "scales": [
+              {
+                "needle_lines": [],
+                "needle_imgs": [],
+                "arcs": [
+                  {},
+                  {}
+                ],
+                "scale_lines": []
+              }
+            ]
+          }
+        },
+        {
+          "id": "#9ujeOSGi421us1Qy",
+          "type": "label",
+          "name": "charge_lbl_charge",
+          "pos": [
+            133,
+            183
+          ],
+          "size": [
+            60,
+            26
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "text": "Label",
+          "long_mode": "LV_LABEL_LONG_WRAP",
+          "text_use_i18n": false,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "font": 16,
+              "font_family": "montserratMedium",
+              "letter_space": 2,
+              "padding_top": 3,
+              "shadow_opa": 0,
+              "name": "gui_label_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ]
+          }
+        }
+      ],
+      "bindMsg": {},
+      "bindStyle": {}
+    },
+    {
+      "name": "sys_set",
+      "id": "#EopqYP07gxrAEGwv",
+      "type": "scr",
+      "screen_type": "Standard",
+      "version": 151,
+      "width": 320,
+      "height": 385,
+      "visible": true,
+      "scrollbar_mode": "OFF",
+      "flag": [],
+      "flag_enable": false,
+      "clear_flag": [],
+      "clear_flag_enable": false,
+      "state": "LV_STATE_DEFAULT",
+      "user_data": "",
+      "display_kb": false,
+      "kb_mode": "LV_KEYBOARD_MODE_TEXT_LOWER",
+      "py_mode": "LV_IME_PINYIN_MODE_K26",
+      "chinese_input": false,
+      "chinese_library_id": "",
+      "keyboard_font_type": "montserratMedium",
+      "keyboard_font_size": 16,
+      "keyboard_width_pct": 100,
+      "keyboard_height_pct": 40,
+      "is_unload_func": false,
+      "is_load_func": false,
+      "focus": false,
+      "setup_scr_inc": "",
+      "setup_scr_code": "",
+      "style": [
+        {
+          "part": "LV_PART_MAIN",
+          "state": "LV_STATE_DEFAULT",
+          "disable": false,
+          "name": "gui_scr_main_default_style"
+        }
+      ],
+      "widgets": [
+        {
+          "id": "#onygtdaHBpO6wt0Q",
+          "type": "label",
+          "name": "sys_set_lbl_1",
+          "pos": [
+            78,
+            298
+          ],
+          "size": [
+            50,
+            16
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "text": "restart",
+          "long_mode": "LV_LABEL_LONG_WRAP",
+          "text_use_i18n": true,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_label_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ]
+          }
+        },
+        {
+          "id": "#vIUfoyA3sRnxki2a",
+          "type": "img",
+          "name": "sys_set_img_3",
+          "pos": [
+            133,
+            88
+          ],
+          "size": [
+            64,
+            64
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "color_format": "true-color-alpha",
+          "rotate": 0,
+          "pivot": [
+            0,
+            0
+          ],
+          "zoom": 256,
+          "use_fs": true,
+          "fs_type": "flash",
+          "img_flash_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+          "img_sd_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+          "mask_path": "",
+          "mask_flash_path": "",
+          "mask_sd_path": "",
+          "mask_pivot": [
+            0,
+            0
+          ],
+          "mask_rotate": 0,
+          "mask_zoom": 256,
+          "mask_offset_x": 0,
+          "mask_offset_y": 0,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_img_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ],
+            "pivot": [
+              {},
+              {}
+            ]
+          }
+        },
+        {
+          "id": "#VB79SGWLh66RLZQS",
+          "type": "img",
+          "name": "sys_set_img_1",
+          "pos": [
+            67,
+            230
+          ],
+          "size": [
+            64,
+            64
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "color_format": "true-color-alpha",
+          "rotate": 0,
+          "pivot": [
+            0,
+            0
+          ],
+          "zoom": 256,
+          "use_fs": true,
+          "fs_type": "flash",
+          "img_flash_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+          "img_sd_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+          "mask_path": "",
+          "mask_flash_path": "",
+          "mask_sd_path": "",
+          "mask_pivot": [
+            0,
+            0
+          ],
+          "mask_rotate": 0,
+          "mask_zoom": 256,
+          "mask_offset_x": 0,
+          "mask_offset_y": 0,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_img_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ],
+            "pivot": [
+              {},
+              {}
+            ]
+          }
+        },
+        {
+          "id": "#KLwegXSgY3Bt9xyD",
+          "type": "img",
+          "name": "sys_set_img_2",
+          "pos": [
+            202,
+            232
+          ],
+          "size": [
+            64,
+            64
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "color_format": "true-color-alpha",
+          "rotate": 0,
+          "pivot": [
+            0,
+            0
+          ],
+          "zoom": 256,
+          "use_fs": true,
+          "fs_type": "flash",
+          "img_flash_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+          "img_sd_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+          "mask_path": "",
+          "mask_flash_path": "",
+          "mask_sd_path": "",
+          "mask_pivot": [
+            0,
+            0
+          ],
+          "mask_rotate": 0,
+          "mask_zoom": 256,
+          "mask_offset_x": 0,
+          "mask_offset_y": 0,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_img_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ],
+            "pivot": [
+              {},
+              {}
+            ]
+          }
+        },
+        {
+          "id": "#3XQxsL701IbK6HLM",
+          "type": "label",
+          "name": "sys_set_lbl_2",
+          "pos": [
+            125,
+            156
+          ],
+          "size": [
+            80,
+            16
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "text": "reset",
+          "long_mode": "LV_LABEL_LONG_WRAP",
+          "text_use_i18n": true,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_label_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ]
+          }
+        },
+        {
+          "id": "#Sm9f5WqsVXyTzhWE",
+          "type": "label",
+          "name": "sys_set_lbl_3",
+          "pos": [
+            206,
+            300
+          ],
+          "size": [
+            57,
+            16
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "text": "shutdown",
+          "long_mode": "LV_LABEL_LONG_WRAP",
+          "text_use_i18n": true,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_label_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ]
+          }
+        }
+      ],
+      "bindMsg": {},
+      "bindStyle": {}
+    },
+    {
+      "name": "upgrade",
+      "id": "#jr2P5WxGs4q5jNiA",
+      "type": "scr",
+      "screen_type": "Standard",
+      "version": 151,
+      "width": 320,
+      "height": 385,
+      "visible": true,
+      "scrollbar_mode": "OFF",
+      "flag": [],
+      "flag_enable": false,
+      "clear_flag": [],
+      "clear_flag_enable": false,
+      "state": "LV_STATE_DEFAULT",
+      "user_data": "",
+      "display_kb": false,
+      "kb_mode": "LV_KEYBOARD_MODE_TEXT_LOWER",
+      "py_mode": "LV_IME_PINYIN_MODE_K26",
+      "chinese_input": false,
+      "chinese_library_id": "",
+      "keyboard_font_type": "montserratMedium",
+      "keyboard_font_size": 16,
+      "keyboard_width_pct": 100,
+      "keyboard_height_pct": 40,
+      "is_unload_func": false,
+      "is_load_func": false,
+      "focus": false,
+      "setup_scr_inc": "",
+      "setup_scr_code": "",
+      "style": [
+        {
+          "part": "LV_PART_MAIN",
+          "state": "LV_STATE_DEFAULT",
+          "disable": false,
+          "name": "gui_scr_main_default_style"
+        }
+      ],
+      "widgets": [
+        {
+          "id": "#MuBYJPfVMIWWdNQm",
+          "type": "meter",
+          "name": "upgrade_meter_upgrade",
+          "pos": [
+            63,
+            78
+          ],
+          "size": [
+            210,
+            210
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "default_style": false,
+          "scales": [
+            {
+              "tick_cnt": 0,
+              "tick_width": 2,
+              "tick_len": 10,
+              "tick_color": "#ffffff",
+              "label_gap": 10,
+              "major_tick_enable": false,
+              "major_tick_nth": 8,
+              "major_tick_width": 5,
+              "major_tick_len": 15,
+              "major_tick_color": "#ffff00",
+              "range_enable": true,
+              "min_value": 0,
+              "max_value": 360,
+              "angle_range": 360,
+              "rotation": 90,
+              "needle_lines": [],
+              "needle_imgs": [],
+              "arcs": [
+                {
+                  "width": 10,
+                  "color": "#3AA300",
+                  "r_mod": 0,
+                  "start_value": 0,
+                  "end_value": 360,
+                  "arc_num": 0
+                },
+                {
+                  "width": 10,
+                  "color": "#62FA00",
+                  "r_mod": 0,
+                  "start_value": 180,
+                  "end_value": 270,
+                  "arc_num": 1
+                }
+              ],
+              "scale_lines": [],
+              "scale_num": 1
+            }
+          ],
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "object": "main",
+              "disable": false,
+              "shadow_opa": 0,
+              "outline_opa": 0,
+              "name": "gui_meter_main_default_style"
+            },
+            {
+              "part": "LV_PART_TICKS",
+              "state": "LV_STATE_DEFAULT",
+              "desc": "digit",
+              "object": "main",
+              "disable": false,
+              "name": "gui_meter_ticks_default_style"
+            },
+            {
+              "part": "LV_PART_INDICATOR",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_meter_indicator_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ],
+            "scales": [
+              {
+                "needle_lines": [],
+                "needle_imgs": [],
+                "arcs": [
+                  {},
+                  {}
+                ],
+                "scale_lines": []
+              }
+            ]
+          }
+        },
+        {
+          "id": "#xTGD49vNTmASIbAz",
+          "type": "img",
+          "name": "upgrade_img_upgrade",
+          "pos": [
+            138,
+            141
+          ],
+          "size": [
+            60,
+            60
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "color_format": "true-color-alpha",
+          "rotate": 0,
+          "pivot": [
+            0,
+            0
+          ],
+          "zoom": 256,
+          "use_fs": true,
+          "fs_type": "flash",
+          "img_flash_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+          "img_sd_path": "storage/virfat_flash/C/lv_res/4b000015.zip",
+          "mask_path": "",
+          "mask_flash_path": "",
+          "mask_sd_path": "",
+          "mask_pivot": [
+            0,
+            0
+          ],
+          "mask_rotate": 0,
+          "mask_zoom": 256,
+          "mask_offset_x": 0,
+          "mask_offset_y": 0,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "name": "gui_img_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ],
+            "pivot": [
+              {},
+              {}
+            ]
+          }
+        },
+        {
+          "id": "#SwFS82jOHh6AJwAY",
+          "type": "label",
+          "name": "upgrade_lbl_upgrade",
+          "pos": [
+            138,
+            212
+          ],
+          "size": [
+            60,
+            26
+          ],
+          "user_data": "",
+          "guibuilder": "all",
+          "state": "LV_STATE_DEFAULT",
+          "flag_enable": false,
+          "flag": [],
+          "clear_flag_enable": false,
+          "clear_flag": [],
+          "visible": true,
+          "focus": false,
+          "is_move_animation": false,
+          "path_type": "linear",
+          "move_animation": {
+            "des_pos": [
+              0,
+              0
+            ],
+            "duration": 1000,
+            "delay": 0,
+            "repeat_count": 0,
+            "repeat_delay": 0,
+            "playback_time": 0,
+            "playback_delay": 0,
+            "start_cb_inc": "",
+            "start_cb_code": "",
+            "ready_cb_inc": "",
+            "ready_cb_code": "",
+            "deleted_cb_inc": "",
+            "deleted_cb_code": ""
+          },
+          "scrollbar_mode": "OFF",
+          "is_effects": false,
+          "effects": {
+            "type": "attention",
+            "value": "attention_flash",
+            "duration": 1500,
+            "delay": 0
+          },
+          "default_style": false,
+          "text": "Label",
+          "long_mode": "LV_LABEL_LONG_WRAP",
+          "text_use_i18n": false,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "state": "LV_STATE_DEFAULT",
+              "disable": false,
+              "font": 16,
+              "font_family": "montserratMedium",
+              "letter_space": 2,
+              "padding_top": 3,
+              "shadow_opa": 0,
+              "name": "gui_label_main_default_style"
+            }
+          ],
+          "bindMsg": {
+            "pos": [
+              {},
+              {}
+            ],
+            "size": [
+              {},
+              {}
+            ]
+          }
+        }
+      ],
+      "bindMsg": {},
+      "bindStyle": {}
+    }
+  ],
+  "event": [
+    {
+      "src": "wallpaper",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "wallpaper_menu_scr_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "wallpaper_view_volume",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "wallpaper_menu_slidebar_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "wallpaper_bar_volume",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "wallpaper_bar_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "wallpaper_view_brightness",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "wallpaper_menu_slidebar_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "wallpaper_bar_brightness",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "wallpaper_bar_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "sys_set",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "ui_sys_set_scr_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "sys_set_img_3",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "ui_sys_set_reset_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "sys_set_img_1",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "ui_sys_set_restart_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "sys_set_img_2",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "ui_sys_set_poweroff_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    },
+    {
+      "src": "upgrade",
+      "title": "event_1",
+      "trigger": "all",
+      "key_type": [],
+      "dst": "",
+      "action": "customer_code",
+      "is_inc": true,
+      "inc_c": "",
+      "code_c": "ui_upgrade_scr_event(src, code);",
+      "inc_py": "",
+      "code_py": ""
+    }
+  ],
+  "proj_info": {
+    "id": "8Ig81kvbumxep9Bj",
+    "name": "ebadge",
+    "preview": "wallpaper",
+    "author": {
+      "company": "",
+      "username": "",
+      "email": "",
+      "url": ""
+    },
+    "size": {
+      "width": 320,
+      "height": 385
+    },
+    "entry": "wallpaper",
+    "config": {},
+    "createTime": 1772693138280,
+    "version": "1.0.0",
+    "description": "公版jl lvgl ui demo",
+    "core": {
+      "id": "1988949012328284162",
+      "title": "GENERIC(with tools)",
+      "version": "3.0.3",
+      "content": "<p>1、适配0.1.7工具，增加多个资源分区地址设置；<br />2、内核新增相册控件、arcwheel菜单样式控件；</p>\n<p>2026-1-8 更新：</p>\n<p>1、完善arcwheel菜单样式控件函数；</p>\n<article class=\"4ever-article\">2、修复背景透明度为0时，页面显示花屏的问题。</article>\n<article class=\"4ever-article\">2026-1-16 更新：</article>\n<article class=\"4ever-article\">1、同步内核中网格菜单控件、键盘控件、万花筒控件的修改</article>\n<article class=\"4ever-article\">2026-2-2 更新：</article>\n<article class=\"4ever-article\">\n<article class=\"4ever-article\"><span data-type=\"text\">更新内核中的uit，修复之前的uit某些情况生成的代码会导致编译失败，和生成的设置图片样式代码异常</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-2 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">更新内核中的uit，增加修改资源分区前缀。</span></article>\n<article class=\"4ever-article\">\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-3 更新：</span></article>\n<article class=\"4ever-article\">gui_scr_switch增加设置释放页面回调接口，修改枚举变量定义。</article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-11 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">1、列表菜单增加标签相对位置（水平/垂直）设置；2、曲线菜单增加标签设置。</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-16 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">更新内核中的uit，工具生成的定时器回调中增加指针判断。</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-3-19 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">更新内核中的uit，修复图片主题配置中，错误使用了lvgl9的接口导致的编译报错。</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">2026-4-21 更新：</span></article>\n<article class=\"4ever-article\"><span data-type=\"text\">修复gridmenu菜单控件部分参数设置失效的问题</span></article>\n</article>\n</article>",
+      "projid": "1795271006784372738",
+      "origin_projid": "1795271006784372738",
+      "versionType": "Release",
+      "createTime": "2025-11-13 20:36:12",
+      "updateTime": "2026-07-30 11:27:02"
+    },
+    "template": {
+      "id": "1986696910789009409",
+      "title": "wl83_empty",
+      "version": "1.3.0",
+      "content": "<p>上传 WL83产品线 空白模版</p>",
+      "createTime": "2025-11-07 15:27:09",
+      "updateTime": "2025-11-27 10:17:47"
+    },
+    "lvConf": {
+      "LV_HOR_RES_MAX": 0,
+      "LV_VER_RES_MAX": 0,
+      "LV_USE_MEM_MONITOR": true,
+      "LV_COLOR_DEPTH": 16,
+      "LV_COLOR_16_SWAP": false,
+      "LV_MEM_CUSTOM": false,
+      "LV_MEM_SIZE": "2048",
+      "LV_MEM_ADR": false,
+      "LV_MEM_AUTO_DEFRAG": true,
+      "LV_MEM_CUSTOM_INCLUDE": "<stdlib.h>",
+      "LV_MEM_CUSTOM_ALLOC": "malloc",
+      "LV_MEM_CUSTOM_FREE": "free",
+      "LV_USE_GPU": true,
+      "LV_USE_GPU_NXP_PXP": "~~",
+      "LV_USE_GPU_NXP_PXP_AUTO_INIT": "~~",
+      "LV_USE_GPU_NXP_VG_LITE": "~~",
+      "LV_ATTRIBUTE_MEM_ALIGN_SIZE": "~~",
+      "LV_ATTRIBUTE_MEM_ALIGN": "~~",
+      "LV_DISP_DEF_REFR_PERIOD": "30",
+      "LV_USE_PERF_MONITOR": false,
+      "LV_USE_MODEL_DEBUG": false,
+      "LV_USE_HARDWARE_SIMULATOR": false,
+      "LV_BORDER_TYPE": "rounded",
+      "LV_BORDER_RADIUS": 0,
+      "LV_BORDER_COLOR": "#eeeeee",
+      "LV_BORDER_SIMULATOR": false,
+      "LV_FS_SD_PATH": "S:/",
+      "LV_FS_FLASH_PATH": "storage/virfat_flash/C/lv_res/",
+      "LV_FS_PARTITIONS": [
+        {
+          "id": "flash",
+          "name": "Flash",
+          "path": "storage/virfat_flash/C/lv_res/"
+        },
+        {
+          "id": "sd",
+          "name": "SD",
+          "path": "S:/"
+        },
+        {
+          "id": "flash_only_read",
+          "name": "res_nor_mode",
+          "path": "storage/res_nor_mode/C/lv_res/"
+        }
+      ],
+      "LV_COMMON_CODE": "",
+      "LV_SIMULATOR_CODE": "",
+      "LV_BOARD_CODE": "",
+      "LV_FONT_SOURCE": "flash",
+      "LV_IMAGE_SOURCE": "flash",
+      "LV_GIF_SOURCE": "flash",
+      "LV_LOTTIE_SOURCE": "flash",
+      "LV_VIDEO_SOURCE": "flash",
+      "LV_FONT_FORMAT": "bin",
+      "LV_IMAGE_FORMAT": "rle",
+      "LV_GIF_FORMAT": "file",
+      "LV_VIDEO_FORMAT": "file",
+      "LV_LOTTIE_FORMAT": "file",
+      "LV_IMAGE_RLE_BLOCK": 0,
+      "LV_IMAGE_RLE_CLUT": 0,
+      "LV_IMAGE_RLE_YUV": 0,
+      "LV_IMAGE_COLOR_FORMAT": 0,
+      "LV_IMAGE_COLOR_SWAP": false,
+      "LV_IMAGE_STORAGE_MEDIUM": "none",
+      "LV_IMAGE_QUALITY": 80,
+      "LV_IMAGE_ALPHA_QUALITY": 90,
+      "LV_IMAGE_TABLE": true,
+      "LV_FONT_BPP": 4,
+      "LV_FONT_BIN_COMPRESSE_TYPE": "",
+      "LV_FONT_CARRAY_COMPRESSE_TYPE": "",
+      "LV_FONT_CUT": false,
+      "LV_FONT_USE_CUT": false,
+      "LV_FONT_SCALE_BASE": false,
+      "LV_FONT_SCALE_BASE_FONT_FAMILY": "",
+      "LV_FONT_SCALE_BASE_FONT_SIZE": 12,
+      "LV_FONT_CHAR_ROW_ALIGN": false,
+      "LV_FONT_INCLUDE_ASCII_RANGE": true,
+      "LV_FONT_INCLUDE_SYMBOL_RANGE": true
+    },
+    "projectSettings": {
+      "color_depth": 16,
+      "Optimizations": "Standard",
+      "theme": "Default",
+      "defaultFont": "montserratMedium",
+      "use_i18n": true,
+      "defaultLang": "zh_CN",
+      "res_mode": "normal"
+    },
+    "board": {
+      "id": "#RnhpWcNNVICjTZhI",
+      "name": "qiguo",
+      "sdk": "qiguo",
+      "version": "2.5.0",
+      "sdk_root": "..\\..\\..\\SDK",
+      "res_path": ".\\cpu\\br35\\tools\\JieliGuiBuilder_resource",
+      "lvgl_ui_path": ".\\lv_port_pc_vscode\\lvgl\\demos",
+      "dynamic_res_path": ".\\cpu\\br35\\tools\\ui_resource\\JieliGuiBuilder_resource\\dynamic",
+      "build_script": ".\\cpu\\br35\\tools\\JieliGuiBuilder_pack.bat",
+      "download_script": ".\\cpu\\br35\\tools\\download.bat",
+      "clear_script": ".\\cpu\\br35\\tools\\JieliGuiBuilder_clean.bat",
+      "chip_type": "BR35",
+      "content": ""
+    },
+    "sdk": {
+      "id": "1927611949545193473",
+      "name": "wifi_carmera_800x480_board_V3",
+      "sdk": "WL83",
+      "version": "3.0.0",
+      "patch": {
+        "id": "1927611949545193473",
+        "name": "初始版本",
+        "version": "0.0.0",
+        "updateTime": "2025-11-14 10:56:59"
+      },
+      "updateTime": "2025-11-14 10:56:59"
+    },
+    "screenList": [
+      {
+        "name": "wallpaper",
+        "type": "Standard"
+      },
+      {
+        "name": "charge",
+        "type": "Standard"
+      },
+      {
+        "name": "sys_set",
+        "type": "Standard"
+      },
+      {
+        "name": "upgrade",
+        "type": "Standard"
+      }
+    ],
+    "lvglVersion": "8.4.1",
+    "screenAllList": [],
+    "screenGroupList": [
+      {
+        "name": "锁屏壁纸",
+        "expand": true,
+        "children": [
+          "wallpaper",
+          "wallpaper_lock",
+          "qrcode",
+          "sys_set"
+        ]
+      },
+      {
+        "name": "充电",
+        "expand": true,
+        "children": [
+          "charge"
+        ]
+      },
+      {
+        "name": "升级",
+        "expand": true,
+        "children": [
+          "upgrade"
+        ]
+      }
+    ],
+    "lvConfMd5": "de3fa35f72ff76ca30b2691eb91e9832"
+  },
+  "port": 33333,
+  "msg": [
+    {
+      "id": "fcD9f0sbRnkHzsER",
+      "name": "sys_model",
+      "model_id": "0xF000",
+      "type": "system",
+      "desc": "",
+      "attr": [],
+      "enable": true,
+      "properties": [
+        {
+          "id": "l9D6bkMKcgMNp2fL",
+          "name": "sys_time",
+          "model_id": "0xF001",
+          "desc": "",
+          "type": "tm",
+          "attr": [
+            "readable",
+            "writable"
+          ],
+          "timer_enable": true,
+          "interval": 1000,
+          "default": "2024/01/01 00:00:00",
+          "use_system": true
+        }
+      ],
+      "methods": []
+    }
+  ],
+  "timeline": [],
+  "resource": {
+    "font": {},
+    "lottie": {},
+    "video": {},
+    "gif": {},
+    "image": {},
+    "event": [],
+    "image_c_array": {}
+  },
+  "projectResource": {
+    "font": {
+      "data": [
+        {
+          "name": "GUI_RES_MONTSERRATMEDIUM_12_BIN_FLASH",
+          "id": 872415232,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000000.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000000.bin",
+          "type": "bin",
+          "font_family": "montserratMedium",
+          "font_size": 12,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_MONTSERRATMEDIUM_16_BIN_FLASH",
+          "id": 872415233,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000001.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000001.bin",
+          "type": "bin",
+          "font_family": "montserratMedium",
+          "font_size": 16,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMSUN_12_BIN_FLASH",
+          "id": 872415234,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000002.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000002.bin",
+          "type": "bin",
+          "font_family": "simsun",
+          "font_size": 12,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMHEI_16_BIN_FLASH",
+          "id": 872415235,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000003.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000003.bin",
+          "type": "bin",
+          "font_family": "simhei",
+          "font_size": 16,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMHEI_10_BIN_FLASH",
+          "id": 872415236,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000004.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000004.bin",
+          "type": "bin",
+          "font_family": "simhei",
+          "font_size": 10,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMHEI_12_BIN_FLASH",
+          "id": 872415237,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000005.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000005.bin",
+          "type": "bin",
+          "font_family": "simhei",
+          "font_size": 12,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_ARIAL_UNICODE_MS_11_BIN_FLASH",
+          "id": 872415238,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000006.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000006.bin",
+          "type": "bin",
+          "font_family": "arial_unicode_ms",
+          "font_size": 11,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_ARIAL_UNICODE_MS_10_BIN_FLASH",
+          "id": 872415239,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000007.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000007.bin",
+          "type": "bin",
+          "font_family": "arial_unicode_ms",
+          "font_size": 10,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_ARIAL_UNICODE_MS_12_BIN_FLASH",
+          "id": 872415240,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000008.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000008.bin",
+          "type": "bin",
+          "font_family": "arial_unicode_ms",
+          "font_size": 12,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_CALIBRI_16_BIN_FLASH",
+          "id": 872415241,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000009.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000009.bin",
+          "type": "bin",
+          "font_family": "calibri",
+          "font_size": 16,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMSUN_11_BIN_FLASH",
+          "id": 872415242,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000a.bin",
+          "dstPath": ".\\flash\\bin\\font\\3400000a.bin",
+          "type": "bin",
+          "font_family": "simsun",
+          "font_size": 11,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMSUN_10_BIN_FLASH",
+          "id": 872415243,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000b.bin",
+          "dstPath": ".\\flash\\bin\\font\\3400000b.bin",
+          "type": "bin",
+          "font_family": "simsun",
+          "font_size": 10,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMSUN_16_BIN_FLASH",
+          "id": 872415244,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000c.bin",
+          "dstPath": ".\\flash\\bin\\font\\3400000c.bin",
+          "type": "bin",
+          "font_family": "simsun",
+          "font_size": 16,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_BATANGCHE_10_BIN_FLASH",
+          "id": 872415245,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000d.bin",
+          "dstPath": ".\\flash\\bin\\font\\3400000d.bin",
+          "type": "bin",
+          "font_family": "batangche",
+          "font_size": 10,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_BATANGCHE_12_BIN_FLASH",
+          "id": 872415246,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000e.bin",
+          "dstPath": ".\\flash\\bin\\font\\3400000e.bin",
+          "type": "bin",
+          "font_family": "batangche",
+          "font_size": 12,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_BATANGCHE_16_BIN_FLASH",
+          "id": 872415247,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000f.bin",
+          "dstPath": ".\\flash\\bin\\font\\3400000f.bin",
+          "type": "bin",
+          "font_family": "batangche",
+          "font_size": 16,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_TAHOMA_10_BIN_FLASH",
+          "id": 872415248,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000010.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000010.bin",
+          "type": "bin",
+          "font_family": "tahoma",
+          "font_size": 10,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_TAHOMA_12_BIN_FLASH",
+          "id": 872415249,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000011.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000011.bin",
+          "type": "bin",
+          "font_family": "tahoma",
+          "font_size": 12,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_TAHOMA_16_BIN_FLASH",
+          "id": 872415250,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000012.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000012.bin",
+          "type": "bin",
+          "font_family": "tahoma",
+          "font_size": 16,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMHEI_14_BIN_FLASH",
+          "id": 872415251,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000013.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000013.bin",
+          "type": "bin",
+          "font_family": "simhei",
+          "font_size": 14,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        },
+        {
+          "name": "GUI_RES_SIMSUN_22_BIN_FLASH",
+          "id": 872415252,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000014.bin",
+          "dstPath": ".\\flash\\bin\\font\\34000014.bin",
+          "type": "bin",
+          "font_family": "simsun",
+          "font_size": 22,
+          "fs_type": "flash",
+          "font_format": "bin",
+          "is_copy": false
+        }
+      ],
+      "range": [
+        {
+          "name": "ttf",
+          "type": 48,
+          "start": 805306368,
+          "end": 822083584
+        },
+        {
+          "name": "woff",
+          "type": 49,
+          "start": 822083584,
+          "end": 838860800
+        },
+        {
+          "name": "woff2",
+          "type": 50,
+          "start": 838860800,
+          "end": 855638016
+        },
+        {
+          "name": "otf",
+          "type": 51,
+          "start": 855638016,
+          "end": 872415232
+        },
+        {
+          "name": "bin",
+          "type": 52,
+          "start": 872415232,
+          "end": 889192448
+        },
+        {
+          "name": "rle",
+          "type": 53,
+          "start": 889192448,
+          "end": 905969664
+        },
+        {
+          "name": "fnt",
+          "type": 54,
+          "start": 905969664,
+          "end": 922746880
+        },
+        {
+          "name": "lzw",
+          "type": 55,
+          "start": 922746880,
+          "end": 939524096
+        }
+      ]
+    },
+    "lottie": {
+      "type": "file",
+      "is_copy": true,
+      "data": [],
+      "range": [
+        {
+          "name": "json",
+          "type": 57,
+          "start": 956301312,
+          "end": 973078528
+        },
+        {
+          "name": "bin",
+          "type": 58,
+          "start": 973078528,
+          "end": 989855744
+        },
+        {
+          "name": "rle",
+          "type": 59,
+          "start": 989855744,
+          "end": 1006632960
+        }
+      ]
+    },
+    "video": {
+      "type": "file",
+      "data": [],
+      "range": [
+        {
+          "name": "mp4",
+          "type": 61,
+          "start": 1023410176,
+          "end": 1040187392
+        },
+        {
+          "name": "avi",
+          "type": 62,
+          "start": 1040187392,
+          "end": 1056964608
+        },
+        {
+          "name": "bin",
+          "type": 63,
+          "start": 1056964608,
+          "end": 1073741824
+        },
+        {
+          "name": "rle",
+          "type": 64,
+          "start": 1073741824,
+          "end": 1090519040
+        }
+      ]
+    },
+    "gif": {
+      "data": [],
+      "range": [
+        {
+          "name": "gif",
+          "type": 66,
+          "start": 1107296256,
+          "end": 1124073472
+        },
+        {
+          "name": "zip",
+          "type": 67,
+          "start": 1124073472,
+          "end": 1140850688
+        }
+      ]
+    },
+    "image": {
+      "data": [
+        {
+          "fs_type": "flash",
+          "storage_medium": "default",
+          "name": "GUI_RES_T_PNG",
+          "id": 1258291221,
+          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "dstPath": ".\\flash\\rle\\image\\4b000015.zip",
+          "type": "zip",
+          "is_copy": false
+        }
+      ],
+      "range": [
+        {
+          "name": "png",
+          "type": 70,
+          "start": 1174405120,
+          "end": 1191182336
+        },
+        {
+          "name": "jpg",
+          "type": 71,
+          "start": 1191182336,
+          "end": 1207959552
+        },
+        {
+          "name": "jpeg",
+          "type": 72,
+          "start": 1207959552,
+          "end": 1224736768
+        },
+        {
+          "name": "bmp",
+          "type": 73,
+          "start": 1224736768,
+          "end": 1241513984
+        },
+        {
+          "name": "svg",
+          "type": 74,
+          "start": 1241513984,
+          "end": 1258291200
+        },
+        {
+          "name": "zip",
+          "type": 75,
+          "start": 1258291200,
+          "end": 1275068416
+        }
+      ]
+    }
+  },
+  "hardware": [],
+  "hardwareConfig": {
+    "address": "tcp://127.0.0.1:30010",
+    "topic": "gui/debugger/8Ig81kvbumxep9Bj/hardware/guibuilder",
+    "pub_topic": "gui/debugger/8Ig81kvbumxep9Bj/hardware/simulator",
+    "qos": 0,
+    "client_id": "8Ig81kvbumxep9Bj",
+    "timeout": 10000
+  },
+  "monkey": [],
+  "group": [
+    {
+      "id": "default_group",
+      "name": "default_group",
+      "label": "默认控件组",
+      "desc": "",
+      "data": [
+        {
+          "id": "#4KJYT1reGobLyXDv",
+          "data": [],
+          "name": "wallpaper"
+        },
+        {
+          "id": "#6YLkIdTYu8Eifouh",
+          "data": [],
+          "name": "charge"
+        },
+        {
+          "id": "#EopqYP07gxrAEGwv",
+          "data": [],
+          "name": "sys_set"
+        },
+        {
+          "id": "#jr2P5WxGs4q5jNiA",
+          "data": [],
+          "name": "upgrade"
+        }
+      ]
+    }
+  ],
+  "screenManage": [
+    {
+      "id": "stVb13x6jP1zomeu",
+      "name": "card_manage",
+      "label": "card_manage_label",
+      "desc": "",
+      "effect": "",
+      "data": []
+    }
+  ],
+  "theme": {
+    "themeSchema": [],
+    "themes": []
+  },
+  "default_style": {
+    "scr": [
+      {
+        "part": "LV_PART_MAIN",
+        "state": "LV_STATE_DEFAULT",
+        "disable": false,
+        "bg_color": "#000000",
+        "bg_grad_color": "#2195f6",
+        "bg_opa": 255,
+        "bg_grad_dir": "LV_GRAD_DIR_NONE",
+        "bg_img_src": "",
+        "bg_img_opa": 255,
+        "bg_img_recolor": "#000000",
+        "bg_img_recolor_opa": 0,
+        "border_width": 0,
+        "border_opa": 0,
+        "border_color": "#2195f6",
+        "name": "gui_scr_main_default_style"
+      }
+    ],
+    "img": [
+      {
+        "part": "LV_PART_MAIN",
+        "state": "LV_STATE_DEFAULT",
+        "disable": false,
+        "image_recolor": "#ffffff",
+        "image_recolor_opa": 0,
+        "image_opa": 255,
+        "radius": 0,
+        "bg_color": "#ffffff",
+        "bg_grad_color": "#ffffff",
+        "bg_opa": 0,
+        "bg_grad_dir": "LV_GRAD_DIR_NONE",
+        "bg_main_stop": 0,
+        "bg_grad_stop": 255,
+        "outline_color": "#2195f6",
+        "outline_opa": 0,
+        "outline_width": 0,
+        "outline_pad": 0,
+        "name": "gui_img_main_default_style"
+      }
+    ],
+    "cont": [
+      {
+        "part": "LV_PART_MAIN",
+        "state": "LV_STATE_DEFAULT",
+        "disable": false,
+        "bg_color": "#ffffff",
+        "bg_grad_color": "#ffffff",
+        "bg_opa": 0,
+        "bg_grad_dir": "LV_GRAD_DIR_NONE",
+        "bg_main_stop": 0,
+        "bg_grad_stop": 255,
+        "bg_img_src": "",
+        "bg_img_opa": 255,
+        "bg_img_recolor": "#000000",
+        "bg_img_recolor_opa": 0,
+        "border_width": 0,
+        "border_opa": 0,
+        "border_color": "#2195f6",
+        "border_side": "LV_BORDER_SIDE_FULL",
+        "radius": 0,
+        "clip_corner": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_left": 0,
+        "padding_right": 0,
+        "shadow_color": "#2195f6",
+        "shadow_opa": 0,
+        "shadow_width": 0,
+        "shadow_spread": 0,
+        "shadow_ofs_x": 0,
+        "shadow_ofs_y": 0,
+        "outline_color": "#2195f6",
+        "outline_opa": 0,
+        "outline_width": 0,
+        "outline_pad": 0,
+        "name": "gui_cont_main_default_style"
+      }
+    ],
+    "bar": [
+      {
+        "part": "LV_PART_MAIN",
+        "state": "LV_STATE_DEFAULT",
+        "disable": false,
+        "bg_color": "#484848",
+        "bg_grad_color": "#2195f6",
+        "bg_opa": 255,
+        "bg_grad_dir": "LV_GRAD_DIR_NONE",
+        "bg_main_stop": 0,
+        "bg_grad_stop": 255,
+        "bg_img_src": "",
+        "bg_img_opa": 255,
+        "bg_img_recolor": "#000000",
+        "bg_img_recolor_opa": 0,
+        "radius": 50,
+        "shadow_color": "#FA7629",
+        "shadow_opa": 255,
+        "shadow_width": 0,
+        "shadow_spread": 0,
+        "shadow_ofs_x": 0,
+        "shadow_ofs_y": 0,
+        "outline_color": "#2195f6",
+        "outline_opa": 128,
+        "outline_width": 0,
+        "outline_pad": 0,
+        "name": "gui_bar_main_default_style"
+      },
+      {
+        "part": "LV_PART_INDICATOR",
+        "state": "LV_STATE_DEFAULT",
+        "disable": false,
+        "bg_color": "#FA7629",
+        "bg_grad_color": "#2195f6",
+        "bg_opa": 255,
+        "bg_grad_dir": "LV_GRAD_DIR_NONE",
+        "bg_main_stop": 0,
+        "bg_grad_stop": 255,
+        "bg_img_src": "",
+        "bg_img_opa": 255,
+        "bg_img_recolor": "#000000",
+        "bg_img_recolor_opa": 0,
+        "radius": 0,
+        "name": "gui_bar_indicator_default_style"
+      }
+    ],
+    "meter": [
+      {
+        "part": "LV_PART_MAIN",
+        "state": "LV_STATE_DEFAULT",
+        "object": "main",
+        "disable": false,
+        "bg_color": "#000000",
+        "bg_grad_color": "#ffffff",
+        "bg_opa": 255,
+        "bg_grad_dir": "LV_GRAD_DIR_NONE",
+        "bg_main_stop": 0,
+        "bg_grad_stop": 255,
+        "bg_img_src": "",
+        "bg_img_opa": 255,
+        "bg_img_recolor": "#000000",
+        "bg_img_recolor_opa": 0,
+        "border_width": 0,
+        "border_opa": 255,
+        "border_color": "#2195f6",
+        "border_side": "LV_BORDER_SIDE_FULL",
+        "radius": 200,
+        "shadow_color": "#2195f6",
+        "shadow_opa": 255,
+        "shadow_width": 0,
+        "shadow_spread": 0,
+        "shadow_ofs_x": 0,
+        "shadow_ofs_y": 0,
+        "outline_color": "#2195f6",
+        "outline_opa": 128,
+        "outline_width": 0,
+        "outline_pad": 0,
+        "point_width": 0,
+        "name": "gui_meter_main_default_style"
+      },
+      {
+        "part": "LV_PART_TICKS",
+        "state": "LV_STATE_DEFAULT",
+        "desc": "digit",
+        "object": "main",
+        "disable": false,
+        "font_library_id": "",
+        "text_color": "#ff0000",
+        "font": 12,
+        "font_family": "montserratMedium",
+        "name": "gui_meter_ticks_default_style"
+      },
+      {
+        "part": "LV_PART_INDICATOR",
+        "state": "LV_STATE_DEFAULT",
+        "disable": false,
+        "bg_color": "#000000",
+        "bg_opa": 255,
+        "point_width": 6,
+        "radius": 50,
+        "name": "gui_meter_indicator_default_style"
+      }
+    ],
+    "label": [
+      {
+        "part": "LV_PART_MAIN",
+        "state": "LV_STATE_DEFAULT",
+        "disable": false,
+        "border_width": 0,
+        "border_opa": 0,
+        "border_color": "#2195f6",
+        "border_side": "LV_BORDER_SIDE_FULL",
+        "radius": 0,
+        "text_color": "#ffffff",
+        "text_align": "LV_TEXT_ALIGN_CENTER",
+        "font_library_id": "",
+        "letter_space": 0,
+        "line_space": 0,
+        "bg_color": "#2195f6",
+        "bg_grad_color": "#2195f6",
+        "bg_opa": 0,
+        "bg_grad_dir": "LV_GRAD_DIR_NONE",
+        "bg_main_stop": 0,
+        "bg_grad_stop": 255,
+        "bg_img_src": "",
+        "bg_img_opa": 255,
+        "bg_img_recolor": "#000000",
+        "bg_img_recolor_opa": 0,
+        "padding_top": 0,
+        "padding_right": 0,
+        "padding_bottom": 0,
+        "padding_left": 0,
+        "shadow_color": "#2195f6",
+        "shadow_opa": 255,
+        "shadow_width": 0,
+        "shadow_spread": 0,
+        "shadow_ofs_x": 0,
+        "shadow_ofs_y": 0,
+        "outline_color": "#2195f6",
+        "outline_opa": 0,
+        "outline_width": 0,
+        "outline_pad": 0,
+        "font": 12,
+        "font_family": "simsun",
+        "name": "gui_label_main_default_style"
+      }
+    ]
+  },
+  "default_theme": {},
+  "uit": "4047bc0a3bec298573891c1864cd55ff"
+}

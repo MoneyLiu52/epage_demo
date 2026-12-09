@@ -1,0 +1,230 @@
+[
+  {
+    "id": "hxCimOgmVECDO7HZ",
+    "name": "myfont",
+    "label": "font",
+    "type": "custom",
+    "desc": "",
+    "use_symbol": false,
+    "data": [
+      {
+        "py": "a",
+        "py_mb": ""
+      },
+      {
+        "py": "b",
+        "py_mb": ""
+      },
+      {
+        "py": "c",
+        "py_mb": ""
+      },
+      {
+        "py": "d",
+        "py_mb": ""
+      },
+      {
+        "py": "e",
+        "py_mb": ""
+      },
+      {
+        "py": "f",
+        "py_mb": ""
+      },
+      {
+        "py": "g",
+        "py_mb": ""
+      },
+      {
+        "py": "h",
+        "py_mb": ""
+      },
+      {
+        "py": "i",
+        "py_mb": ""
+      },
+      {
+        "py": "j",
+        "py_mb": ""
+      },
+      {
+        "py": "k",
+        "py_mb": ""
+      },
+      {
+        "py": "l",
+        "py_mb": ""
+      },
+      {
+        "py": "m",
+        "py_mb": ""
+      },
+      {
+        "py": "n",
+        "py_mb": ""
+      },
+      {
+        "py": "o",
+        "py_mb": ""
+      },
+      {
+        "py": "p",
+        "py_mb": ""
+      },
+      {
+        "py": "q",
+        "py_mb": ""
+      },
+      {
+        "py": "r",
+        "py_mb": ""
+      },
+      {
+        "py": "s",
+        "py_mb": ""
+      },
+      {
+        "py": "t",
+        "py_mb": ""
+      },
+      {
+        "py": "u",
+        "py_mb": ""
+      },
+      {
+        "py": "v",
+        "py_mb": ""
+      },
+      {
+        "py": "w",
+        "py_mb": ""
+      },
+      {
+        "py": "x",
+        "py_mb": ""
+      },
+      {
+        "py": "y",
+        "py_mb": ""
+      },
+      {
+        "py": "z",
+        "py_mb": ""
+      }
+    ]
+  },
+  {
+    "id": "3ahe2XtRpOz2k5yO",
+    "name": "myFont",
+    "label": "外部字库",
+    "type": "custom",
+    "desc": "",
+    "use_symbol": false,
+    "data": [
+      {
+        "py": "a",
+        "py_mb": ""
+      },
+      {
+        "py": "b",
+        "py_mb": "抖音控制"
+      },
+      {
+        "py": "c",
+        "py_mb": ""
+      },
+      {
+        "py": "d",
+        "py_mb": ""
+      },
+      {
+        "py": "e",
+        "py_mb": ""
+      },
+      {
+        "py": "f",
+        "py_mb": ""
+      },
+      {
+        "py": "g",
+        "py_mb": ""
+      },
+      {
+        "py": "h",
+        "py_mb": ""
+      },
+      {
+        "py": "i",
+        "py_mb": ""
+      },
+      {
+        "py": "j",
+        "py_mb": ""
+      },
+      {
+        "py": "k",
+        "py_mb": ""
+      },
+      {
+        "py": "l",
+        "py_mb": ""
+      },
+      {
+        "py": "m",
+        "py_mb": ""
+      },
+      {
+        "py": "n",
+        "py_mb": ""
+      },
+      {
+        "py": "o",
+        "py_mb": ""
+      },
+      {
+        "py": "p",
+        "py_mb": ""
+      },
+      {
+        "py": "q",
+        "py_mb": ""
+      },
+      {
+        "py": "r",
+        "py_mb": ""
+      },
+      {
+        "py": "s",
+        "py_mb": ""
+      },
+      {
+        "py": "t",
+        "py_mb": ""
+      },
+      {
+        "py": "u",
+        "py_mb": ""
+      },
+      {
+        "py": "v",
+        "py_mb": ""
+      },
+      {
+        "py": "w",
+        "py_mb": ""
+      },
+      {
+        "py": "x",
+        "py_mb": ""
+      },
+      {
+        "py": "y",
+        "py_mb": ""
+      },
+      {
+        "py": "z",
+        "py_mb": ""
+      }
+    ]
+  }
+]
