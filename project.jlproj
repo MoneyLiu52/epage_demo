@@ -115,10 +115,10 @@
   }
  ],
  "create_time": "2025-08-11T08:09:55.498Z",
- "update_time": "2026-10-22T06:44:06.837Z",
+ "update_time": "2026-12-09T03:44:23.163Z",
  "standardPatch": "2.7.3",
- "lastOpenToolVersion": "4.11.5",
- "lastStencilFlowTime": "20260915154330",
+ "lastOpenToolVersion": "4.12.4",
+ "lastStencilFlowTime": "20261209113038",
  "proxyRepoid": null,
  "versionName": "2.0.0",
  "provider": "杰理",

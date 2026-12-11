@@ -399,7 +399,7 @@
            "gpio"
           ],
           "emptyValue": "NO_CONFIG_PORT",
-          "defaultValue": "id_1647485267192_85",
+          "defaultValue": "IO_PORTC_03",
           "originValue": "id_1647485267192_85"
          },
          "__slot__": {
@@ -442,7 +442,7 @@
            "gpio"
           ],
           "emptyValue": "NO_CONFIG_PORT",
-          "defaultValue": "id_1647485267192_73",
+          "defaultValue": "IO_PORTA_07",
           "originValue": "id_1647485267192_73"
          },
          "__slot__": {
@@ -485,7 +485,7 @@
            "gpio"
           ],
           "emptyValue": "NO_CONFIG_PORT",
-          "defaultValue": "id_1741350274212_0",
+          "defaultValue": "IO_LCD_PG",
           "originValue": " id_1741350274212_0"
          },
          "__slot__": {
@@ -528,7 +528,7 @@
            "gpio"
           ],
           "emptyValue": "NO_CONFIG_PORT",
-          "defaultValue": "id_1721100213311_5"
+          "defaultValue": "NO_CONFIG_PORT"
          },
          "__slot__": {
           "options": []
@@ -570,7 +570,7 @@
            "gpio"
           ],
           "emptyValue": "NO_CONFIG_PORT",
-          "defaultValue": "id_1721100213311_5"
+          "defaultValue": "NO_CONFIG_PORT"
          },
          "__slot__": {
           "options": []
@@ -612,7 +612,7 @@
            "gpio"
           ],
           "emptyValue": "NO_CONFIG_PORT",
-          "defaultValue": "id_1721100213311_5"
+          "defaultValue": "IO_PORTC_06"
          },
          "__slot__": {
           "options": []

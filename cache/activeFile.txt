@@ -1,9 +1,9 @@
 {
  "activeFile": {
   "type": 1,
-  "fileName": "src\\蓝牙配置.json",
-  "binName": "btcfg.bin",
-  "showName": "蓝牙配置"
+  "fileName": "src\\LCD_UI配置.json",
+  "binName": "uicfg.bin",
+  "showName": "LCD_UI配置"
  },
  "currentVariant": {
   "name": ""
