@@ -18,8 +18,8 @@
 // ------------板级配置.json------------
 #define TCFG_DEBUG_UART_ENABLE                    1                // 调试串口
 #if TCFG_DEBUG_UART_ENABLE
-#define TCFG_DEBUG_UART_TX_PIN                    IO_PORTB_03      // 输出IO
-#define TCFG_DEBUG_UART_BAUDRATE                  2000000          // 波特率
+#define TCFG_DEBUG_UART_TX_PIN                    IO_PORT_DP       // 输出IO
+#define TCFG_DEBUG_UART_BAUDRATE                  1000000          // 波特率
 #define TCFG_EXCEPTION_LOG_ENABLE                 1                // 打印异常信息
 #define TCFG_EXCEPTION_RESET_ENABLE               0                // 异常自动复位
 #define TCFG_CONFIG_DEBUG_RECORD_ENABLE           0                // 异常存flash
@@ -158,7 +158,7 @@
 
 #define TCFG_IOKEY_ENABLE                         0                // IO按键配置
 
-#define TCFG_ADKEY_ENABLE                         1                // AD按键配置
+#define TCFG_ADKEY_ENABLE                         0                // AD按键临时关闭(排查PB07误触发导致反复息屏)
 
 #define TCFG_IRKEY_ENABLE                         0                // IR按键配置
 
@@ -209,7 +209,7 @@
 #if TCFG_UI_ENABLE
 #define CONFIG_JL_UI_ENABLE                       1                // 杰理UI
 #define CONFIG_LVGL_UI_ENABLE                     0                // LVGL
-#define TCFG_LCD_PIN_RESET                        IO_MT_PG      // IO_PORTA_04 // LCD RESET
+#define TCFG_LCD_PIN_RESET                        IO_PORTA_02      // LCD RESET(飞线到PA2，原MT_PG已断开)
 #define TCFG_LCD_PIN_CS                           IO_PORTA_07      // LCD CS
 #define TCFG_LCD_PIN_BL                           IO_LCD_PG        // LCD BLCKLIGHT
 #define TCFG_LCD_PIN_DC                           NO_CONFIG_PORT   // LCD DC

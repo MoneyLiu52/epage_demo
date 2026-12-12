@@ -1,8 +1,8 @@
 {
   "name": "ebadge",
   "size": {
-    "width": 320,
-    "height": 385
+    "width": 360,
+    "height": 360
   },
   "version": "0.1.18",
   "default_scr": "wallpaper",
@@ -13,8 +13,8 @@
       "type": "scr",
       "screen_type": "Standard",
       "version": 151,
-      "width": 320,
-      "height": 385,
+      "width": 360,
+      "height": 360,
       "visible": true,
       "scrollbar_mode": "OFF",
       "flag": [],
@@ -375,7 +375,7 @@
                     "delay": 0
                   },
                   "default_style": false,
-                  "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+                  "img_path": "A:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
                   "color_format": "true-color-alpha",
                   "rotate": 0,
                   "pivot": [
@@ -623,7 +623,7 @@
                     "delay": 0
                   },
                   "default_style": false,
-                  "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+                  "img_path": "A:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
                   "color_format": "true-color-alpha",
                   "rotate": 0,
                   "pivot": [
@@ -722,8 +722,8 @@
       "type": "scr",
       "screen_type": "Standard",
       "version": 151,
-      "width": 320,
-      "height": 385,
+      "width": 360,
+      "height": 360,
       "visible": true,
       "scrollbar_mode": "OFF",
       "flag": [],
@@ -972,8 +972,8 @@
       "type": "scr",
       "screen_type": "Standard",
       "version": 151,
-      "width": 320,
-      "height": 385,
+      "width": 360,
+      "height": 360,
       "visible": true,
       "scrollbar_mode": "OFF",
       "flag": [],
@@ -1127,7 +1127,7 @@
             "delay": 0
           },
           "default_style": false,
-          "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "img_path": "A:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
           "color_format": "true-color-alpha",
           "rotate": 0,
           "pivot": [
@@ -1223,7 +1223,7 @@
             "delay": 0
           },
           "default_style": false,
-          "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "img_path": "A:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
           "color_format": "true-color-alpha",
           "rotate": 0,
           "pivot": [
@@ -1319,7 +1319,7 @@
             "delay": 0
           },
           "default_style": false,
-          "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "img_path": "A:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
           "color_format": "true-color-alpha",
           "rotate": 0,
           "pivot": [
@@ -1519,8 +1519,8 @@
       "type": "scr",
       "screen_type": "Standard",
       "version": 151,
-      "width": 320,
-      "height": 385,
+      "width": 360,
+      "height": 360,
       "visible": true,
       "scrollbar_mode": "OFF",
       "flag": [],
@@ -1733,7 +1733,7 @@
             "delay": 0
           },
           "default_style": false,
-          "img_path": "A:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "img_path": "A:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
           "color_format": "true-color-alpha",
           "rotate": 0,
           "pivot": [
@@ -2004,8 +2004,8 @@
       "url": ""
     },
     "size": {
-      "width": 320,
-      "height": 385
+      "width": 360,
+      "height": 360
     },
     "entry": "wallpaper",
     "config": {},
@@ -2242,7 +2242,7 @@
         {
           "name": "GUI_RES_MONTSERRATMEDIUM_12_BIN_FLASH",
           "id": 872415232,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000000.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000000.bin",
           "dstPath": ".\\flash\\bin\\font\\34000000.bin",
           "type": "bin",
           "font_family": "montserratMedium",
@@ -2254,7 +2254,7 @@
         {
           "name": "GUI_RES_MONTSERRATMEDIUM_16_BIN_FLASH",
           "id": 872415233,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000001.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000001.bin",
           "dstPath": ".\\flash\\bin\\font\\34000001.bin",
           "type": "bin",
           "font_family": "montserratMedium",
@@ -2266,7 +2266,7 @@
         {
           "name": "GUI_RES_SIMSUN_12_BIN_FLASH",
           "id": 872415234,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000002.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000002.bin",
           "dstPath": ".\\flash\\bin\\font\\34000002.bin",
           "type": "bin",
           "font_family": "simsun",
@@ -2278,7 +2278,7 @@
         {
           "name": "GUI_RES_SIMHEI_16_BIN_FLASH",
           "id": 872415235,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000003.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000003.bin",
           "dstPath": ".\\flash\\bin\\font\\34000003.bin",
           "type": "bin",
           "font_family": "simhei",
@@ -2290,7 +2290,7 @@
         {
           "name": "GUI_RES_SIMHEI_10_BIN_FLASH",
           "id": 872415236,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000004.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000004.bin",
           "dstPath": ".\\flash\\bin\\font\\34000004.bin",
           "type": "bin",
           "font_family": "simhei",
@@ -2302,7 +2302,7 @@
         {
           "name": "GUI_RES_SIMHEI_12_BIN_FLASH",
           "id": 872415237,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000005.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000005.bin",
           "dstPath": ".\\flash\\bin\\font\\34000005.bin",
           "type": "bin",
           "font_family": "simhei",
@@ -2314,7 +2314,7 @@
         {
           "name": "GUI_RES_ARIAL_UNICODE_MS_11_BIN_FLASH",
           "id": 872415238,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000006.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000006.bin",
           "dstPath": ".\\flash\\bin\\font\\34000006.bin",
           "type": "bin",
           "font_family": "arial_unicode_ms",
@@ -2326,7 +2326,7 @@
         {
           "name": "GUI_RES_ARIAL_UNICODE_MS_10_BIN_FLASH",
           "id": 872415239,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000007.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000007.bin",
           "dstPath": ".\\flash\\bin\\font\\34000007.bin",
           "type": "bin",
           "font_family": "arial_unicode_ms",
@@ -2338,7 +2338,7 @@
         {
           "name": "GUI_RES_ARIAL_UNICODE_MS_12_BIN_FLASH",
           "id": 872415240,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000008.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000008.bin",
           "dstPath": ".\\flash\\bin\\font\\34000008.bin",
           "type": "bin",
           "font_family": "arial_unicode_ms",
@@ -2350,7 +2350,7 @@
         {
           "name": "GUI_RES_CALIBRI_16_BIN_FLASH",
           "id": 872415241,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000009.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000009.bin",
           "dstPath": ".\\flash\\bin\\font\\34000009.bin",
           "type": "bin",
           "font_family": "calibri",
@@ -2362,7 +2362,7 @@
         {
           "name": "GUI_RES_SIMSUN_11_BIN_FLASH",
           "id": 872415242,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000a.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000a.bin",
           "dstPath": ".\\flash\\bin\\font\\3400000a.bin",
           "type": "bin",
           "font_family": "simsun",
@@ -2374,7 +2374,7 @@
         {
           "name": "GUI_RES_SIMSUN_10_BIN_FLASH",
           "id": 872415243,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000b.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000b.bin",
           "dstPath": ".\\flash\\bin\\font\\3400000b.bin",
           "type": "bin",
           "font_family": "simsun",
@@ -2386,7 +2386,7 @@
         {
           "name": "GUI_RES_SIMSUN_16_BIN_FLASH",
           "id": 872415244,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000c.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000c.bin",
           "dstPath": ".\\flash\\bin\\font\\3400000c.bin",
           "type": "bin",
           "font_family": "simsun",
@@ -2398,7 +2398,7 @@
         {
           "name": "GUI_RES_BATANGCHE_10_BIN_FLASH",
           "id": 872415245,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000d.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000d.bin",
           "dstPath": ".\\flash\\bin\\font\\3400000d.bin",
           "type": "bin",
           "font_family": "batangche",
@@ -2410,7 +2410,7 @@
         {
           "name": "GUI_RES_BATANGCHE_12_BIN_FLASH",
           "id": 872415246,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000e.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000e.bin",
           "dstPath": ".\\flash\\bin\\font\\3400000e.bin",
           "type": "bin",
           "font_family": "batangche",
@@ -2422,7 +2422,7 @@
         {
           "name": "GUI_RES_BATANGCHE_16_BIN_FLASH",
           "id": 872415247,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000f.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\3400000f.bin",
           "dstPath": ".\\flash\\bin\\font\\3400000f.bin",
           "type": "bin",
           "font_family": "batangche",
@@ -2434,7 +2434,7 @@
         {
           "name": "GUI_RES_TAHOMA_10_BIN_FLASH",
           "id": 872415248,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000010.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000010.bin",
           "dstPath": ".\\flash\\bin\\font\\34000010.bin",
           "type": "bin",
           "font_family": "tahoma",
@@ -2446,7 +2446,7 @@
         {
           "name": "GUI_RES_TAHOMA_12_BIN_FLASH",
           "id": 872415249,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000011.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000011.bin",
           "dstPath": ".\\flash\\bin\\font\\34000011.bin",
           "type": "bin",
           "font_family": "tahoma",
@@ -2458,7 +2458,7 @@
         {
           "name": "GUI_RES_TAHOMA_16_BIN_FLASH",
           "id": 872415250,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000012.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000012.bin",
           "dstPath": ".\\flash\\bin\\font\\34000012.bin",
           "type": "bin",
           "font_family": "tahoma",
@@ -2470,7 +2470,7 @@
         {
           "name": "GUI_RES_SIMHEI_14_BIN_FLASH",
           "id": 872415251,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000013.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000013.bin",
           "dstPath": ".\\flash\\bin\\font\\34000013.bin",
           "type": "bin",
           "font_family": "simhei",
@@ -2482,7 +2482,7 @@
         {
           "name": "GUI_RES_SIMSUN_22_BIN_FLASH",
           "id": 872415252,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000014.bin",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\SDK\\cpu\\br35\\tools\\JieliGuiBuilder_resource\\flash\\bin\\font\\34000014.bin",
           "dstPath": ".\\flash\\bin\\font\\34000014.bin",
           "type": "bin",
           "font_family": "simsun",
@@ -2622,7 +2622,7 @@
           "storage_medium": "default",
           "name": "GUI_RES_T_PNG",
           "id": 1258291221,
-          "path": "D:\\JieLi_FAE_Agents\\AC707N\\AC707N_SDK\\PublicTemplateSDK\\ebadge\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
+          "path": "D:\\lwx_project\\baji\\AC707_WATCH_LV8_EBAGE\\707-watch-standard-lv8-e_badge\\JieliGuiBuilder_project\\ebadge\\import\\image\\ebadge\\t.png",
           "dstPath": ".\\flash\\rle\\image\\4b000015.zip",
           "type": "zip",
           "is_copy": false
@@ -2951,5 +2951,5 @@
     ]
   },
   "default_theme": {},
-  "uit": "4047bc0a3bec298573891c1864cd55ff"
+  "uit": "3c21eb35f862700850737c4a8ce7cc3d"
 }

@@ -614,6 +614,16 @@ static void lcd_flush_buffer_start(void *buf_hdl, void *buf_adr, struct rect *re
     __this->buffer_hdl = buf_hdl;
     __this->buffer_adr = buf_adr;
 
+    {
+        /* 调试探针：确认GPU是否真的在推屏(只打前10条) */
+        static u32 dbg_flush_cnt = 0;
+        if (dbg_flush_cnt < 10) {
+            dbg_flush_cnt++;
+            printf("[gpu_task] flush%s area[%d,%d,%d,%d] buf:0x%x\n",
+                   is_continue ? "_cont" : "_ki", x_start, x_end, y_start, y_end, (u32)buf_adr);
+        }
+    }
+
     if (!is_continue) {
         lcd_wait_te_sync();
         /* 第一个分块启动DBI模块推屏 */

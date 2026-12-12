@@ -16,8 +16,8 @@
 
 
 #if defined(TCFG_LCD_SPI_ST77916_ENABLE) && TCFG_LCD_SPI_ST77916_ENABLE
-#define LCD_WIDTH  320
-#define LCD_HEIGHT 386
+#define LCD_WIDTH  360
+#define LCD_HEIGHT 360
 #endif
 
 

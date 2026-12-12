@@ -42,7 +42,7 @@
         "gpio"
        ],
        "saveWay": "macro",
-       "defaultValue": "IO_PORTB_03",
+       "defaultValue": "IO_PORT_DP",
        "uuid": "TCFG_DEBUG_UART_TX_PIN"
       },
       "__slot__": {
@@ -83,7 +83,7 @@
        "eventField": [],
        "saveWay": "macro",
        "uuid": "TCFG_DEBUG_UART_BAUDRATE",
-       "defaultValue": 2000000
+       "defaultValue": 1000000
       },
       "__slot__": {
        "options": [
@@ -3874,7 +3874,7 @@
           "label": "SPI1 CLK脚",
           "tag": "el-select",
           "tagIcon": "select",
-          "defaultValue": "id_1647485267192_73",
+          "defaultValue": "IO_PORTA_07",
           "span": 12,
           "showLabel": true,
           "labelWidth": 200,

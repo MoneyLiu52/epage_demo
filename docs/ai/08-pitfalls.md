@@ -50,3 +50,36 @@
 - 修复：在根 `.vscode/c_cpp_properties.json` 生成一份，把所有 `${workspaceFolder}/` 替换为 `${workspaceFolder}/SDK/`；根 `.vscode/settings.json` 加 `"C_Cpp.dimInactiveRegions": true`。
 - 影响面：仅编辑器 IntelliSense 与灰显，不影响编译结果。
 - 关键词：灰显 宏 高亮 IntelliSense c_cpp_properties workspaceFolder download.c dimInactiveRegions
+
+### 屏只亮背光、无图像
+- 日期：2026-12-12
+- 现象：开机只有背光；串口打印 `Only one lcd device gc9309 is selected by default`，随后 `power_mode : 0x0`、`pixel_format : 0x0`，稍后 `ASSERT-FAILD: 0 play_tone_file err`（`res/stream.bin` 打不开）。
+- 根因：设备固件里注册的屏驱是 `gc9309`（本仓库源码 + 188 个静态库中都不存在），与板级配置的 `st77916` 不符，屏收到错误初始化序列；另原初始化参数与屏厂参考（1.5 寸 truly ST77916，360x360）差异较大（缺 `0x73 F0`、`B3/B9/BE/BF/CC/CD/CE`，`B0~B8/C1/C2/C4/C5/D0~D2`、gamma、page2 `60~D9` 数值均不同）。
+- 修复：SDK 与 loader 两份 ST77916 初始化表按屏厂参考对齐（`SDK/cpu/br35/ui_driver/lcd_drive/lcd_spi/lcd_qspi_st77916_320x385.c:64`、`loader/update_ui/cpu/br35/ui_driver/lcd_drive/lcd_spi/lcd_qspi_st77916_320x386.c:53`）；分辨率按实物改为 360x360（`SDK/apps/watch/include/ui/lcd/lcd_conf.h:18`、loader 屏驱 `SCR_W/SCR_H`）。
+- 影响面：所有 ST77916 板型；UI 设计器与资源仍为 320x386，需按 360x360 重排；提示音资源缺失问题未修。
+- 关键词：只亮背光 黑屏 屏驱不匹配 gc9309 st77916 lcd_conf 360x360 初始化序列 power_mode pixel_format play_tone_file
+
+
+### 推送 GitHub/Gitee 被拒：单文件超 100MB
+- 日期：2026-12-11
+- 现象：`git push` 报 `remote: ... size: 161.580MB, exceeds quota 100MB` / `remote: error: File ... is 161.80 MB; this exceeds GitHub's file size limit of 100.00 MB`，推送前钩子拒绝。
+- 根因：`SDK/cpu/br35/tools/tools.zip`（161.8MB，首次提交 `42accbb` 引入）超出两家平台 100MB 单文件硬限制；只删除工作区文件无效，对象仍留在历史里。
+- 修复：`.gitignore` 增加 `SDK/cpu/br35/tools/tools.zip`；`git rm --cached` 后提交；`git filter-branch --index-filter "git rm -r --cached --ignore-unmatch SDK/cpu/br35/tools/tools.zip" -- --all` 重写全部历史；再 `git for-each-ref refs/original` 逐条删除 + `git reflog expire --expire=now --all` + `git gc --prune=now`（`.git` 1024MB → 318MB）。
+- 影响面：重写后所有提交 hash 变化；仓库内仍有 3 个 83.6MB 的 `ffmpeg.exe`，未超限但会触发大文件警告，后续如需瘦身可转 LFS。
+- 关键词：git push 100MB pre-receive hook declined exceeds quota filter-branch tools.zip ffmpeg.exe LFS 大文件
+
+### LCD 只亮背光 / 背光一亮就灭：LCDPG 背光极性与 SDK 默认相反
+- 日期：2026-12-12
+- 现象：屏初始化已成功（日志 `power_mode : 0x9c`、`pixel_format : 0x5`），但只有背光没画面，或开机背光一亮就灭；用 `lcd_clear()` 直刷红色能显示。
+- 根因：`IO_LCD_PG` 是开漏电源门控（只能拉低/高阻，不能主动输出高）。本板背光使能**高有效**（高阻+外部上拉=亮，拉低=灭），与 SDK 默认的低有效相反；亮度 PWM 又按“低电平占空比”算，越调越暗。
+- 修复：`lcd_drive.c` 反转极性——`lcd_bl_ctrl` 开=1/关=0；`lcd_mcpwm_init` 初始 duty=0；亮度 `duty = 10000 - percent*100`，percent=0 时 duty=10000；`lcd_drv_init` 预放开 `power_gate_open_drain_output(IO_LCD_PG, 1)`。
+- 影响面：所有走 LCDPG 背光的板型；息屏（percent=0→duty 10000）路径需一并确认。
+- 关键词：背光 极性反 只亮背光 LCDPG IO_LCD_PG 开漏 power_gate_open_drain_output duty percent 高有效
+
+### LCD RESET 接在 MT_PG 电源门控上时不能用 gpio_set_mode
+- 日期：2026-12-12
+- 现象：屏完全无响应（读回全 0xff），只亮背光；MT_PG 实测 0.7V（既非有效低也非有效高）。
+- 根因：`IO_MT_PG` 是开漏电源门控伪 IO，`lcd_reset()` 用普通 GPIO 接口无效；开漏“释放”只是高阻，板上无上拉时 RESET 停在不确定电平，屏一直在复位/不定态。
+- 修复：硬件把 LCD RESET 从 MT_PG 断开、飞线到普通 GPIO（本例 PA2），`TCFG_LCD_PIN_RESET = IO_PORTA_02`（`sdk_config.h:212`），走 `lcd_reset()` 推挽复位分支。
+- 影响面：用 PG 伪 IO 做外设复位的板型；开漏输出必须确认外部上拉。
+- 关键词：IO_MT_PG power_gate 复位 0.7v 开漏 lcd_reset gpio_set_mode PA2 RESET

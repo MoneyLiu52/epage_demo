@@ -8,8 +8,8 @@
 #ifndef LV_CONF_EXT_H
 #define LV_CONF_EXT_H
 /* common code begin  */
-#define GUIBUILDER_HOR_RES 320
-#define GUIBUILDER_VER_RES 385
+#define GUIBUILDER_HOR_RES 360
+#define GUIBUILDER_VER_RES 360
 
 
 /* common code end */

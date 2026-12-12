@@ -34,7 +34,9 @@ copy ..\..\sleepaid\*.*   .\sleepaid\
 copy ..\..\fat2_dir\*.*	.\fat2_dir\
 ..\..\json_to_res.exe json.txt
 
-if not %KEY_FILE_PATH%A==A set KEY_FILE=-key %KEY_FILE_PAT
+@REM 烧录密钥路径
+set KEY_FILE_PATH=D:\lwx_project\baji\AC707_WATCH_LV8_EBAGE\707-watch-standard-lv8-e_badge\SDK\cpu\br35\tools\download\watch\use.key
+set KEY_FILE=-key %KEY_FILE_PATH%
 
 if %PROJ_DOWNLOAD_PATH%A==A set PROJ_DOWNLOAD_PATH=..\..\..\..\..\..\output
 copy %PROJ_DOWNLOAD_PATH%\*.bin .

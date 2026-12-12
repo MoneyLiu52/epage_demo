@@ -93,13 +93,23 @@ void lcd_bl_ctrl(u8 val)
         return;
     }
     if (lcd_dat->pin_bl == IO_LCD_PG) {
-        u32 value = val ? 0 : 1;
+        u32 value = val ? 1 : 0;    // 极性反转：开=高阻，关=拉低
         power_gate_open_drain_output(lcd_dat->pin_bl, value);
         return;
     }
     enum gpio_mode mode = val ? PORT_OUTPUT_HIGH : PORT_OUTPUT_LOW;
     gpio_set_mode(IO_PORT_SPILT(lcd_dat->pin_bl), mode);
 }
+
+/* 触摸关闭时给LVGL输入层留一个空实现，避免链接未定义的 get_touch_x_y_status */
+#if !defined(TCFG_TOUCH_PANEL_ENABLE) || !TCFG_TOUCH_PANEL_ENABLE
+void get_touch_x_y_status(u16 *x, u16 *y, u8 *status)
+{
+    *x = 0;
+    *y = 0;
+    *status = 0;
+}
+#endif
 
 
 // TE 控制
@@ -304,6 +314,15 @@ static void lcd_reset(struct lcd_drive *lcd)
         if ((!lcd_dat) || (lcd_dat->pin_reset == NO_CONFIG_PORT)) {
             return ;
         }
+        if (lcd_dat->pin_reset == IO_MT_PG) {
+            /* MT_PG 是电源门控(power gate)伪 IO，不能用 gpio_set_mode 操作，
+               必须走开漏接口：0=拉低(复位)，1=高阻(释放) */
+            power_gate_open_drain_output(IO_MT_PG, 0);
+            os_time_dly(1);
+            power_gate_open_drain_output(IO_MT_PG, 1);
+            os_time_dly(10);
+            return ;
+        }
         gpio_set_mode(IO_PORT_SPILT(lcd_dat->pin_reset), PORT_OUTPUT_HIGH);
         /* udelay(200); */
         os_time_dly(1);
@@ -343,7 +362,7 @@ static void lcd_mcpwm_init()
         return ;
     }
     if (lcd_dat->pin_bl == IO_LCD_PG) {
-        power_gate_pwm_init(lcd_dat->pin_bl, 10000, 0);
+        power_gate_pwm_init(lcd_dat->pin_bl, 10000, 0);	// 极性反转：低电平=灭，高阻=亮，初始化时给0=常亮
         return ;
     }
     lcd_pwm_p_data.aligned_mode = MCPWM_EDGE_ALIGNED;         	//边沿对齐
@@ -387,7 +406,7 @@ int lcd_drv_backlight_ctrl_base(u8 percent)
 #elif (TCFG_BACKLIGHT_PWM_MODE == 2)
         battery_offset_usr_set(VBAT_OFFSET_USR_LCD, 50 * percent / 100);
         if (percent) {
-            u32 pwm_duty = percent * 100;
+            u32 pwm_duty = 10000 - percent * 100;   // 极性反转：低电平占空比越大越暗
             if (pwm_duty > 10000) {
                 pwm_duty = 10000;
                 printf("lcd pwm full\n");
@@ -399,7 +418,7 @@ int lcd_drv_backlight_ctrl_base(u8 percent)
             }
         } else {
             if (lcd_dat->pin_bl == IO_LCD_PG) {
-                power_gate_pwm_set_duty(lcd_dat->pin_bl, 0);
+                power_gate_pwm_set_duty(lcd_dat->pin_bl, 10000);    // 极性反转：低电平满载=灭
             } else {
                 mcpwm_set_duty(lcd_pwm_p_data.ch, 0);
             }
@@ -647,6 +666,12 @@ void lcd_drv_init(void *p)
 
     /* 如果有使能IO，设置使能IO输出高电平 */
     lcd_en_ctrl(true);
+
+    /* 屏电源/背光挂在 LCDPG 电源门控上(极性反转：高阻=亮)：初始化前先放开 */
+    if (lcd_dat->pin_bl == IO_LCD_PG) {
+        power_gate_open_drain_output(IO_LCD_PG, 1);
+        os_time_dly(5);
+    }
 
     /* 把 CS、DC IO 的控制配置到IMD */
     if (__lcd->row_addr_align && __lcd->column_addr_align) {

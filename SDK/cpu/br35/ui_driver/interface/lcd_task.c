@@ -29,6 +29,15 @@ void jllcd_task(void *p)
         /* put_buf((u8 *)msg, 32); */
         /* printf("%s(), msg: %d, flush: %d, area[%d, %d, %d, %d], addr: 0x%x, hdl: 0x%x\n", \ */
         /* __func__, msg[0], msg[1], msg[2], msg[3], msg[4], msg[5], msg[6], msg[7]); */
+        {
+            /* 调试探针：确认推屏消息是否到达(只打前20条) */
+            static u32 lcd_msg_dbg_cnt = 0;
+            if (lcd_msg_dbg_cnt < 20) {
+                lcd_msg_dbg_cnt++;
+                printf("%s(), msg:%d flush:%d area[%d,%d,%d,%d] addr:0x%x\n",
+                       __func__, msg[0], msg[1], msg[2], msg[3], msg[4], msg[5], msg[6]);
+            }
+        }
 
         switch (msg[0]) {
         case LCD_MSG_FLUSH:

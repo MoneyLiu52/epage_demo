@@ -9,13 +9,13 @@
     "url": ""
   },
   "size": {
-    "width": 320,
-    "height": 385
+    "width": 360,
+    "height": 360
   },
   "entry": "wallpaper",
   "config": {},
   "createTime": 1772693138280,
-  "updateTime": 1792585535208,
+  "updateTime": 1797055412249,
   "version": "1.0.0",
   "description": "公版jl lvgl ui demo",
   "core": {

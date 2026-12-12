@@ -154,8 +154,10 @@
 #define TCFG_VIRFAT_FLASH_DEV_PATY_BASE	  	0x1EC000 //VIRFAT基地址(MODE分区之后)
 #define TCFG_VIRFAT_FLASH_DEV_PATY_SIZE	  	0x614000 //VIRFAT大小(原0x654000扣除256K)
 #else
+// 8M flash 末尾需给下载配置的保留区(BTIF/EXIF/OTA 等)留余量，
+// 原 0x654000 会顶到 0x800000，下载工具会判为"需要 16M"而拒绝烧录
 #define TCFG_VIRFAT_FLASH_DEV_PATY_BASE	  	0x1AC000 //
-#define TCFG_VIRFAT_FLASH_DEV_PATY_SIZE	  	0x654000 //
+#define TCFG_VIRFAT_FLASH_DEV_PATY_SIZE	  	0x5C0000 // (原0x654000，缩至0x5C0000，末尾留 0x94000)
 #endif
 #endif
 // #define TCFG_VIRFAT_FLASH_ENABLE					ENABLE		//虚拟文件系统
@@ -341,8 +343,8 @@
 //*********************************************************************************//
 //                                 tp   配置                                      //
 //*********************************************************************************//
-#define TCFG_TOUCH_PANEL_ENABLE 				1
-#define TCFG_TP_CST816D_ENABLE 					1
+#define TCFG_TOUCH_PANEL_ENABLE 				0
+#define TCFG_TP_CST816D_ENABLE 					0
 #define TCFG_TP_FT3X68_ENABLE 					0
 #define TCFG_TP_SPT5113C_ENABLE                 0
 #define TCFG_TP_CST815C_ENABLE                  0
@@ -374,7 +376,7 @@
 #define TCFG_LCD_MATCH_MODE 0
 #define LCD_MATCH_BY_LOGO   0 //通过屏驱logo来匹配
 #define LCD_LOGO            "null"
-#define TCFG_LCD_TE_USED_PEND 1
+#define TCFG_LCD_TE_USED_PEND 0 // 先关掉TE等待(排查推屏不更新：TE脚/极性不确定)
 
 #define TCFG_7074_EX_NORFLASH_CONFIG			DISABLE//开发板使用，7074顶板外挂nand/nor开这个宏,改跳线
 
